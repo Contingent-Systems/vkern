@@ -115,12 +115,7 @@ As mentioned we axiomatized ([[jmp](external/x64iris/src/x64/rules/ops/condition
 
 ## AMD64 Coq Model
 
-- [Instructions.v](external/x64iris/external/amd64coq/src/Instructions.v): Instructions in our AMD64 model including the ones (`mov`) instructions mentioned in the paper.
-
-- [PhysMem.v](external/x64iris/external/amd64coq/src/PhysMem.v): Physical memory implementation logically abstracted in the paper  `𝜎.M`
-
-- [VirtMem.v](external/x64iris/external/amd64coq/src/VirtMem.v): Virtualization of Physical Memory, most importantly implementation of address-translations shown in Figure 2
-
+The machine model has not been publicized yet.
 
 ## Additions to Existing Libraries
 
