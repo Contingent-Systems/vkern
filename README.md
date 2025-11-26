@@ -1,4 +1,5 @@
-![vkern-image](https://github.com/Contingent-Systems/vkern/blob/main/vkern-image.png)
+This repository in publicized version of private on-going repository including reasoning principles for verifying general purpose OS kernels.
+
 
 # Building and browsing the proofs
 
