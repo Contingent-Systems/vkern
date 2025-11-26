@@ -1,0 +1,972 @@
+DIGEST a736c7d85bfda9ec88e899af22f7db07
+Firis.base_logic.lib.invariants
+R26:35 stdpp.namespaces <> <> lib
+R71:74 iris.algebra.gmap <> <> lib
+R112:120 iris.proofmode.proofmode <> <> lib
+R163:175 iris.base_logic.lib.fancy_updates <> <> lib
+R218:221 iris.base_logic.lib.wsat <> <> lib
+R257:263 iris.prelude.options <> <> lib
+def 319:325 <> inv_def
+R330:334 iris.base_logic.lib.wsat invGS invGS class
+binder 336:337 <> Σ:1
+binder 329:337 <> invGS0:2
+R345:353 stdpp.namespaces <> namespace def
+binder 341:341 <> N:3
+R361:365 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R367:368 iris.base_logic.lib.invariants <> Σ:1 var
+binder 357:357 <> P:4
+R373:377 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R379:380 iris.base_logic.lib.invariants <> Σ:1 var
+R387:390 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R391:394 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+R396:397 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+binder 395:395 <> E:5
+R414:418 iris.bi.interface <> ::bi_scope:x_'→'_x not
+R398:400 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R411:413 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R405:409 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R401:403 stdpp.base <> :::'↑'_x not
+R404:404 iris.base_logic.lib.invariants <> N:3 var
+R410:410 iris.base_logic.lib.invariants <> E:5 var
+R419:421 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R423:423 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R434:437 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R422:422 iris.base_logic.lib.invariants <> E:5 var
+R425:429 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R424:424 iris.base_logic.lib.invariants <> E:5 var
+R430:432 stdpp.base <> :::'↑'_x not
+R433:433 iris.base_logic.lib.invariants <> N:3 var
+R443:448 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R479:479 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R438:441 iris.bi.interface <> ::bi_scope:'▷'_x not
+R442:442 iris.base_logic.lib.invariants <> P:4 var
+R454:456 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R467:467 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R469:474 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R449:452 iris.bi.interface <> ::bi_scope:'▷'_x not
+R453:453 iris.base_logic.lib.invariants <> P:4 var
+R458:462 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R457:457 iris.base_logic.lib.invariants <> E:5 var
+R463:465 stdpp.base <> :::'↑'_x not
+R466:466 iris.base_logic.lib.invariants <> N:3 var
+R468:468 iris.base_logic.lib.invariants <> E:5 var
+R475:478 iris.bi.interface <> ::bi_scope:'True' not
+def 493:499 <> inv_aux
+R503:506 stdpp.base <> seal rec
+R510:516 iris.base_logic.lib.invariants <> inv_def def
+def 555:557 <> inv
+R571:576 stdpp.base <> unseal proj
+R562:568 iris.base_logic.lib.invariants <> inv_aux def
+R597:599 iris.base_logic.lib.invariants <> inv def
+R597:599 iris.base_logic.lib.invariants <> inv def
+def 624:629 <> inv_eq
+R637:639 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R634:636 iris.base_logic.lib.invariants <> inv def
+R641:647 iris.base_logic.lib.invariants <> inv_def def
+R661:667 stdpp.base <> seal_eq proj
+R652:658 iris.base_logic.lib.invariants <> inv_aux def
+R688:693 Coq.Classes.Morphisms <> Params class
+R697:699 iris.base_logic.lib.invariants <> inv def
+sec 740:742 <> inv
+R758:762 iris.base_logic.lib.wsat invGS invGS class
+binder 764:765 <> Σ:6
+binder 757:765 <> invGS0:7
+R790:797 Coq.Numbers.BinNums <> positive ind
+R821:829 stdpp.namespaces <> namespace def
+R853:858 stdpp.coPset <> coPset def
+R886:890 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R892:893 iris.base_logic.lib.invariants <> inv.Σ var
+def 951:957 <> own_inv
+R964:972 stdpp.namespaces <> namespace def
+binder 960:960 <> N:8
+R980:984 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R986:987 iris.base_logic.lib.invariants <> inv.Σ var
+binder 976:976 <> P:9
+R992:996 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R998:999 iris.base_logic.lib.invariants <> inv.Σ var
+R1008:1011 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1013:1014 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 1012:1012 <> i:10
+R1040:1044 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R1015:1017 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1037:1039 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1019:1024 stdpp.base <> ::stdpp_scope:x_'∈'_x not
+R1036:1036 stdpp.base <> ::stdpp_scope:x_'∈'_x not
+R1018:1018 iris.base_logic.lib.invariants <> i:10 var
+R1029:1029 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R1030:1035 stdpp.coPset <> coPset def
+R1025:1027 stdpp.base <> :::'↑'_x not
+R1028:1028 iris.base_logic.lib.invariants <> N:8 var
+R1045:1048 iris.base_logic.lib.wsat <> ownI def
+R1052:1052 iris.base_logic.lib.invariants <> P:9 var
+R1050:1050 iris.base_logic.lib.invariants <> i:10 var
+prf 1064:1074 <> own_inv_acc
+binder 1076:1076 <> E:11
+binder 1078:1078 <> N:12
+binder 1080:1080 <> P:13
+R1098:1102 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1114:1116 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R1118:1118 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R1127:1132 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R1103:1109 iris.base_logic.lib.invariants <> own_inv def
+R1113:1113 iris.base_logic.lib.invariants <> P:13 var
+R1111:1111 iris.base_logic.lib.invariants <> N:12 var
+R1117:1117 iris.base_logic.lib.invariants <> E:11 var
+R1120:1122 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R1119:1119 iris.base_logic.lib.invariants <> E:11 var
+R1123:1125 stdpp.base <> :::'↑'_x not
+R1126:1126 iris.base_logic.lib.invariants <> N:12 var
+R1138:1143 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1172:1172 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1133:1136 iris.bi.interface <> ::bi_scope:'▷'_x not
+R1137:1137 iris.base_logic.lib.invariants <> P:13 var
+R1149:1151 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R1160:1160 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R1162:1167 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R1144:1147 iris.bi.interface <> ::bi_scope:'▷'_x not
+R1148:1148 iris.base_logic.lib.invariants <> P:13 var
+R1153:1155 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R1152:1152 iris.base_logic.lib.invariants <> E:11 var
+R1156:1158 stdpp.base <> :::'↑'_x not
+R1159:1159 iris.base_logic.lib.invariants <> N:12 var
+R1161:1161 iris.base_logic.lib.invariants <> E:11 var
+R1168:1171 iris.bi.interface <> ::bi_scope:'True' not
+R1092:1096 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R1088:1090 stdpp.base <> :::'↑'_x not
+R1091:1091 iris.base_logic.lib.invariants <> N:12 var
+R1097:1097 iris.base_logic.lib.invariants <> E:11 var
+R1196:1208 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1211:1224 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1196:1208 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1196:1208 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1211:1224 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1211:1224 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1285:1310 stdpp.sets <> elem_of_subseteq_singleton thm
+R1285:1310 stdpp.sets <> elem_of_subseteq_singleton thm
+R1331:1348 stdpp.sets <> union_difference_L thm
+R1351:1354 stdpp.base <> :::'↑'_x not
+R1364:1370 iris.base_logic.lib.wsat <> ownE_op thm
+R1331:1348 stdpp.sets <> union_difference_L thm
+R1351:1354 stdpp.base <> :::'↑'_x not
+R1331:1348 stdpp.sets <> union_difference_L thm
+R1351:1354 stdpp.base <> :::'↑'_x not
+R1364:1370 iris.base_logic.lib.wsat <> ownE_op thm
+R1364:1370 iris.base_logic.lib.wsat <> ownE_op thm
+R1408:1425 stdpp.sets <> union_difference_L thm
+R1436:1439 stdpp.base <> :::'↑'_x not
+R1427:1429 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1431:1433 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1447:1453 iris.base_logic.lib.wsat <> ownE_op thm
+R1408:1425 stdpp.sets <> union_difference_L thm
+R1436:1439 stdpp.base <> :::'↑'_x not
+R1427:1429 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1431:1433 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1408:1425 stdpp.sets <> union_difference_L thm
+R1436:1439 stdpp.base <> :::'↑'_x not
+R1427:1429 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1431:1433 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1447:1453 iris.base_logic.lib.wsat <> ownE_op thm
+R1447:1453 iris.base_logic.lib.wsat <> ownE_op thm
+R1526:1526 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1538:1543 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1560:1560 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1527:1535 iris.base_logic.lib.wsat <> ownI_open thm
+R1526:1526 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1538:1543 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1560:1560 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1527:1535 iris.base_logic.lib.wsat <> ownI_open thm
+R1620:1629 iris.base_logic.lib.wsat <> ownI_close thm
+R1620:1629 iris.base_logic.lib.wsat <> ownI_close thm
+prf 1664:1677 <> fresh_inv_name
+R1684:1687 stdpp.gmap <> gset def
+R1689:1696 Coq.Numbers.BinNums <> positive ind
+binder 1680:1680 <> E:14
+binder 1699:1699 <> N:15
+R1703:1706 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R1708:1709 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 1707:1707 <> i:16
+R1717:1721 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R1711:1715 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R1710:1710 iris.base_logic.lib.invariants <> i:16 var
+R1716:1716 iris.base_logic.lib.invariants <> E:14 var
+R1723:1728 stdpp.base <> ::stdpp_scope:x_'∈'_x not
+R1740:1740 stdpp.base <> ::stdpp_scope:x_'∈'_x not
+R1722:1722 iris.base_logic.lib.invariants <> i:16 var
+R1733:1733 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R1734:1739 stdpp.coPset <> coPset def
+R1729:1731 stdpp.base <> :::'↑'_x not
+R1732:1732 iris.base_logic.lib.invariants <> N:15 var
+R1764:1770 stdpp.coPset <> coPpick def
+R1778:1782 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R1773:1776 stdpp.base <> :::'↑'_x not
+R1783:1796 stdpp.coPset <> gset_to_coPset def
+R1764:1770 stdpp.coPset <> coPpick def
+R1778:1782 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R1773:1776 stdpp.base <> :::'↑'_x not
+R1783:1796 stdpp.coPset <> gset_to_coPset def
+R1816:1837 stdpp.coPset <> elem_of_gset_to_coPset thm
+R1840:1843 stdpp.base <> comm def
+R1845:1847 Coq.Init.Logic <> and ind
+R1851:1868 stdpp.base <> elem_of_difference meth
+R1816:1837 stdpp.coPset <> elem_of_gset_to_coPset thm
+R1816:1837 stdpp.coPset <> elem_of_gset_to_coPset thm
+R1840:1843 stdpp.base <> comm def
+R1845:1847 Coq.Init.Logic <> and ind
+R1840:1843 stdpp.base <> comm def
+R1845:1847 Coq.Init.Logic <> and ind
+R1851:1868 stdpp.base <> elem_of_difference meth
+R1851:1868 stdpp.base <> elem_of_difference meth
+R1881:1895 stdpp.coPset <> coPpick_elem_of thm
+R1881:1895 stdpp.coPset <> coPpick_elem_of thm
+R1916:1930 stdpp.namespaces <> nclose_infinite thm
+R1934:1954 stdpp.sets <> difference_finite_inv thm
+R1916:1930 stdpp.namespaces <> nclose_infinite thm
+R1934:1954 stdpp.sets <> difference_finite_inv thm
+R1978:1998 stdpp.coPset <> gset_to_coPset_finite thm
+R1978:1998 stdpp.coPset <> gset_to_coPset_finite thm
+prf 2017:2029 <> own_inv_alloc
+binder 2031:2031 <> N:17
+binder 2033:2033 <> E:18
+binder 2035:2035 <> P:19
+R2044:2046 iris.bi.updates <> ::stdpp_scope:x_'={'_x_'}=∗'_x not
+R2048:2053 iris.bi.updates <> ::stdpp_scope:x_'={'_x_'}=∗'_x not
+R2039:2042 iris.bi.interface <> ::bi_scope:'▷'_x not
+R2043:2043 iris.base_logic.lib.invariants <> P:19 var
+R2047:2047 iris.base_logic.lib.invariants <> E:18 var
+R2047:2047 iris.base_logic.lib.invariants <> E:18 var
+R2054:2060 iris.base_logic.lib.invariants <> own_inv def
+R2064:2064 iris.base_logic.lib.invariants <> P:19 var
+R2062:2062 iris.base_logic.lib.invariants <> N:17 var
+R2088:2100 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2088:2100 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2088:2100 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2133:2133 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2169:2174 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2186:2186 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2134:2143 iris.base_logic.lib.wsat <> ownI_alloc thm
+R2145:2151 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2165:2166 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2156:2158 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R2159:2164 stdpp.coPset <> coPset def
+R2152:2154 stdpp.base <> :::'↑'_x not
+R2223:2236 iris.base_logic.lib.invariants <> fresh_inv_name thm
+R2133:2133 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2169:2174 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2186:2186 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2134:2143 iris.base_logic.lib.wsat <> ownI_alloc thm
+R2145:2151 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2165:2166 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2156:2158 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R2159:2164 stdpp.coPset <> coPset def
+R2152:2154 stdpp.base <> :::'↑'_x not
+R2223:2236 iris.base_logic.lib.invariants <> fresh_inv_name thm
+R2223:2236 iris.base_logic.lib.invariants <> fresh_inv_name thm
+prf 2378:2395 <> own_inv_alloc_open
+binder 2397:2397 <> N:20
+binder 2399:2399 <> E:21
+binder 2401:2401 <> P:22
+R2419:2423 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R2424:2427 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R2428:2430 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2432:2433 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2442:2445 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2431:2431 iris.base_logic.lib.invariants <> E:21 var
+R2435:2437 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2434:2434 iris.base_logic.lib.invariants <> E:21 var
+R2438:2440 stdpp.base <> :::'↑'_x not
+R2441:2441 iris.base_logic.lib.invariants <> N:20 var
+R2457:2462 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2491:2491 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2446:2452 iris.base_logic.lib.invariants <> own_inv def
+R2456:2456 iris.base_logic.lib.invariants <> P:22 var
+R2454:2454 iris.base_logic.lib.invariants <> N:20 var
+R2467:2469 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R2478:2479 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R2481:2486 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R2463:2465 iris.bi.interface <> ::bi_scope:'▷'_x not
+R2466:2466 iris.base_logic.lib.invariants <> P:22 var
+R2471:2473 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2470:2470 iris.base_logic.lib.invariants <> E:21 var
+R2474:2476 stdpp.base <> :::'↑'_x not
+R2477:2477 iris.base_logic.lib.invariants <> N:20 var
+R2480:2480 iris.base_logic.lib.invariants <> E:21 var
+R2487:2490 iris.bi.interface <> ::bi_scope:'True' not
+R2413:2417 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R2409:2411 stdpp.base <> :::'↑'_x not
+R2412:2412 iris.base_logic.lib.invariants <> N:20 var
+R2418:2418 iris.base_logic.lib.invariants <> E:21 var
+R2515:2527 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2515:2527 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2515:2527 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2564:2564 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2605:2610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2615:2615 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2565:2579 iris.base_logic.lib.wsat <> ownI_alloc_open thm
+R2581:2587 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2601:2602 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2592:2594 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R2595:2600 stdpp.coPset <> coPset def
+R2588:2590 stdpp.base <> :::'↑'_x not
+R2662:2675 iris.base_logic.lib.invariants <> fresh_inv_name thm
+R2564:2564 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2605:2610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2615:2615 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2565:2579 iris.base_logic.lib.wsat <> ownI_alloc_open thm
+R2581:2587 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2601:2602 stdpp.base <> ::stdpp_scope:'(.∈'_x_')' not
+R2592:2594 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R2595:2600 stdpp.coPset <> coPset def
+R2588:2590 stdpp.base <> :::'↑'_x not
+R2662:2675 iris.base_logic.lib.invariants <> fresh_inv_name thm
+R2662:2675 iris.base_logic.lib.invariants <> fresh_inv_name thm
+R2701:2705 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2691:2694 iris.base_logic.lib.wsat <> ownE def
+R2696:2697 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2699:2700 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2728:2732 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2706:2709 iris.base_logic.lib.wsat <> ownE def
+R2717:2721 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2712:2715 stdpp.base <> :::'↑'_x not
+R2722:2723 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2725:2726 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2733:2736 iris.base_logic.lib.wsat <> ownE def
+R2740:2744 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2745:2748 stdpp.base <> :::'↑'_x not
+R2701:2705 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2691:2694 iris.base_logic.lib.wsat <> ownE def
+R2696:2697 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2699:2700 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2728:2732 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2706:2709 iris.base_logic.lib.wsat <> ownE def
+R2717:2721 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2712:2715 stdpp.base <> :::'↑'_x not
+R2722:2723 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2725:2726 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R2733:2736 iris.base_logic.lib.wsat <> ownE def
+R2740:2744 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R2745:2748 stdpp.base <> :::'↑'_x not
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2816:2822 iris.base_logic.lib.wsat <> ownE_op thm
+R2856:2862 stdpp.base <> assoc_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2856:2862 stdpp.base <> assoc_L thm
+R2856:2862 stdpp.base <> assoc_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R2866:2883 stdpp.sets <> union_difference_L thm
+R3063:3063 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3074:3079 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3099:3099 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3064:3073 iris.base_logic.lib.wsat <> ownI_close thm
+R3063:3063 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3074:3079 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3099:3099 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3064:3073 iris.base_logic.lib.wsat <> ownI_close thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3207:3213 iris.base_logic.lib.wsat <> ownE_op thm
+R3245:3251 stdpp.base <> assoc_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3245:3251 stdpp.base <> assoc_L thm
+R3245:3251 stdpp.base <> assoc_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+R3255:3272 stdpp.sets <> union_difference_L thm
+prf 3306:3319 <> own_inv_to_inv
+binder 3321:3321 <> M:23
+binder 3323:3323 <> P:24
+R3337:3342 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R3326:3332 iris.base_logic.lib.invariants <> own_inv def
+R3336:3336 iris.base_logic.lib.invariants <> P:24 var
+R3334:3334 iris.base_logic.lib.invariants <> M:23 var
+R3343:3345 iris.base_logic.lib.invariants <> inv def
+R3349:3349 iris.base_logic.lib.invariants <> P:24 var
+R3347:3347 iris.base_logic.lib.invariants <> M:23 var
+R3387:3392 iris.base_logic.lib.invariants <> inv_eq def
+R3387:3392 iris.base_logic.lib.invariants <> inv_eq def
+R3387:3392 iris.base_logic.lib.invariants <> inv_eq def
+R3425:3425 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3437:3442 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3446:3446 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3426:3436 iris.base_logic.lib.invariants <> own_inv_acc thm
+R3425:3425 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3437:3442 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3446:3446 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3426:3436 iris.base_logic.lib.invariants <> own_inv_acc thm
+inst 3526:3540 <> inv_contractive
+binder 3542:3542 <> N:25
+R3546:3556 iris.algebra.ofe <> Contractive syndef
+R3559:3561 iris.base_logic.lib.invariants <> inv def
+R3563:3563 iris.base_logic.lib.invariants <> N:25 var
+R3584:3589 iris.base_logic.lib.invariants <> inv_eq def
+R3584:3589 iris.base_logic.lib.invariants <> inv_eq def
+R3584:3589 iris.base_logic.lib.invariants <> inv_eq def
+inst 3635:3640 <> inv_ne
+binder 3642:3642 <> N:26
+R3646:3657 iris.algebra.ofe <> NonExpansive syndef
+R3660:3662 iris.base_logic.lib.invariants <> inv def
+R3664:3664 iris.base_logic.lib.invariants <> N:26 var
+R3683:3696 iris.algebra.ofe <> contractive_ne inst
+R3683:3696 iris.algebra.ofe <> contractive_ne inst
+inst 3726:3735 <> inv_proper
+binder 3737:3737 <> N:27
+R3741:3746 Coq.Classes.Morphisms <> Proper class
+R3767:3769 iris.base_logic.lib.invariants <> inv def
+R3771:3771 iris.base_logic.lib.invariants <> N:27 var
+R3754:3758 Coq.Classes.Morphisms ProperNotations ::signature_scope:x_'==>'_x not
+R3749:3753 stdpp.base <> equiv def
+R3759:3763 stdpp.base <> equiv def
+R3790:3798 iris.algebra.ofe <> ne_proper thm
+R3790:3798 iris.algebra.ofe <> ne_proper thm
+inst 3828:3841 <> inv_persistent
+binder 3843:3843 <> N:28
+binder 3845:3845 <> P:29
+R3849:3858 iris.bi.derived_connectives <> Persistent class
+R3861:3863 iris.base_logic.lib.invariants <> inv def
+R3867:3867 iris.base_logic.lib.invariants <> P:29 var
+R3865:3865 iris.base_logic.lib.invariants <> N:28 var
+R3888:3893 iris.base_logic.lib.invariants <> inv_eq def
+R3888:3893 iris.base_logic.lib.invariants <> inv_eq def
+R3888:3893 iris.base_logic.lib.invariants <> inv_eq def
+prf 3919:3927 <> inv_alter
+binder 3929:3929 <> N:30
+binder 3931:3931 <> P:31
+binder 3933:3933 <> Q:32
+R3944:3949 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R3937:3939 iris.base_logic.lib.invariants <> inv def
+R3943:3943 iris.base_logic.lib.invariants <> P:31 var
+R3941:3941 iris.base_logic.lib.invariants <> N:30 var
+R3983:3988 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R3950:3953 iris.bi.interface <> ::bi_scope:'▷'_x not
+R3954:3958 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R3982:3982 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R3960:3965 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R3959:3959 iris.base_logic.lib.invariants <> P:31 var
+R3967:3972 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3981:3981 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3966:3966 iris.base_logic.lib.invariants <> Q:32 var
+R3974:3979 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R3973:3973 iris.base_logic.lib.invariants <> Q:32 var
+R3980:3980 iris.base_logic.lib.invariants <> P:31 var
+R3989:3991 iris.base_logic.lib.invariants <> inv def
+R3995:3995 iris.base_logic.lib.invariants <> Q:32 var
+R3993:3993 iris.base_logic.lib.invariants <> N:30 var
+R4019:4024 iris.base_logic.lib.invariants <> inv_eq def
+R4019:4024 iris.base_logic.lib.invariants <> inv_eq def
+R4019:4024 iris.base_logic.lib.invariants <> inv_eq def
+R4065:4065 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4070:4073 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4075:4075 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4077:4077 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4065:4065 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4070:4073 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4075:4075 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4077:4077 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_')' not
+R4111:4111 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4117:4122 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4127:4127 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4111:4111 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4117:4122 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4127:4127 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+prf 4217:4223 <> inv_iff
+binder 4225:4225 <> N:33
+binder 4227:4227 <> P:34
+binder 4229:4229 <> Q:35
+R4240:4245 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R4233:4235 iris.base_logic.lib.invariants <> inv def
+R4239:4239 iris.base_logic.lib.invariants <> P:34 var
+R4237:4237 iris.base_logic.lib.invariants <> N:33 var
+R4263:4268 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R4246:4249 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4250:4254 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R4262:4262 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R4256:4260 iris.bi.derived_connectives <> ::bi_scope:x_'↔'_x not
+R4255:4255 iris.base_logic.lib.invariants <> P:34 var
+R4261:4261 iris.base_logic.lib.invariants <> Q:35 var
+R4269:4271 iris.base_logic.lib.invariants <> inv def
+R4275:4275 iris.base_logic.lib.invariants <> Q:35 var
+R4273:4273 iris.base_logic.lib.invariants <> N:33 var
+R4318:4318 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4328:4333 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4338:4338 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4319:4327 iris.base_logic.lib.invariants <> inv_alter thm
+R4318:4318 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4328:4333 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4338:4338 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4319:4327 iris.base_logic.lib.invariants <> inv_alter thm
+prf 4455:4463 <> inv_alloc
+binder 4465:4465 <> N:36
+binder 4467:4467 <> E:37
+binder 4469:4469 <> P:38
+R4478:4480 iris.bi.updates <> ::stdpp_scope:x_'={'_x_'}=∗'_x not
+R4482:4487 iris.bi.updates <> ::stdpp_scope:x_'={'_x_'}=∗'_x not
+R4473:4476 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4477:4477 iris.base_logic.lib.invariants <> P:38 var
+R4481:4481 iris.base_logic.lib.invariants <> E:37 var
+R4481:4481 iris.base_logic.lib.invariants <> E:37 var
+R4488:4490 iris.base_logic.lib.invariants <> inv def
+R4494:4494 iris.base_logic.lib.invariants <> P:38 var
+R4492:4492 iris.base_logic.lib.invariants <> N:36 var
+R4531:4544 iris.base_logic.lib.invariants <> own_inv_to_inv thm
+R4531:4544 iris.base_logic.lib.invariants <> own_inv_to_inv thm
+R4558:4558 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4576:4581 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4586:4586 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4559:4571 iris.base_logic.lib.invariants <> own_inv_alloc thm
+R4558:4558 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4576:4581 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4586:4586 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4559:4571 iris.base_logic.lib.invariants <> own_inv_alloc thm
+prf 4605:4618 <> inv_alloc_open
+binder 4620:4620 <> N:39
+binder 4622:4622 <> E:40
+binder 4624:4624 <> P:41
+R4642:4646 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4647:4650 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R4651:4653 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R4655:4656 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R4665:4668 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R4654:4654 iris.base_logic.lib.invariants <> E:40 var
+R4658:4660 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R4657:4657 iris.base_logic.lib.invariants <> E:40 var
+R4661:4663 stdpp.base <> :::'↑'_x not
+R4664:4664 iris.base_logic.lib.invariants <> N:39 var
+R4676:4681 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4710:4710 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4669:4671 iris.base_logic.lib.invariants <> inv def
+R4675:4675 iris.base_logic.lib.invariants <> P:41 var
+R4673:4673 iris.base_logic.lib.invariants <> N:39 var
+R4686:4688 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4697:4698 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4700:4705 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4682:4684 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4685:4685 iris.base_logic.lib.invariants <> P:41 var
+R4690:4692 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R4689:4689 iris.base_logic.lib.invariants <> E:40 var
+R4693:4695 stdpp.base <> :::'↑'_x not
+R4696:4696 iris.base_logic.lib.invariants <> N:39 var
+R4699:4699 iris.base_logic.lib.invariants <> E:40 var
+R4706:4709 iris.bi.interface <> ::bi_scope:'True' not
+R4636:4640 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R4632:4634 stdpp.base <> :::'↑'_x not
+R4635:4635 iris.base_logic.lib.invariants <> N:39 var
+R4641:4641 iris.base_logic.lib.invariants <> E:40 var
+R4744:4761 iris.base_logic.lib.invariants <> own_inv_alloc_open thm
+R4744:4761 iris.base_logic.lib.invariants <> own_inv_alloc_open thm
+R4799:4812 iris.base_logic.lib.invariants <> own_inv_to_inv thm
+R4799:4812 iris.base_logic.lib.invariants <> own_inv_to_inv thm
+prf 4837:4843 <> inv_acc
+binder 4845:4845 <> E:42
+binder 4847:4847 <> N:43
+binder 4849:4849 <> P:44
+R4867:4871 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4879:4881 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R4883:4883 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R4892:4897 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R4872:4874 iris.base_logic.lib.invariants <> inv def
+R4878:4878 iris.base_logic.lib.invariants <> P:44 var
+R4876:4876 iris.base_logic.lib.invariants <> N:43 var
+R4882:4882 iris.base_logic.lib.invariants <> E:42 var
+R4885:4887 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R4884:4884 iris.base_logic.lib.invariants <> E:42 var
+R4888:4890 stdpp.base <> :::'↑'_x not
+R4891:4891 iris.base_logic.lib.invariants <> N:43 var
+R4903:4908 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4937:4937 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4898:4901 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4902:4902 iris.base_logic.lib.invariants <> P:44 var
+R4914:4916 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4925:4925 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4927:4932 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R4909:4912 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4913:4913 iris.base_logic.lib.invariants <> P:44 var
+R4918:4920 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R4917:4917 iris.base_logic.lib.invariants <> E:42 var
+R4921:4923 stdpp.base <> :::'↑'_x not
+R4924:4924 iris.base_logic.lib.invariants <> N:43 var
+R4926:4926 iris.base_logic.lib.invariants <> E:42 var
+R4933:4936 iris.bi.interface <> ::bi_scope:'True' not
+R4861:4865 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R4857:4859 stdpp.base <> :::'↑'_x not
+R4860:4860 iris.base_logic.lib.invariants <> N:43 var
+R4866:4866 iris.base_logic.lib.invariants <> E:42 var
+R4961:4966 iris.base_logic.lib.invariants <> inv_eq def
+R4969:4975 iris.base_logic.lib.invariants <> inv_def def
+R4961:4966 iris.base_logic.lib.invariants <> inv_eq def
+R4961:4966 iris.base_logic.lib.invariants <> inv_eq def
+R4969:4975 iris.base_logic.lib.invariants <> inv_def def
+R4969:4975 iris.base_logic.lib.invariants <> inv_def def
+prf 5029:5039 <> inv_combine
+binder 5041:5042 <> N1:45
+binder 5044:5045 <> N2:46
+binder 5047:5047 <> N:47
+binder 5049:5049 <> P:48
+binder 5051:5051 <> Q:49
+R5067:5075 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5109:5117 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5126:5131 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R5118:5120 iris.base_logic.lib.invariants <> inv def
+R5125:5125 iris.base_logic.lib.invariants <> P:48 var
+R5122:5123 iris.base_logic.lib.invariants <> N1:45 var
+R5140:5145 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R5132:5134 iris.base_logic.lib.invariants <> inv def
+R5139:5139 iris.base_logic.lib.invariants <> Q:49 var
+R5136:5137 iris.base_logic.lib.invariants <> N2:46 var
+R5146:5148 iris.base_logic.lib.invariants <> inv def
+R5154:5158 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5153:5153 iris.base_logic.lib.invariants <> P:48 var
+R5159:5159 iris.base_logic.lib.invariants <> Q:49 var
+R5150:5150 iris.base_logic.lib.invariants <> N:47 var
+R5091:5096 stdpp.base <> ::stdpp_scope:x_'⊆@{'_x_'}'_x not
+R5103:5104 stdpp.base <> ::stdpp_scope:x_'⊆@{'_x_'}'_x not
+R5097:5102 stdpp.coPset <> coPset def
+R5081:5085 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R5076:5078 stdpp.base <> :::'↑'_x not
+R5079:5080 iris.base_logic.lib.invariants <> N1:45 var
+R5086:5088 stdpp.base <> :::'↑'_x not
+R5089:5090 iris.base_logic.lib.invariants <> N2:46 var
+R5105:5107 stdpp.base <> :::'↑'_x not
+R5108:5108 iris.base_logic.lib.invariants <> N:47 var
+R5061:5064 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R5059:5060 iris.base_logic.lib.invariants <> N1:45 var
+R5065:5066 iris.base_logic.lib.invariants <> N2:46 var
+R5184:5189 iris.base_logic.lib.invariants <> inv_eq def
+R5184:5189 iris.base_logic.lib.invariants <> inv_eq def
+R5184:5189 iris.base_logic.lib.invariants <> inv_eq def
+R5249:5249 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5257:5262 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5268:5268 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5249:5249 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5257:5262 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5268:5268 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5315:5315 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5323:5328 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5334:5334 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5315:5315 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5323:5328 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5334:5334 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5383:5397 iris.bi.updates <> fupd_mask_intro thm
+R5383:5397 iris.bi.updates <> fupd_mask_intro thm
+R5478:5478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5488:5493 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5498:5498 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5478:5478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5488:5493 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5498:5498 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+prf 5544:5560 <> inv_combine_dup_l
+binder 5562:5562 <> N:50
+binder 5564:5564 <> P:51
+binder 5566:5566 <> Q:52
+R5594:5603 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R5574:5578 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R5593:5593 iris.bi.derived_connectives <> ::bi_scope:'□'_x not
+R5580:5585 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R5579:5579 iris.base_logic.lib.invariants <> P:51 var
+R5587:5591 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5586:5586 iris.base_logic.lib.invariants <> P:51 var
+R5592:5592 iris.base_logic.lib.invariants <> P:51 var
+R5611:5616 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R5604:5606 iris.base_logic.lib.invariants <> inv def
+R5610:5610 iris.base_logic.lib.invariants <> P:51 var
+R5608:5608 iris.base_logic.lib.invariants <> N:50 var
+R5624:5629 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R5617:5619 iris.base_logic.lib.invariants <> inv def
+R5623:5623 iris.base_logic.lib.invariants <> Q:52 var
+R5621:5621 iris.base_logic.lib.invariants <> N:50 var
+R5630:5632 iris.base_logic.lib.invariants <> inv def
+R5638:5642 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5637:5637 iris.base_logic.lib.invariants <> P:51 var
+R5643:5643 iris.base_logic.lib.invariants <> Q:52 var
+R5634:5634 iris.base_logic.lib.invariants <> N:50 var
+R5668:5673 iris.base_logic.lib.invariants <> inv_eq def
+R5668:5673 iris.base_logic.lib.invariants <> inv_eq def
+R5668:5673 iris.base_logic.lib.invariants <> inv_eq def
+R5726:5726 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5734:5739 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5746:5746 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5726:5726 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5734:5739 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5746:5746 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5781:5781 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5789:5794 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5799:5799 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5781:5781 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5789:5794 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5799:5799 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5823:5823 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5833:5838 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5843:5843 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5823:5823 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5833:5838 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5843:5843 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5861:5861 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5869:5874 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5881:5881 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5861:5861 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5869:5874 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5881:5881 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+inst 6009:6020 <> into_inv_inv
+binder 6022:6022 <> N:53
+binder 6024:6024 <> P:54
+R6028:6034 iris.proofmode.classes <> IntoInv class
+R6046:6046 iris.base_logic.lib.invariants <> N:53 var
+R6037:6039 iris.base_logic.lib.invariants <> inv def
+R6043:6043 iris.base_logic.lib.invariants <> P:54 var
+R6041:6041 iris.base_logic.lib.invariants <> N:53 var
+inst 6074:6085 <> into_acc_inv
+binder 6087:6087 <> N:55
+binder 6089:6089 <> P:56
+binder 6091:6091 <> E:57
+R6098:6104 iris.proofmode.classes <> IntoAcc class
+R6261:6263 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6270:6271 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6268:6269 Coq.Program.Syntax <> ::type_scope:'()' not
+R6272:6275 Coq.Init.Datatypes <> None constr
+R6238:6240 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6247:6248 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6245:6246 Coq.Program.Syntax <> ::type_scope:'()' not
+R6250:6253 iris.bi.interface <> ::bi_scope:'▷'_x not
+R6254:6254 iris.base_logic.lib.invariants <> P:56 var
+R6215:6217 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6224:6225 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6222:6223 Coq.Program.Syntax <> ::type_scope:'()' not
+R6227:6230 iris.bi.interface <> ::bi_scope:'▷'_x not
+R6231:6231 iris.base_logic.lib.invariants <> P:56 var
+R6181:6184 iris.bi.updates <> fupd def
+R6199:6199 iris.base_logic.lib.invariants <> E:57 var
+R6188:6192 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R6187:6187 iris.base_logic.lib.invariants <> E:57 var
+R6193:6195 stdpp.base <> :::'↑'_x not
+R6196:6196 iris.base_logic.lib.invariants <> N:55 var
+R6159:6162 iris.bi.updates <> fupd def
+R6168:6172 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R6167:6167 iris.base_logic.lib.invariants <> E:57 var
+R6173:6175 stdpp.base <> :::'↑'_x not
+R6176:6176 iris.base_logic.lib.invariants <> N:55 var
+R6164:6164 iris.base_logic.lib.invariants <> E:57 var
+R6153:6156 iris.bi.interface <> ::bi_scope:'True' not
+R6145:6149 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R6141:6143 stdpp.base <> :::'↑'_x not
+R6144:6144 iris.base_logic.lib.invariants <> N:55 var
+R6150:6150 iris.base_logic.lib.invariants <> E:57 var
+R6119:6121 iris.base_logic.lib.invariants <> inv def
+R6125:6125 iris.base_logic.lib.invariants <> P:56 var
+R6123:6123 iris.base_logic.lib.invariants <> N:55 var
+R6112:6115 Coq.Init.Datatypes <> unit ind
+R6300:6305 iris.base_logic.lib.invariants <> inv_eq def
+R6308:6314 iris.proofmode.classes <> IntoAcc class
+R6317:6324 iris.proofmode.classes <> accessor def
+R6326:6338 iris.bi.derived_laws bi exist_unit thm
+R6300:6305 iris.base_logic.lib.invariants <> inv_eq def
+R6300:6305 iris.base_logic.lib.invariants <> inv_eq def
+R6308:6314 iris.proofmode.classes <> IntoAcc class
+R6308:6314 iris.proofmode.classes <> IntoAcc class
+R6317:6324 iris.proofmode.classes <> accessor def
+R6317:6324 iris.proofmode.classes <> accessor def
+R6326:6338 iris.bi.derived_laws bi exist_unit thm
+R6326:6338 iris.bi.derived_laws bi exist_unit thm
+prf 6436:6449 <> inv_acc_strong
+binder 6451:6451 <> E:58
+binder 6453:6453 <> N:59
+binder 6455:6455 <> P:60
+R6473:6477 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R6485:6487 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R6489:6489 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R6498:6503 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R6478:6480 iris.base_logic.lib.invariants <> inv def
+R6484:6484 iris.base_logic.lib.invariants <> P:60 var
+R6482:6482 iris.base_logic.lib.invariants <> N:59 var
+R6488:6488 iris.base_logic.lib.invariants <> E:58 var
+R6491:6493 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R6490:6490 iris.base_logic.lib.invariants <> E:58 var
+R6494:6496 stdpp.base <> :::'↑'_x not
+R6497:6497 iris.base_logic.lib.invariants <> N:59 var
+R6509:6513 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6504:6507 iris.bi.interface <> ::bi_scope:'▷'_x not
+R6508:6508 iris.base_logic.lib.invariants <> P:60 var
+R6514:6517 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+R6520:6521 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+binder 6518:6519 <> E':61
+R6527:6529 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R6532:6532 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R6544:6549 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R6522:6525 iris.bi.interface <> ::bi_scope:'▷'_x not
+R6526:6526 iris.base_logic.lib.invariants <> P:60 var
+R6530:6531 iris.base_logic.lib.invariants <> E':61 var
+R6537:6541 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R6533:6535 stdpp.base <> :::'↑'_x not
+R6536:6536 iris.base_logic.lib.invariants <> N:59 var
+R6542:6543 iris.base_logic.lib.invariants <> E':61 var
+R6550:6553 iris.bi.interface <> ::bi_scope:'True' not
+R6467:6471 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R6463:6465 stdpp.base <> :::'↑'_x not
+R6466:6466 iris.base_logic.lib.invariants <> N:59 var
+R6472:6472 iris.base_logic.lib.invariants <> E:58 var
+R6604:6604 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6622:6627 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6634:6634 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6605:6611 iris.base_logic.lib.invariants <> inv_acc thm
+R6614:6617 stdpp.base <> :::'↑'_x not
+R6604:6604 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6622:6627 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6634:6634 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6605:6611 iris.base_logic.lib.invariants <> inv_acc thm
+R6614:6617 stdpp.base <> :::'↑'_x not
+R6668:6684 stdpp.sets <> difference_diag_L thm
+R6668:6684 stdpp.sets <> difference_diag_L thm
+R6668:6684 stdpp.sets <> difference_diag_L thm
+R6702:6702 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6738:6743 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6747:6747 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6703:6719 iris.bi.updates <> fupd_mask_frame_r thm
+R6727:6731 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R6732:6735 stdpp.base <> :::'↑'_x not
+R6702:6702 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6738:6743 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6747:6747 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6703:6719 iris.bi.updates <> fupd_mask_frame_r thm
+R6727:6731 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R6732:6735 stdpp.base <> :::'↑'_x not
+R6787:6795 stdpp.base <> left_id_L thm
+R6798:6815 stdpp.sets <> union_difference_L thm
+R6787:6795 stdpp.base <> left_id_L thm
+R6787:6795 stdpp.base <> left_id_L thm
+R6798:6815 stdpp.sets <> union_difference_L thm
+R6798:6815 stdpp.sets <> union_difference_L thm
+R6891:6891 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6916:6921 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6930:6930 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6892:6908 iris.bi.updates <> fupd_mask_frame_r thm
+R6891:6891 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6916:6921 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6930:6930 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6892:6908 iris.bi.updates <> fupd_mask_frame_r thm
+R6973:6981 stdpp.base <> left_id_L thm
+R6973:6981 stdpp.base <> left_id_L thm
+R6973:6981 stdpp.base <> left_id_L thm
+prf 7000:7015 <> inv_acc_timeless
+binder 7017:7017 <> E:62
+binder 7019:7019 <> N:63
+binder 7021:7021 <> P:64
+R7026:7033 iris.bi.derived_connectives <> Timeless class
+R7035:7035 iris.base_logic.lib.invariants <> P:64 var
+binder 7025:7035 <> Timeless0:65
+R7054:7058 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R7066:7068 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R7070:7070 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R7079:7084 iris.bi.updates <> ::stdpp_scope:x_'={'_x_','_x_'}=∗'_x not
+R7059:7061 iris.base_logic.lib.invariants <> inv def
+R7065:7065 iris.base_logic.lib.invariants <> P:64 var
+R7063:7063 iris.base_logic.lib.invariants <> N:63 var
+R7069:7069 iris.base_logic.lib.invariants <> E:62 var
+R7072:7074 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R7071:7071 iris.base_logic.lib.invariants <> E:62 var
+R7075:7077 stdpp.base <> :::'↑'_x not
+R7078:7078 iris.base_logic.lib.invariants <> N:63 var
+R7086:7091 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7116:7116 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7085:7085 iris.base_logic.lib.invariants <> P:64 var
+R7093:7095 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R7104:7104 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R7106:7111 iris.bi.updates <> ::bi_scope:x_'={'_x_','_x_'}=∗'_x not
+R7092:7092 iris.base_logic.lib.invariants <> P:64 var
+R7097:7099 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R7096:7096 iris.base_logic.lib.invariants <> E:62 var
+R7100:7102 stdpp.base <> :::'↑'_x not
+R7103:7103 iris.base_logic.lib.invariants <> N:63 var
+R7105:7105 iris.base_logic.lib.invariants <> E:62 var
+R7112:7115 iris.bi.interface <> ::bi_scope:'True' not
+R7048:7052 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R7044:7046 stdpp.base <> :::'↑'_x not
+R7047:7047 iris.base_logic.lib.invariants <> N:63 var
+R7053:7053 iris.base_logic.lib.invariants <> E:62 var
+R7157:7157 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7165:7170 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7177:7177 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7158:7164 iris.base_logic.lib.invariants <> inv_acc thm
+R7157:7157 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7165:7170 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7177:7177 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7158:7164 iris.base_logic.lib.invariants <> inv_acc thm
+prf 7270:7280 <> inv_split_l
+binder 7282:7282 <> N:66
+binder 7284:7284 <> P:67
+binder 7286:7286 <> Q:68
+R7305:7310 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7290:7292 iris.base_logic.lib.invariants <> inv def
+R7298:7302 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7297:7297 iris.base_logic.lib.invariants <> P:67 var
+R7303:7303 iris.base_logic.lib.invariants <> Q:68 var
+R7294:7294 iris.base_logic.lib.invariants <> N:66 var
+R7311:7313 iris.base_logic.lib.invariants <> inv def
+R7317:7317 iris.base_logic.lib.invariants <> P:67 var
+R7315:7315 iris.base_logic.lib.invariants <> N:66 var
+R7355:7363 iris.base_logic.lib.invariants <> inv_alter thm
+R7355:7363 iris.base_logic.lib.invariants <> inv_alter thm
+prf 7417:7427 <> inv_split_r
+binder 7429:7429 <> N:69
+binder 7431:7431 <> P:70
+binder 7433:7433 <> Q:71
+R7452:7457 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7437:7439 iris.base_logic.lib.invariants <> inv def
+R7445:7449 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7444:7444 iris.base_logic.lib.invariants <> P:70 var
+R7450:7450 iris.base_logic.lib.invariants <> Q:71 var
+R7441:7441 iris.base_logic.lib.invariants <> N:69 var
+R7458:7460 iris.base_logic.lib.invariants <> inv def
+R7464:7464 iris.base_logic.lib.invariants <> Q:71 var
+R7462:7462 iris.base_logic.lib.invariants <> N:69 var
+R7489:7492 stdpp.base <> comm def
+R7489:7492 stdpp.base <> comm def
+R7489:7492 stdpp.base <> comm def
+R7509:7519 iris.base_logic.lib.invariants <> inv_split_l thm
+R7509:7519 iris.base_logic.lib.invariants <> inv_split_l thm
+prf 7537:7545 <> inv_split
+binder 7547:7547 <> N:72
+binder 7549:7549 <> P:73
+binder 7551:7551 <> Q:74
+R7570:7575 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7555:7557 iris.base_logic.lib.invariants <> inv def
+R7563:7567 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7562:7562 iris.base_logic.lib.invariants <> P:73 var
+R7568:7568 iris.base_logic.lib.invariants <> Q:74 var
+R7559:7559 iris.base_logic.lib.invariants <> N:72 var
+R7583:7587 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7576:7578 iris.base_logic.lib.invariants <> inv def
+R7582:7582 iris.base_logic.lib.invariants <> P:73 var
+R7580:7580 iris.base_logic.lib.invariants <> N:72 var
+R7588:7590 iris.base_logic.lib.invariants <> inv def
+R7594:7594 iris.base_logic.lib.invariants <> Q:74 var
+R7592:7592 iris.base_logic.lib.invariants <> N:72 var
+R7639:7639 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7651:7656 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7660:7660 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7640:7650 iris.base_logic.lib.invariants <> inv_split_l thm
+R7639:7639 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7651:7656 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7660:7660 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7640:7650 iris.base_logic.lib.invariants <> inv_split_l thm
+R7685:7685 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7697:7702 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7706:7706 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7686:7696 iris.base_logic.lib.invariants <> inv_split_r thm
+R7685:7685 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7697:7702 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7706:7706 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7686:7696 iris.base_logic.lib.invariants <> inv_split_r thm
+R7728:7730 iris.base_logic.lib.invariants inv <> sec

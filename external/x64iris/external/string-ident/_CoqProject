@@ -1,0 +1,3 @@
+-Q theories iris_string_ident
+
+theories/ltac2_string_ident.v

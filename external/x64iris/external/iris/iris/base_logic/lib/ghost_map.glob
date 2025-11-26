@@ -1,0 +1,1242 @@
+DIGEST c0d29211a0dcb53618b2d00a47a3a731
+Firis.base_logic.lib.ghost_map
+R266:275 iris.bi.lib.fractional <> <> lib
+R313:321 iris.proofmode.proofmode <> <> lib
+R357:365 iris.algebra.lib.gmap_view <> <> lib
+R401:405 iris.algebra.dfrac <> <> lib
+R448:450 iris.base_logic.lib.own <> <> lib
+R486:492 iris.prelude.options <> <> lib
+constr 659:667 <> GhostMapG
+rec 614:623 <> ghost_mapG
+proj 673:685 <> ghost_map_inG
+binder 625:626 <> Σ:1
+binder 629:629 <> K:2
+binder 631:631 <> V:3
+R643:651 stdpp.countable <> Countable class
+R653:653 iris.base_logic.lib.ghost_map <> K:2 var
+binder 643:653 <> H:5
+R690:692 iris.base_logic.lib.own <> inG class
+R698:707 iris.algebra.lib.gmap_view <> gmap_viewR def
+R712:719 iris.algebra.ofe <> leibnizO syndef
+R721:721 iris.base_logic.lib.ghost_map <> V:3 var
+R709:709 iris.base_logic.lib.ghost_map <> K:2 var
+R694:695 iris.base_logic.lib.ghost_map <> Σ:1 var
+def 740:750 <> ghost_mapΣ
+binder 753:753 <> K:8
+binder 755:755 <> V:9
+R767:775 stdpp.countable <> Countable class
+R777:777 iris.base_logic.lib.ghost_map <> K:8 var
+binder 767:777 <> H:11
+R782:790 iris.base_logic.lib.iprop <> gFunctors def
+R797:799 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R836:837 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R800:807 iris.base_logic.lib.iprop <> GFunctor constr
+R810:819 iris.algebra.lib.gmap_view <> gmap_viewR def
+R824:831 iris.algebra.ofe <> leibnizO syndef
+R833:833 iris.base_logic.lib.ghost_map <> V:9 var
+R821:821 iris.base_logic.lib.ghost_map <> K:8 var
+inst 857:872 <> subG_ghost_mapΣ
+binder 874:875 <> Σ:12
+binder 878:878 <> K:13
+binder 880:880 <> V:14
+R892:900 stdpp.countable <> Countable class
+R902:902 iris.base_logic.lib.ghost_map <> K:13 var
+binder 892:902 <> H:16
+R934:938 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R939:948 iris.base_logic.lib.ghost_map <> ghost_mapG class
+R955:955 iris.base_logic.lib.ghost_map <> V:14 var
+R953:953 iris.base_logic.lib.ghost_map <> K:13 var
+R950:951 iris.base_logic.lib.ghost_map <> Σ:12 var
+R909:912 iris.base_logic.lib.iprop <> subG class
+R932:933 iris.base_logic.lib.ghost_map <> Σ:12 var
+R915:925 iris.base_logic.lib.ghost_map <> ghost_mapΣ def
+R929:929 iris.base_logic.lib.ghost_map <> V:14 var
+R927:927 iris.base_logic.lib.ghost_map <> K:13 var
+sec 990:1000 <> definitions
+R1015:1024 iris.base_logic.lib.ghost_map <> ghost_mapG class
+binder 1026:1027 <> Σ:17
+binder 1029:1029 <> K:18
+binder 1031:1031 <> V:19
+binder 1015:1031 <> H0:22
+def 1049:1066 <> ghost_map_auth_def
+R1074:1078 iris.base_logic.lib.iprop <> gname def
+binder 1069:1070 <> γ:23
+R1086:1087 stdpp.numbers <> Qp rec
+binder 1082:1082 <> q:24
+R1095:1098 stdpp.gmap <> gmap rec
+R1102:1102 iris.base_logic.lib.ghost_map <> definitions.V var
+R1100:1100 iris.base_logic.lib.ghost_map <> definitions.K var
+binder 1091:1091 <> m:25
+R1107:1111 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1113:1114 iris.base_logic.lib.ghost_map <> definitions.Σ var
+R1123:1125 iris.base_logic.lib.own <> own def
+R1131:1144 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R1164:1164 iris.base_logic.lib.ghost_map <> m:25 var
+R1162:1162 iris.base_logic.lib.ghost_map <> q:24 var
+R1150:1157 iris.algebra.ofe <> leibnizO syndef
+R1159:1159 iris.base_logic.lib.ghost_map <> definitions.V var
+R1127:1128 iris.base_logic.lib.ghost_map <> γ:23 var
+def 1181:1198 <> ghost_map_auth_aux
+R1202:1205 stdpp.base <> seal rec
+R1209:1226 iris.base_logic.lib.ghost_map <> ghost_map_auth_def def
+def 1267:1280 <> ghost_map_auth
+R1305:1310 stdpp.base <> unseal proj
+R1285:1302 iris.base_logic.lib.ghost_map <> ghost_map_auth_aux def
+def 1327:1343 <> ghost_map_auth_eq
+R1362:1364 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1348:1361 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R1366:1383 iris.base_logic.lib.ghost_map <> ghost_map_auth_def def
+R1408:1414 stdpp.base <> seal_eq proj
+R1388:1405 iris.base_logic.lib.ghost_map <> ghost_map_auth_aux def
+def 1432:1449 <> ghost_map_elem_def
+R1457:1461 iris.base_logic.lib.iprop <> gname def
+binder 1452:1453 <> γ:26
+R1469:1469 iris.base_logic.lib.ghost_map <> definitions.K var
+binder 1465:1465 <> k:27
+R1478:1482 iris.algebra.dfrac <> dfrac ind
+binder 1473:1474 <> dq:28
+R1490:1490 iris.base_logic.lib.ghost_map <> definitions.V var
+binder 1486:1486 <> v:29
+R1495:1499 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1501:1502 iris.base_logic.lib.ghost_map <> definitions.Σ var
+R1511:1513 iris.base_logic.lib.own <> own def
+R1519:1532 iris.algebra.lib.gmap_view <> gmap_view_frag def
+R1555:1555 iris.base_logic.lib.ghost_map <> v:29 var
+R1552:1553 iris.base_logic.lib.ghost_map <> dq:28 var
+R1550:1550 iris.base_logic.lib.ghost_map <> k:27 var
+R1538:1545 iris.algebra.ofe <> leibnizO syndef
+R1547:1547 iris.base_logic.lib.ghost_map <> definitions.V var
+R1515:1516 iris.base_logic.lib.ghost_map <> γ:26 var
+def 1572:1589 <> ghost_map_elem_aux
+R1593:1596 stdpp.base <> seal rec
+R1600:1617 iris.base_logic.lib.ghost_map <> ghost_map_elem_def def
+def 1658:1671 <> ghost_map_elem
+R1696:1701 stdpp.base <> unseal proj
+R1676:1693 iris.base_logic.lib.ghost_map <> ghost_map_elem_aux def
+def 1718:1734 <> ghost_map_elem_eq
+R1753:1755 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1739:1752 iris.base_logic.lib.ghost_map <> ghost_map_elem def
+R1757:1774 iris.base_logic.lib.ghost_map <> ghost_map_elem_def def
+R1799:1805 stdpp.base <> seal_eq proj
+R1779:1796 iris.base_logic.lib.ghost_map <> ghost_map_elem_aux def
+R1813:1823 iris.base_logic.lib.ghost_map definitions <> sec
+R1958:1971 iris.base_logic.lib.ghost_map <> ghost_map_elem def
+not 1932:1932 <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x
+R2112:2116 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2119:2120 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2131:2132 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2121:2128 iris.algebra.dfrac <> DfracOwn constr
+not 2085:2085 <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x
+R2259:2263 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R2266:2268 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R2270:2271 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+not 2238:2238 <> ::bi_scope:x_'↪['_x_']'_x
+R2380:2384 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2387:2388 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2403:2404 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2389:2402 iris.algebra.dfrac <> DfracDiscarded constr
+not 2356:2356 <> ::bi_scope:x_'↪['_x_']□'_x
+R2487:2503 iris.base_logic.lib.ghost_map <> ghost_map_auth_eq def
+R2506:2523 iris.base_logic.lib.ghost_map <> ghost_map_auth_def def
+R2528:2544 iris.base_logic.lib.ghost_map <> ghost_map_elem_eq def
+R2547:2564 iris.base_logic.lib.ghost_map <> ghost_map_elem_def def
+sec 2576:2581 <> lemmas
+R2596:2605 iris.base_logic.lib.ghost_map <> ghost_mapG class
+binder 2607:2608 <> Σ:30
+binder 2610:2610 <> K:31
+binder 2612:2612 <> V:32
+binder 2596:2612 <> H0:35
+R2638:2638 iris.base_logic.lib.ghost_map <> lemmas.K var
+R2646:2646 iris.base_logic.lib.ghost_map <> lemmas.V var
+R2655:2659 iris.algebra.dfrac <> dfrac ind
+R2667:2668 stdpp.numbers <> Qp rec
+R2676:2679 stdpp.gmap <> gmap rec
+R2683:2683 iris.base_logic.lib.ghost_map <> lemmas.V var
+R2681:2681 iris.base_logic.lib.ghost_map <> lemmas.K var
+inst 2747:2769 <> ghost_map_elem_timeless
+binder 2771:2771 <> k:36
+binder 2773:2774 <> γ:37
+binder 2776:2777 <> dq:38
+binder 2779:2779 <> v:39
+R2783:2790 iris.bi.derived_connectives <> Timeless class
+R2794:2798 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2801:2802 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2805:2806 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R2799:2800 iris.base_logic.lib.ghost_map <> γ:37 var
+R2793:2793 iris.base_logic.lib.ghost_map <> k:36 var
+R2803:2804 iris.base_logic.lib.ghost_map <> dq:38 var
+R2807:2807 iris.base_logic.lib.ghost_map <> v:39 var
+inst 2860:2884 <> ghost_map_elem_persistent
+binder 2886:2886 <> k:40
+binder 2888:2889 <> γ:41
+binder 2891:2891 <> v:42
+R2895:2904 iris.bi.derived_connectives <> Persistent class
+R2908:2912 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R2915:2919 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R2913:2914 iris.base_logic.lib.ghost_map <> γ:41 var
+R2907:2907 iris.base_logic.lib.ghost_map <> k:40 var
+R2920:2920 iris.base_logic.lib.ghost_map <> v:42 var
+inst 2973:2997 <> ghost_map_elem_fractional
+binder 2999:2999 <> k:43
+binder 3001:3002 <> γ:44
+binder 3004:3004 <> v:45
+R3008:3017 iris.bi.lib.fractional <> Fractional class
+R3020:3022 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R3024:3025 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 3023:3023 <> q:46
+R3027:3031 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3034:3036 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3038:3039 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3032:3033 iris.base_logic.lib.ghost_map <> γ:44 var
+R3026:3026 iris.base_logic.lib.ghost_map <> k:43 var
+R3037:3037 iris.base_logic.lib.ghost_map <> q:46 var
+R3040:3040 iris.base_logic.lib.ghost_map <> v:45 var
+R3084:3089 iris.base_logic.lib.own <> own_op thm
+R3091:3108 iris.algebra.lib.gmap_view <> gmap_view_frag_add thm
+R3084:3089 iris.base_logic.lib.own <> own_op thm
+R3084:3089 iris.base_logic.lib.own <> own_op thm
+R3091:3108 iris.algebra.lib.gmap_view <> gmap_view_frag_add thm
+R3091:3108 iris.algebra.lib.gmap_view <> gmap_view_frag_add thm
+inst 3137:3164 <> ghost_map_elem_as_fractional
+binder 3166:3166 <> k:47
+binder 3168:3169 <> γ:48
+binder 3171:3171 <> q:49
+binder 3173:3173 <> v:50
+R3181:3192 iris.bi.lib.fractional <> AsFractional class
+R3238:3238 iris.base_logic.lib.ghost_map <> q:49 var
+R3213:3215 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R3217:3218 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 3216:3216 <> q:51
+R3220:3224 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3227:3229 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3231:3232 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3225:3226 iris.base_logic.lib.ghost_map <> γ:48 var
+R3219:3219 iris.base_logic.lib.ghost_map <> k:47 var
+R3230:3230 iris.base_logic.lib.ghost_map <> q:51 var
+R3233:3233 iris.base_logic.lib.ghost_map <> v:50 var
+R3196:3200 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3203:3205 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3207:3208 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{#'_x_'}'_x not
+R3201:3202 iris.base_logic.lib.ghost_map <> γ:48 var
+R3195:3195 iris.base_logic.lib.ghost_map <> k:47 var
+R3206:3206 iris.base_logic.lib.ghost_map <> q:49 var
+R3209:3209 iris.base_logic.lib.ghost_map <> v:50 var
+prf 3298:3319 <> ghost_map_elems_unseal
+binder 3321:3322 <> γ:52
+binder 3324:3324 <> m:53
+binder 3326:3327 <> dq:54
+R3335:3335 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R3376:3387 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R3336:3345 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3347:3351 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3353:3357 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3359:3360 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 3346:3346 <> k:55
+binder 3352:3352 <> v:56
+R3362:3366 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3369:3370 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3373:3374 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3367:3368 iris.base_logic.lib.ghost_map <> γ:52 var
+R3361:3361 iris.base_logic.lib.ghost_map <> k:55 var
+R3371:3372 iris.base_logic.lib.ghost_map <> dq:54 var
+R3375:3375 iris.base_logic.lib.ghost_map <> v:56 var
+R3358:3358 iris.base_logic.lib.ghost_map <> m:53 var
+R3388:3390 iris.base_logic.lib.own <> own def
+R3396:3397 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3400:3405 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3407:3409 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3411:3415 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3417:3418 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R3398:3399 iris.algebra.cmra <> op def
+binder 3406:3406 <> k:57
+binder 3410:3410 <> v:58
+R3419:3432 iris.algebra.lib.gmap_view <> gmap_view_frag def
+R3455:3455 iris.base_logic.lib.ghost_map <> v:58 var
+R3452:3453 iris.base_logic.lib.ghost_map <> dq:54 var
+R3450:3450 iris.base_logic.lib.ghost_map <> k:57 var
+R3438:3445 iris.algebra.ofe <> leibnizO syndef
+R3447:3447 iris.base_logic.lib.ghost_map <> lemmas.V var
+R3416:3416 iris.base_logic.lib.ghost_map <> m:53 var
+R3392:3393 iris.base_logic.lib.ghost_map <> γ:52 var
+R3490:3495 stdpp.base <> decide def
+R3499:3501 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3502:3504 stdpp.base <> ::stdpp_scope:'∅' not
+R3490:3495 stdpp.base <> decide def
+R3499:3501 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3502:3504 stdpp.base <> ::stdpp_scope:'∅' not
+R3536:3548 iris.algebra.big_op <> big_opM_empty thm
+R3536:3548 iris.algebra.big_op <> big_opM_empty thm
+R3536:3548 iris.algebra.big_op <> big_opM_empty thm
+R3536:3548 iris.algebra.big_op <> big_opM_empty thm
+R3536:3548 iris.algebra.big_op <> big_opM_empty thm
+R3571:3578 iris.base_logic.lib.own <> own_unit thm
+R3571:3578 iris.base_logic.lib.own <> own_unit thm
+R3595:3605 iris.base_logic.lib.own <> big_opM_own thm
+R3595:3605 iris.base_logic.lib.own <> big_opM_own thm
+R3595:3605 iris.base_logic.lib.own <> big_opM_own thm
+prf 3646:3665 <> ghost_map_elem_valid
+binder 3667:3667 <> k:59
+binder 3669:3670 <> γ:60
+binder 3672:3673 <> dq:61
+binder 3675:3675 <> v:62
+R3694:3699 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R3680:3684 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3687:3688 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3691:3692 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3685:3686 iris.base_logic.lib.ghost_map <> γ:60 var
+R3679:3679 iris.base_logic.lib.ghost_map <> k:59 var
+R3689:3690 iris.base_logic.lib.ghost_map <> dq:61 var
+R3693:3693 iris.base_logic.lib.ghost_map <> v:62 var
+R3700:3702 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3709:3711 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3703:3706 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R3707:3708 iris.base_logic.lib.ghost_map <> dq:61 var
+R3766:3766 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3776:3781 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3789:3789 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3767:3775 iris.base_logic.lib.own <> own_valid thm
+R3797:3816 iris.algebra.lib.gmap_view <> gmap_view_frag_valid thm
+R3766:3766 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3776:3781 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3789:3789 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3767:3775 iris.base_logic.lib.own <> own_valid thm
+R3797:3816 iris.algebra.lib.gmap_view <> gmap_view_frag_valid thm
+prf 3844:3865 <> ghost_map_elem_valid_2
+binder 3867:3867 <> k:63
+binder 3869:3870 <> γ:64
+binder 3872:3874 <> dq1:65
+binder 3876:3878 <> dq2:66
+binder 3880:3881 <> v1:67
+binder 3883:3884 <> v2:68
+R3909:3914 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R3893:3897 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3900:3901 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3905:3906 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3898:3899 iris.base_logic.lib.ghost_map <> γ:64 var
+R3892:3892 iris.base_logic.lib.ghost_map <> k:63 var
+R3902:3904 iris.base_logic.lib.ghost_map <> dq1:65 var
+R3907:3908 iris.base_logic.lib.ghost_map <> v1:67 var
+R3932:3937 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R3916:3920 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3923:3924 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3928:3929 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R3921:3922 iris.base_logic.lib.ghost_map <> γ:64 var
+R3915:3915 iris.base_logic.lib.ghost_map <> k:63 var
+R3925:3927 iris.base_logic.lib.ghost_map <> dq2:66 var
+R3930:3931 iris.base_logic.lib.ghost_map <> v2:68 var
+R3938:3940 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3970:3972 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3958:3962 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R3941:3945 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R3957:3957 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R3949:3953 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R3946:3948 iris.base_logic.lib.ghost_map <> dq1:65 var
+R3954:3956 iris.base_logic.lib.ghost_map <> dq2:66 var
+R3965:3967 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3963:3964 iris.base_logic.lib.ghost_map <> v1:67 var
+R3968:3969 iris.base_logic.lib.ghost_map <> v2:68 var
+R4027:4027 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4039:4044 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4052:4052 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4028:4038 iris.base_logic.lib.own <> own_valid_2 thm
+R4060:4084 iris.algebra.lib.gmap_view <> gmap_view_frag_op_valid_L thm
+R4027:4027 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4039:4044 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4052:4052 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4028:4038 iris.base_logic.lib.own <> own_valid_2 thm
+R4060:4084 iris.algebra.lib.gmap_view <> gmap_view_frag_op_valid_L thm
+prf 4112:4131 <> ghost_map_elem_agree
+binder 4133:4133 <> k:69
+binder 4135:4136 <> γ:70
+binder 4138:4140 <> dq1:71
+binder 4142:4144 <> dq2:72
+binder 4146:4147 <> v1:73
+binder 4149:4150 <> v2:74
+R4175:4180 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R4159:4163 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4166:4167 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4171:4172 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4164:4165 iris.base_logic.lib.ghost_map <> γ:70 var
+R4158:4158 iris.base_logic.lib.ghost_map <> k:69 var
+R4168:4170 iris.base_logic.lib.ghost_map <> dq1:71 var
+R4173:4174 iris.base_logic.lib.ghost_map <> v1:73 var
+R4198:4203 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R4182:4186 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4189:4190 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4194:4195 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4187:4188 iris.base_logic.lib.ghost_map <> γ:70 var
+R4181:4181 iris.base_logic.lib.ghost_map <> k:69 var
+R4191:4193 iris.base_logic.lib.ghost_map <> dq2:72 var
+R4196:4197 iris.base_logic.lib.ghost_map <> v2:74 var
+R4204:4206 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4214:4216 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4209:4211 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4207:4208 iris.base_logic.lib.ghost_map <> v1:73 var
+R4212:4213 iris.base_logic.lib.ghost_map <> v2:74 var
+R4271:4271 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4294:4299 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4315:4315 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4272:4293 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R4271:4271 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4294:4299 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4315:4315 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4272:4293 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+prf 4354:4375 <> ghost_map_elem_combine
+binder 4377:4377 <> k:75
+binder 4379:4380 <> γ:76
+binder 4382:4384 <> dq1:77
+binder 4386:4388 <> dq2:78
+binder 4390:4391 <> v1:79
+binder 4393:4394 <> v2:80
+R4419:4424 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R4403:4407 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4410:4411 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4415:4416 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4408:4409 iris.base_logic.lib.ghost_map <> γ:76 var
+R4402:4402 iris.base_logic.lib.ghost_map <> k:75 var
+R4412:4414 iris.base_logic.lib.ghost_map <> dq1:77 var
+R4417:4418 iris.base_logic.lib.ghost_map <> v1:79 var
+R4442:4447 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R4426:4430 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4433:4434 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4438:4439 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4431:4432 iris.base_logic.lib.ghost_map <> γ:76 var
+R4425:4425 iris.base_logic.lib.ghost_map <> k:75 var
+R4435:4437 iris.base_logic.lib.ghost_map <> dq2:78 var
+R4440:4441 iris.base_logic.lib.ghost_map <> v2:80 var
+R4473:4477 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4449:4453 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4456:4457 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4469:4470 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4454:4455 iris.base_logic.lib.ghost_map <> γ:76 var
+R4448:4448 iris.base_logic.lib.ghost_map <> k:75 var
+R4461:4465 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R4458:4460 iris.base_logic.lib.ghost_map <> dq1:77 var
+R4466:4468 iris.base_logic.lib.ghost_map <> dq2:78 var
+R4471:4472 iris.base_logic.lib.ghost_map <> v1:79 var
+R4478:4480 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4488:4490 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4483:4485 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4481:4482 iris.base_logic.lib.ghost_map <> v1:79 var
+R4486:4487 iris.base_logic.lib.ghost_map <> v2:80 var
+R4535:4535 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4556:4561 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4571:4571 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4536:4555 iris.base_logic.lib.ghost_map <> ghost_map_elem_agree thm
+R4535:4535 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4556:4561 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4571:4571 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4536:4555 iris.base_logic.lib.ghost_map <> ghost_map_elem_agree thm
+prf 4656:4677 <> ghost_map_elem_frac_ne
+binder 4679:4680 <> γ:81
+binder 4682:4683 <> k1:82
+binder 4685:4686 <> k2:83
+binder 4688:4690 <> dq1:84
+binder 4692:4694 <> dq2:85
+binder 4696:4697 <> v1:86
+binder 4699:4700 <> v2:87
+R4728:4732 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4751:4756 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R4735:4739 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4742:4743 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4747:4748 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4740:4741 iris.base_logic.lib.ghost_map <> γ:81 var
+R4733:4734 iris.base_logic.lib.ghost_map <> k1:82 var
+R4744:4746 iris.base_logic.lib.ghost_map <> dq1:84 var
+R4749:4750 iris.base_logic.lib.ghost_map <> v1:86 var
+R4775:4780 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R4759:4763 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4766:4767 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4771:4772 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4764:4765 iris.base_logic.lib.ghost_map <> γ:81 var
+R4757:4758 iris.base_logic.lib.ghost_map <> k2:83 var
+R4768:4770 iris.base_logic.lib.ghost_map <> dq2:85 var
+R4773:4774 iris.base_logic.lib.ghost_map <> v2:87 var
+R4781:4783 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4793:4795 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4786:4790 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R4784:4785 iris.base_logic.lib.ghost_map <> k1:82 var
+R4791:4792 iris.base_logic.lib.ghost_map <> k2:83 var
+R4708:4710 Coq.Unicode.Utf8_core <> ::type_scope:'¬'_x not
+R4711:4715 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R4727:4727 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R4719:4723 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R4716:4718 iris.base_logic.lib.ghost_map <> dq1:84 var
+R4724:4726 iris.base_logic.lib.ghost_map <> dq2:85 var
+R4863:4863 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4886:4891 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4899:4899 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4864:4885 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R4863:4863 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4886:4891 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4899:4899 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4864:4885 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+prf 4926:4942 <> ghost_map_elem_ne
+binder 4944:4945 <> γ:88
+binder 4947:4948 <> k1:89
+binder 4950:4951 <> k2:90
+binder 4953:4955 <> dq2:91
+binder 4957:4958 <> v1:92
+binder 4960:4961 <> v2:93
+R4982:4987 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R4971:4975 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R4978:4979 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R4976:4977 iris.base_logic.lib.ghost_map <> γ:88 var
+R4969:4970 iris.base_logic.lib.ghost_map <> k1:89 var
+R4980:4981 iris.base_logic.lib.ghost_map <> v1:92 var
+R5006:5011 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R4990:4994 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4997:4998 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5002:5003 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R4995:4996 iris.base_logic.lib.ghost_map <> γ:88 var
+R4988:4989 iris.base_logic.lib.ghost_map <> k2:90 var
+R4999:5001 iris.base_logic.lib.ghost_map <> dq2:91 var
+R5004:5005 iris.base_logic.lib.ghost_map <> v2:93 var
+R5012:5014 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5024:5026 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5017:5021 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R5015:5016 iris.base_logic.lib.ghost_map <> k1:89 var
+R5022:5023 iris.base_logic.lib.ghost_map <> k2:90 var
+R5044:5065 iris.base_logic.lib.ghost_map <> ghost_map_elem_frac_ne thm
+R5044:5065 iris.base_logic.lib.ghost_map <> ghost_map_elem_frac_ne thm
+R5075:5085 iris.algebra.cmra <> exclusive_l thm
+R5075:5085 iris.algebra.cmra <> exclusive_l thm
+prf 5138:5159 <> ghost_map_elem_persist
+binder 5161:5161 <> k:94
+binder 5163:5164 <> γ:95
+binder 5166:5167 <> dq:96
+binder 5169:5169 <> v:97
+R5192:5198 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R5178:5182 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5185:5186 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5189:5190 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5183:5184 iris.base_logic.lib.ghost_map <> γ:95 var
+R5177:5177 iris.base_logic.lib.ghost_map <> k:94 var
+R5187:5188 iris.base_logic.lib.ghost_map <> dq:96 var
+R5191:5191 iris.base_logic.lib.ghost_map <> v:97 var
+R5200:5204 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R5207:5211 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R5205:5206 iris.base_logic.lib.ghost_map <> γ:95 var
+R5199:5199 iris.base_logic.lib.ghost_map <> k:94 var
+R5212:5212 iris.base_logic.lib.ghost_map <> v:97 var
+R5239:5248 iris.base_logic.lib.own <> own_update thm
+R5239:5248 iris.base_logic.lib.own <> own_update thm
+R5257:5273 iris.algebra.lib.gmap_view <> gmap_view_persist thm
+R5257:5273 iris.algebra.lib.gmap_view <> gmap_view_persist thm
+prf 5331:5352 <> ghost_map_alloc_strong
+binder 5354:5354 <> P:98
+binder 5356:5356 <> m:99
+R5379:5387 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5388:5391 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R5392:5396 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R5397:5400 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R5403:5404 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 5401:5402 <> γ:100
+R5415:5419 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5405:5407 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5412:5414 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5408:5408 iris.base_logic.lib.ghost_map <> P:98 var
+R5410:5411 iris.base_logic.lib.ghost_map <> γ:100 var
+R5441:5445 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5420:5433 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R5440:5440 iris.base_logic.lib.ghost_map <> m:99 var
+R5435:5436 iris.base_logic.lib.ghost_map <> γ:100 var
+R5446:5455 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R5457:5461 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R5463:5467 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R5469:5470 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 5456:5456 <> k:101
+binder 5462:5462 <> v:102
+R5472:5476 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R5479:5480 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R5477:5478 iris.base_logic.lib.ghost_map <> γ:100 var
+R5471:5471 iris.base_logic.lib.ghost_map <> k:101 var
+R5481:5481 iris.base_logic.lib.ghost_map <> v:102 var
+R5468:5468 iris.base_logic.lib.ghost_map <> m:99 var
+R5364:5376 stdpp.sets <> pred_infinite def
+R5378:5378 iris.base_logic.lib.ghost_map <> P:98 var
+R5523:5538 iris.base_logic.lib.own <> own_alloc_strong thm
+R5541:5554 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R5574:5576 stdpp.base <> ::stdpp_scope:'∅' not
+R5560:5567 iris.algebra.ofe <> leibnizO syndef
+R5569:5569 iris.base_logic.lib.ghost_map <> lemmas.V var
+R5523:5538 iris.base_logic.lib.own <> own_alloc_strong thm
+R5541:5554 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R5574:5576 stdpp.base <> ::stdpp_scope:'∅' not
+R5560:5567 iris.algebra.ofe <> leibnizO syndef
+R5569:5569 iris.base_logic.lib.ghost_map <> lemmas.V var
+R5633:5652 iris.algebra.lib.gmap_view <> gmap_view_auth_valid thm
+R5633:5652 iris.algebra.lib.gmap_view <> gmap_view_auth_valid thm
+R5707:5719 iris.base_logic.lib.own <> big_opM_own_1 thm
+R5722:5727 iris.base_logic.lib.own <> own_op thm
+R5707:5719 iris.base_logic.lib.own <> big_opM_own_1 thm
+R5707:5719 iris.base_logic.lib.own <> big_opM_own_1 thm
+R5722:5727 iris.base_logic.lib.own <> own_op thm
+R5722:5727 iris.base_logic.lib.own <> own_op thm
+R5737:5737 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5748:5753 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5761:5761 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5738:5747 iris.base_logic.lib.own <> own_update thm
+R5737:5737 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5748:5753 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5761:5761 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5738:5747 iris.base_logic.lib.own <> own_update thm
+R5790:5808 iris.algebra.lib.gmap_view <> gmap_view_alloc_big thm
+R5831:5838 iris.algebra.dfrac <> DfracOwn constr
+R5814:5821 iris.algebra.ofe <> leibnizO syndef
+R5823:5823 iris.base_logic.lib.ghost_map <> lemmas.V var
+R5790:5808 iris.algebra.lib.gmap_view <> gmap_view_alloc_big thm
+R5831:5838 iris.algebra.dfrac <> DfracOwn constr
+R5814:5821 iris.algebra.ofe <> leibnizO syndef
+R5823:5823 iris.base_logic.lib.ghost_map <> lemmas.V var
+R5857:5876 stdpp.fin_maps <> map_disjoint_empty_r thm
+R5857:5876 stdpp.fin_maps <> map_disjoint_empty_r thm
+R5905:5912 stdpp.base <> right_id def
+R5905:5912 stdpp.base <> right_id def
+R5905:5912 stdpp.base <> right_id def
+prf 5936:5963 <> ghost_map_alloc_strong_empty
+binder 5965:5965 <> P:103
+R5988:5996 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5997:6000 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R6001:6005 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R6006:6009 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6012:6013 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6010:6011 <> γ:104
+R6024:6028 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6014:6016 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R6021:6023 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R6017:6017 iris.base_logic.lib.ghost_map <> P:103 var
+R6019:6020 iris.base_logic.lib.ghost_map <> γ:104 var
+R6029:6042 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6053:6055 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R6056:6059 stdpp.gmap <> gmap rec
+R6063:6063 iris.base_logic.lib.ghost_map <> lemmas.V var
+R6061:6061 iris.base_logic.lib.ghost_map <> lemmas.K var
+R6050:6052 stdpp.base <> ::stdpp_scope:'∅' not
+R6044:6045 iris.base_logic.lib.ghost_map <> γ:104 var
+R5973:5985 stdpp.sets <> pred_infinite def
+R5987:5987 iris.base_logic.lib.ghost_map <> P:103 var
+R6094:6115 iris.base_logic.lib.ghost_map <> ghost_map_alloc_strong thm
+R6119:6121 stdpp.base <> ::stdpp_scope:'∅' not
+R6094:6115 iris.base_logic.lib.ghost_map <> ghost_map_alloc_strong thm
+R6119:6121 stdpp.base <> ::stdpp_scope:'∅' not
+prf 6173:6187 <> ghost_map_alloc
+binder 6189:6189 <> m:105
+R6197:6200 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R6201:6205 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R6206:6209 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6212:6213 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6210:6211 <> γ:106
+R6235:6239 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6214:6227 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6234:6234 iris.base_logic.lib.ghost_map <> m:105 var
+R6229:6230 iris.base_logic.lib.ghost_map <> γ:106 var
+R6240:6249 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R6251:6255 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R6257:6261 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R6263:6264 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 6250:6250 <> k:107
+binder 6256:6256 <> v:108
+R6266:6270 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R6273:6274 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R6271:6272 iris.base_logic.lib.ghost_map <> γ:106 var
+R6265:6265 iris.base_logic.lib.ghost_map <> k:107 var
+R6275:6275 iris.base_logic.lib.ghost_map <> v:108 var
+R6262:6262 iris.base_logic.lib.ghost_map <> m:105 var
+R6297:6318 iris.base_logic.lib.ghost_map <> ghost_map_alloc_strong thm
+R6321:6323 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6325:6326 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6327:6330 stdpp.base <> ::type_scope:'True' not
+R6297:6318 iris.base_logic.lib.ghost_map <> ghost_map_alloc_strong thm
+R6321:6323 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6325:6326 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6327:6330 stdpp.base <> ::type_scope:'True' not
+R6371:6388 stdpp.sets <> pred_infinite_True thm
+R6371:6388 stdpp.sets <> pred_infinite_True thm
+prf 6419:6439 <> ghost_map_alloc_empty
+R6447:6450 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R6451:6455 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R6456:6459 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6462:6463 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6460:6461 <> γ:109
+R6464:6477 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6488:6490 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R6491:6494 stdpp.gmap <> gmap rec
+R6498:6498 iris.base_logic.lib.ghost_map <> lemmas.V var
+R6496:6496 iris.base_logic.lib.ghost_map <> lemmas.K var
+R6485:6487 stdpp.base <> ::stdpp_scope:'∅' not
+R6479:6480 iris.base_logic.lib.ghost_map <> γ:109 var
+R6529:6543 iris.base_logic.lib.ghost_map <> ghost_map_alloc thm
+R6545:6547 stdpp.base <> ::stdpp_scope:'∅' not
+R6529:6543 iris.base_logic.lib.ghost_map <> ghost_map_alloc thm
+R6545:6547 stdpp.base <> ::stdpp_scope:'∅' not
+inst 6606:6628 <> ghost_map_auth_timeless
+binder 6630:6631 <> γ:110
+binder 6633:6633 <> q:111
+binder 6635:6635 <> m:112
+R6639:6646 iris.bi.derived_connectives <> Timeless class
+R6649:6662 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6669:6669 iris.base_logic.lib.ghost_map <> m:112 var
+R6667:6667 iris.base_logic.lib.ghost_map <> q:111 var
+R6664:6665 iris.base_logic.lib.ghost_map <> γ:110 var
+inst 6722:6746 <> ghost_map_auth_fractional
+binder 6748:6749 <> γ:113
+binder 6751:6751 <> m:114
+R6755:6764 iris.bi.lib.fractional <> Fractional class
+R6767:6769 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6771:6772 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 6770:6770 <> q:115
+R6773:6786 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6793:6793 iris.base_logic.lib.ghost_map <> m:114 var
+R6791:6791 iris.base_logic.lib.ghost_map <> q:115 var
+R6788:6789 iris.base_logic.lib.ghost_map <> γ:113 var
+R6837:6842 iris.base_logic.lib.own <> own_op thm
+R6844:6865 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_op thm
+R6837:6842 iris.base_logic.lib.own <> own_op thm
+R6837:6842 iris.base_logic.lib.own <> own_op thm
+R6844:6865 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_op thm
+R6844:6865 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_op thm
+inst 6894:6921 <> ghost_map_auth_as_fractional
+binder 6923:6924 <> γ:116
+binder 6926:6926 <> q:117
+binder 6928:6928 <> m:118
+R6936:6947 iris.bi.lib.fractional <> AsFractional class
+R7005:7005 iris.base_logic.lib.ghost_map <> q:117 var
+R6974:6976 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6978:6979 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 6977:6977 <> q:119
+R6980:6993 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7000:7000 iris.base_logic.lib.ghost_map <> m:118 var
+R6998:6998 iris.base_logic.lib.ghost_map <> q:119 var
+R6995:6996 iris.base_logic.lib.ghost_map <> γ:116 var
+R6950:6963 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R6970:6970 iris.base_logic.lib.ghost_map <> m:118 var
+R6968:6968 iris.base_logic.lib.ghost_map <> q:117 var
+R6965:6966 iris.base_logic.lib.ghost_map <> γ:116 var
+prf 7059:7078 <> ghost_map_auth_valid
+binder 7080:7081 <> γ:120
+binder 7083:7083 <> q:121
+binder 7085:7085 <> m:122
+R7110:7115 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7089:7102 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7109:7109 iris.base_logic.lib.ghost_map <> m:122 var
+R7107:7107 iris.base_logic.lib.ghost_map <> q:121 var
+R7104:7105 iris.base_logic.lib.ghost_map <> γ:120 var
+R7116:7118 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7126:7128 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7120:7124 stdpp.numbers <> ::Qp_scope:x_'≤'_x not
+R7119:7119 iris.base_logic.lib.ghost_map <> q:121 var
+R7186:7186 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7196:7201 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7209:7209 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7187:7195 iris.base_logic.lib.own <> own_valid thm
+R7217:7241 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_valid thm
+R7186:7186 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7196:7201 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7209:7209 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7187:7195 iris.base_logic.lib.own <> own_valid thm
+R7217:7241 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_valid thm
+prf 7269:7290 <> ghost_map_auth_valid_2
+binder 7292:7293 <> γ:123
+binder 7295:7296 <> q1:124
+binder 7298:7299 <> q2:125
+binder 7301:7302 <> m1:126
+binder 7304:7305 <> m2:127
+R7336:7341 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7313:7326 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7334:7335 iris.base_logic.lib.ghost_map <> m1:126 var
+R7331:7332 iris.base_logic.lib.ghost_map <> q1:124 var
+R7328:7329 iris.base_logic.lib.ghost_map <> γ:123 var
+R7365:7370 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R7342:7355 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7363:7364 iris.base_logic.lib.ghost_map <> m2:127 var
+R7360:7361 iris.base_logic.lib.ghost_map <> q2:125 var
+R7357:7358 iris.base_logic.lib.ghost_map <> γ:123 var
+R7371:7373 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7404:7406 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7392:7396 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R7382:7386 stdpp.numbers <> ::Qp_scope:x_'≤'_x not
+R7377:7379 stdpp.numbers <> ::Qp_scope:x_'+'_x not
+R7375:7376 iris.base_logic.lib.ghost_map <> q1:124 var
+R7380:7381 iris.base_logic.lib.ghost_map <> q2:125 var
+R7399:7401 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7397:7398 iris.base_logic.lib.ghost_map <> m1:126 var
+R7402:7403 iris.base_logic.lib.ghost_map <> m2:127 var
+R7461:7461 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7473:7478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7486:7486 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7462:7472 iris.base_logic.lib.own <> own_valid_2 thm
+R7497:7526 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_op_valid_L thm
+R7461:7461 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7473:7478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7486:7486 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7462:7472 iris.base_logic.lib.own <> own_valid_2 thm
+R7497:7526 iris.algebra.lib.gmap_view <> gmap_view_auth_frac_op_valid_L thm
+prf 7554:7573 <> ghost_map_auth_agree
+binder 7575:7576 <> γ:128
+binder 7578:7579 <> q1:129
+binder 7581:7582 <> q2:130
+binder 7584:7585 <> m1:131
+binder 7587:7588 <> m2:132
+R7619:7624 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7596:7609 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7617:7618 iris.base_logic.lib.ghost_map <> m1:131 var
+R7614:7615 iris.base_logic.lib.ghost_map <> q1:129 var
+R7611:7612 iris.base_logic.lib.ghost_map <> γ:128 var
+R7648:7653 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R7625:7638 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7646:7647 iris.base_logic.lib.ghost_map <> m2:132 var
+R7643:7644 iris.base_logic.lib.ghost_map <> q2:130 var
+R7640:7641 iris.base_logic.lib.ghost_map <> γ:128 var
+R7654:7656 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7664:7666 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7659:7661 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7657:7658 iris.base_logic.lib.ghost_map <> m1:131 var
+R7662:7663 iris.base_logic.lib.ghost_map <> m2:132 var
+R7713:7713 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7736:7741 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7749:7749 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7714:7735 iris.base_logic.lib.ghost_map <> ghost_map_auth_valid_2 thm
+R7713:7713 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7736:7741 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7749:7749 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7714:7735 iris.base_logic.lib.ghost_map <> ghost_map_auth_valid_2 thm
+prf 7866:7881 <> ghost_map_lookup
+binder 7884:7885 <> γ:133
+binder 7887:7887 <> q:134
+binder 7889:7889 <> m:135
+binder 7891:7891 <> k:136
+binder 7893:7894 <> dq:137
+binder 7896:7896 <> v:138
+R7926:7931 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R7905:7918 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R7925:7925 iris.base_logic.lib.ghost_map <> m:135 var
+R7923:7923 iris.base_logic.lib.ghost_map <> q:134 var
+R7920:7921 iris.base_logic.lib.ghost_map <> γ:133 var
+R7947:7952 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R7933:7937 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R7940:7941 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R7944:7945 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R7938:7939 iris.base_logic.lib.ghost_map <> γ:133 var
+R7932:7932 iris.base_logic.lib.ghost_map <> k:136 var
+R7942:7943 iris.base_logic.lib.ghost_map <> dq:137 var
+R7946:7946 iris.base_logic.lib.ghost_map <> v:138 var
+R7953:7955 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7971:7973 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R7962:7964 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7957:7960 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R7961:7961 iris.base_logic.lib.ghost_map <> k:136 var
+R7956:7956 iris.base_logic.lib.ghost_map <> m:135 var
+R7965:7968 Coq.Init.Datatypes <> Some constr
+R7970:7970 iris.base_logic.lib.ghost_map <> v:138 var
+R8032:8032 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8044:8049 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8061:8061 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8033:8043 iris.base_logic.lib.own <> own_valid_2 thm
+R8075:8101 iris.algebra.lib.gmap_view <> gmap_view_both_frac_valid_L thm
+R8032:8032 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8044:8049 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8061:8061 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8033:8043 iris.base_logic.lib.own <> own_valid_2 thm
+R8075:8101 iris.algebra.lib.gmap_view <> gmap_view_both_frac_valid_L thm
+prf 8131:8146 <> ghost_map_insert
+binder 8149:8150 <> γ:139
+binder 8152:8152 <> m:140
+binder 8155:8155 <> k:141
+binder 8157:8157 <> v:142
+R8178:8186 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R8208:8214 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R8187:8200 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8207:8207 iris.base_logic.lib.ghost_map <> m:140 var
+R8202:8203 iris.base_logic.lib.ghost_map <> γ:139 var
+R8249:8253 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R8215:8228 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8236:8237 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8239:8242 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8244:8247 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8238:8238 iris.base_logic.lib.ghost_map <> k:141 var
+R8243:8243 iris.base_logic.lib.ghost_map <> v:142 var
+R8247:8247 iris.base_logic.lib.ghost_map <> m:140 var
+R8230:8231 iris.base_logic.lib.ghost_map <> γ:139 var
+R8255:8259 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R8262:8263 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R8260:8261 iris.base_logic.lib.ghost_map <> γ:139 var
+R8254:8254 iris.base_logic.lib.ghost_map <> k:141 var
+R8264:8264 iris.base_logic.lib.ghost_map <> v:142 var
+R8171:8173 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8166:8169 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R8170:8170 iris.base_logic.lib.ghost_map <> k:141 var
+R8165:8165 iris.base_logic.lib.ghost_map <> m:140 var
+R8174:8177 Coq.Init.Datatypes <> None constr
+R8307:8312 iris.base_logic.lib.own <> own_op thm
+R8307:8312 iris.base_logic.lib.own <> own_op thm
+R8307:8312 iris.base_logic.lib.own <> own_op thm
+R8326:8335 iris.base_logic.lib.own <> own_update thm
+R8326:8335 iris.base_logic.lib.own <> own_update thm
+R8345:8359 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+R8345:8359 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+prf 8383:8406 <> ghost_map_insert_persist
+binder 8409:8410 <> γ:143
+binder 8412:8412 <> m:144
+binder 8415:8415 <> k:145
+binder 8417:8417 <> v:146
+R8438:8446 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R8468:8474 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R8447:8460 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8467:8467 iris.base_logic.lib.ghost_map <> m:144 var
+R8462:8463 iris.base_logic.lib.ghost_map <> γ:143 var
+R8509:8513 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R8475:8488 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8496:8497 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8499:8502 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8504:8507 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R8498:8498 iris.base_logic.lib.ghost_map <> k:145 var
+R8503:8503 iris.base_logic.lib.ghost_map <> v:146 var
+R8507:8507 iris.base_logic.lib.ghost_map <> m:144 var
+R8490:8491 iris.base_logic.lib.ghost_map <> γ:143 var
+R8515:8519 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R8522:8526 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R8520:8521 iris.base_logic.lib.ghost_map <> γ:143 var
+R8514:8514 iris.base_logic.lib.ghost_map <> k:145 var
+R8527:8527 iris.base_logic.lib.ghost_map <> v:146 var
+R8431:8433 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8426:8429 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R8430:8430 iris.base_logic.lib.ghost_map <> k:145 var
+R8425:8425 iris.base_logic.lib.ghost_map <> m:144 var
+R8434:8437 Coq.Init.Datatypes <> None constr
+R8573:8573 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8592:8597 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8605:8605 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8574:8589 iris.base_logic.lib.ghost_map <> ghost_map_insert thm
+R8573:8573 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8592:8597 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8605:8605 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R8574:8589 iris.base_logic.lib.ghost_map <> ghost_map_insert thm
+R8646:8667 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+R8646:8667 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+prf 8692:8707 <> ghost_map_delete
+binder 8710:8711 <> γ:147
+binder 8713:8713 <> m:148
+binder 8715:8715 <> k:149
+binder 8717:8717 <> v:150
+R8747:8752 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8726:8739 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8746:8746 iris.base_logic.lib.ghost_map <> m:148 var
+R8741:8742 iris.base_logic.lib.ghost_map <> γ:147 var
+R8764:8770 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R8754:8758 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R8761:8762 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R8759:8760 iris.base_logic.lib.ghost_map <> γ:147 var
+R8753:8753 iris.base_logic.lib.ghost_map <> k:149 var
+R8763:8763 iris.base_logic.lib.ghost_map <> v:150 var
+R8771:8784 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8792:8797 stdpp.base <> delete def
+R8801:8801 iris.base_logic.lib.ghost_map <> m:148 var
+R8799:8799 iris.base_logic.lib.ghost_map <> k:149 var
+R8786:8787 iris.base_logic.lib.ghost_map <> γ:147 var
+R8832:8846 iris.bi.interface bi wand_intro_r thm
+R8832:8846 iris.bi.interface bi wand_intro_r thm
+R8858:8863 iris.base_logic.lib.own <> own_op thm
+R8858:8863 iris.base_logic.lib.own <> own_op thm
+R8858:8863 iris.base_logic.lib.own <> own_op thm
+R8877:8886 iris.base_logic.lib.own <> own_update thm
+R8877:8886 iris.base_logic.lib.own <> own_update thm
+R8896:8911 iris.algebra.lib.gmap_view <> gmap_view_delete thm
+R8896:8911 iris.algebra.lib.gmap_view <> gmap_view_delete thm
+prf 8930:8945 <> ghost_map_update
+binder 8948:8949 <> γ:151
+binder 8951:8951 <> m:152
+binder 8953:8953 <> k:153
+binder 8955:8955 <> v:154
+binder 8958:8958 <> w:155
+R8987:8992 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8966:8979 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R8986:8986 iris.base_logic.lib.ghost_map <> m:152 var
+R8981:8982 iris.base_logic.lib.ghost_map <> γ:151 var
+R9004:9010 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R8994:8998 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9001:9002 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R8999:9000 iris.base_logic.lib.ghost_map <> γ:151 var
+R8993:8993 iris.base_logic.lib.ghost_map <> k:153 var
+R9003:9003 iris.base_logic.lib.ghost_map <> v:154 var
+R9045:9049 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R9011:9024 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9032:9033 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R9035:9038 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R9040:9043 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R9034:9034 iris.base_logic.lib.ghost_map <> k:153 var
+R9039:9039 iris.base_logic.lib.ghost_map <> w:155 var
+R9043:9043 iris.base_logic.lib.ghost_map <> m:152 var
+R9026:9027 iris.base_logic.lib.ghost_map <> γ:151 var
+R9051:9055 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9058:9059 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9056:9057 iris.base_logic.lib.ghost_map <> γ:151 var
+R9050:9050 iris.base_logic.lib.ghost_map <> k:153 var
+R9060:9060 iris.base_logic.lib.ghost_map <> w:155 var
+R9090:9104 iris.bi.interface bi wand_intro_r thm
+R9090:9104 iris.bi.interface bi wand_intro_r thm
+R9117:9122 iris.base_logic.lib.own <> own_op thm
+R9117:9122 iris.base_logic.lib.own <> own_op thm
+R9117:9122 iris.base_logic.lib.own <> own_op thm
+R9117:9122 iris.base_logic.lib.own <> own_op thm
+R9117:9122 iris.base_logic.lib.own <> own_op thm
+R9135:9144 iris.base_logic.lib.own <> own_update thm
+R9135:9144 iris.base_logic.lib.own <> own_update thm
+R9154:9169 iris.algebra.lib.gmap_view <> gmap_view_update thm
+R9154:9169 iris.algebra.lib.gmap_view <> gmap_view_update thm
+prf 9230:9249 <> ghost_map_lookup_big
+binder 9252:9253 <> γ:156
+binder 9255:9255 <> q:157
+binder 9257:9257 <> m:158
+binder 9260:9261 <> m0:159
+R9290:9299 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R9269:9282 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9289:9289 iris.base_logic.lib.ghost_map <> m:158 var
+R9287:9287 iris.base_logic.lib.ghost_map <> q:157 var
+R9284:9285 iris.base_logic.lib.ghost_map <> γ:156 var
+R9300:9300 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R9336:9346 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R9301:9310 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9312:9314 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9316:9320 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9323:9324 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 9311:9311 <> k:160
+binder 9315:9315 <> v:161
+R9326:9330 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9333:9334 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9331:9332 iris.base_logic.lib.ghost_map <> γ:156 var
+R9325:9325 iris.base_logic.lib.ghost_map <> k:160 var
+R9335:9335 iris.base_logic.lib.ghost_map <> v:161 var
+R9321:9322 iris.base_logic.lib.ghost_map <> m0:159 var
+R9347:9349 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9358:9360 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9352:9356 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R9350:9351 iris.base_logic.lib.ghost_map <> m0:159 var
+R9357:9357 iris.base_logic.lib.ghost_map <> m:158 var
+R9407:9423 stdpp.fin_maps <> map_subseteq_spec thm
+R9407:9423 stdpp.fin_maps <> map_subseteq_spec thm
+R9407:9423 stdpp.fin_maps <> map_subseteq_spec thm
+R9459:9459 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9476:9481 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9497:9497 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9460:9475 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+R9459:9459 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9476:9481 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9497:9497 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R9460:9475 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+R9521:9535 iris.bi.big_op <> big_sepM_lookup thm
+R9521:9535 iris.bi.big_op <> big_sepM_lookup thm
+R9521:9535 iris.bi.big_op <> big_sepM_lookup thm
+prf 9572:9591 <> ghost_map_insert_big
+binder 9594:9595 <> γ:162
+binder 9597:9597 <> m:163
+binder 9600:9601 <> m':164
+R9619:9627 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9649:9659 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R9628:9641 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9648:9648 iris.base_logic.lib.ghost_map <> m:163 var
+R9643:9644 iris.base_logic.lib.ghost_map <> γ:162 var
+R9690:9695 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R9733:9733 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R9660:9673 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9683:9687 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R9681:9682 iris.base_logic.lib.ghost_map <> m':164 var
+R9688:9688 iris.base_logic.lib.ghost_map <> m:163 var
+R9675:9676 iris.base_logic.lib.ghost_map <> γ:162 var
+R9696:9705 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9707:9711 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9713:9717 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R9720:9721 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 9706:9706 <> k:165
+binder 9712:9712 <> v:166
+R9723:9727 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9730:9731 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R9728:9729 iris.base_logic.lib.ghost_map <> γ:162 var
+R9722:9722 iris.base_logic.lib.ghost_map <> k:165 var
+R9732:9732 iris.base_logic.lib.ghost_map <> v:166 var
+R9718:9719 iris.base_logic.lib.ghost_map <> m':164 var
+R9611:9617 stdpp.fin_maps <> ::stdpp_scope:x_'##ₘ'_x not
+R9609:9610 iris.base_logic.lib.ghost_map <> m':164 var
+R9618:9618 iris.base_logic.lib.ghost_map <> m:163 var
+R9776:9788 iris.base_logic.lib.own <> big_opM_own_1 thm
+R9791:9796 iris.base_logic.lib.own <> own_op thm
+R9776:9788 iris.base_logic.lib.own <> big_opM_own_1 thm
+R9776:9788 iris.base_logic.lib.own <> big_opM_own_1 thm
+R9791:9796 iris.base_logic.lib.own <> own_op thm
+R9791:9796 iris.base_logic.lib.own <> own_op thm
+R9809:9818 iris.base_logic.lib.own <> own_update thm
+R9809:9818 iris.base_logic.lib.own <> own_update thm
+R9828:9846 iris.algebra.lib.gmap_view <> gmap_view_alloc_big thm
+R9828:9846 iris.algebra.lib.gmap_view <> gmap_view_alloc_big thm
+prf 9870:9897 <> ghost_map_insert_persist_big
+binder 9900:9901 <> γ:167
+binder 9903:9903 <> m:168
+binder 9906:9907 <> m':169
+R9925:9933 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9955:9965 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R9934:9947 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9954:9954 iris.base_logic.lib.ghost_map <> m:168 var
+R9949:9950 iris.base_logic.lib.ghost_map <> γ:167 var
+R9996:10001 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R10042:10042 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R9966:9979 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R9989:9993 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R9987:9988 iris.base_logic.lib.ghost_map <> m':169 var
+R9994:9994 iris.base_logic.lib.ghost_map <> m:168 var
+R9981:9982 iris.base_logic.lib.ghost_map <> γ:167 var
+R10002:10011 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10013:10017 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10019:10023 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10026:10027 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 10012:10012 <> k:170
+binder 10018:10018 <> v:171
+R10029:10033 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R10036:10040 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R10034:10035 iris.base_logic.lib.ghost_map <> γ:167 var
+R10028:10028 iris.base_logic.lib.ghost_map <> k:170 var
+R10041:10041 iris.base_logic.lib.ghost_map <> v:171 var
+R10024:10025 iris.base_logic.lib.ghost_map <> m':169 var
+R9917:9923 stdpp.fin_maps <> ::stdpp_scope:x_'##ₘ'_x not
+R9915:9916 iris.base_logic.lib.ghost_map <> m':169 var
+R9924:9924 iris.base_logic.lib.ghost_map <> m:168 var
+R10092:10092 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10116:10121 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10129:10129 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10093:10112 iris.base_logic.lib.ghost_map <> ghost_map_insert_big thm
+R10092:10092 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10116:10121 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10129:10129 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10093:10112 iris.base_logic.lib.ghost_map <> ghost_map_insert_big thm
+R10170:10182 iris.bi.updates <> big_sepM_bupd thm
+R10170:10182 iris.bi.updates <> big_sepM_bupd thm
+R10192:10192 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10206:10211 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10219:10219 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10193:10205 iris.bi.big_op <> big_sepM_impl thm
+R10192:10192 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10206:10211 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10219:10219 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10193:10205 iris.bi.big_op <> big_sepM_impl thm
+R10257:10278 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+R10257:10278 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+prf 10297:10316 <> ghost_map_delete_big
+binder 10319:10320 <> γ:172
+binder 10322:10322 <> m:173
+binder 10325:10326 <> m0:174
+R10355:10364 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R10334:10347 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R10354:10354 iris.base_logic.lib.ghost_map <> m:173 var
+R10349:10350 iris.base_logic.lib.ghost_map <> γ:172 var
+R10365:10365 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R10401:10412 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R10366:10375 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10377:10379 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10381:10385 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10388:10389 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 10376:10376 <> k:175
+binder 10380:10380 <> v:176
+R10391:10395 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10398:10399 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10396:10397 iris.base_logic.lib.ghost_map <> γ:172 var
+R10390:10390 iris.base_logic.lib.ghost_map <> k:175 var
+R10400:10400 iris.base_logic.lib.ghost_map <> v:176 var
+R10386:10387 iris.base_logic.lib.ghost_map <> m0:174 var
+R10413:10426 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R10435:10439 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R10434:10434 iris.base_logic.lib.ghost_map <> m:173 var
+R10440:10441 iris.base_logic.lib.ghost_map <> m0:174 var
+R10428:10429 iris.base_logic.lib.ghost_map <> γ:172 var
+R10486:10486 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10509:10514 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10522:10522 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10487:10508 iris.base_logic.lib.ghost_map <> ghost_map_elems_unseal thm
+R10486:10486 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10509:10514 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10522:10522 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10487:10508 iris.base_logic.lib.ghost_map <> ghost_map_elems_unseal thm
+R10555:10555 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10568:10573 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10587:10587 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10556:10567 iris.base_logic.lib.own <> own_update_2 thm
+R10555:10555 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10568:10573 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10587:10587 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10556:10567 iris.base_logic.lib.own <> own_update_2 thm
+R10601:10620 iris.algebra.lib.gmap_view <> gmap_view_delete_big thm
+R10601:10620 iris.algebra.lib.gmap_view <> gmap_view_delete_big thm
+prf 10641:10660 <> ghost_map_update_big
+binder 10663:10664 <> γ:177
+binder 10666:10666 <> m:178
+binder 10669:10670 <> m0:179
+binder 10672:10673 <> m1:180
+R10714:10722 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10744:10753 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R10723:10736 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R10743:10743 iris.base_logic.lib.ghost_map <> m:178 var
+R10738:10739 iris.base_logic.lib.ghost_map <> γ:177 var
+R10754:10754 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R10790:10801 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R10755:10764 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10766:10768 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10770:10774 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10777:10778 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 10765:10765 <> k:181
+binder 10769:10769 <> v:182
+R10780:10784 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10787:10788 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10785:10786 iris.base_logic.lib.ghost_map <> γ:177 var
+R10779:10779 iris.base_logic.lib.ghost_map <> k:181 var
+R10789:10789 iris.base_logic.lib.ghost_map <> v:182 var
+R10775:10776 iris.base_logic.lib.ghost_map <> m0:179 var
+R10832:10844 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R10802:10815 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R10825:10829 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R10823:10824 iris.base_logic.lib.ghost_map <> m1:180 var
+R10830:10830 iris.base_logic.lib.ghost_map <> m:178 var
+R10817:10818 iris.base_logic.lib.ghost_map <> γ:177 var
+R10845:10854 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10856:10858 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10860:10864 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R10867:10868 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 10855:10855 <> k:183
+binder 10859:10859 <> v:184
+R10870:10874 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10877:10878 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']'_x not
+R10875:10876 iris.base_logic.lib.ghost_map <> γ:177 var
+R10869:10869 iris.base_logic.lib.ghost_map <> k:183 var
+R10879:10879 iris.base_logic.lib.ghost_map <> v:184 var
+R10865:10866 iris.base_logic.lib.ghost_map <> m1:180 var
+R10696:10698 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10681:10683 stdpp.base <> dom def
+R10694:10695 iris.base_logic.lib.ghost_map <> m0:179 var
+R10686:10689 stdpp.gmap <> gset def
+R10691:10691 iris.base_logic.lib.ghost_map <> lemmas.K var
+R10699:10701 stdpp.base <> dom def
+R10712:10713 iris.base_logic.lib.ghost_map <> m1:180 var
+R10704:10707 stdpp.gmap <> gset def
+R10709:10709 iris.base_logic.lib.ghost_map <> lemmas.K var
+R10927:10927 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10950:10955 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10963:10963 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10928:10949 iris.base_logic.lib.ghost_map <> ghost_map_elems_unseal thm
+R10927:10927 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10950:10955 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10963:10963 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10928:10949 iris.base_logic.lib.ghost_map <> ghost_map_elems_unseal thm
+R10998:11010 iris.base_logic.lib.own <> big_opM_own_1 thm
+R11013:11018 iris.base_logic.lib.own <> own_op thm
+R10998:11010 iris.base_logic.lib.own <> big_opM_own_1 thm
+R10998:11010 iris.base_logic.lib.own <> big_opM_own_1 thm
+R11013:11018 iris.base_logic.lib.own <> own_op thm
+R11013:11018 iris.base_logic.lib.own <> own_op thm
+R11032:11032 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11045:11050 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11064:11064 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11033:11044 iris.base_logic.lib.own <> own_update_2 thm
+R11032:11032 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11045:11050 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11064:11064 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11033:11044 iris.base_logic.lib.own <> own_update_2 thm
+R11078:11097 iris.algebra.lib.gmap_view <> gmap_view_update_big thm
+R11078:11097 iris.algebra.lib.gmap_view <> gmap_view_update_big thm
+R11118:11123 iris.base_logic.lib.ghost_map lemmas <> sec

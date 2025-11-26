@@ -1,0 +1,1286 @@
+DIGEST f6590a2fd8ec305d370a2de6aa3e6444
+Firis.base_logic.lib.gen_heap
+R26:35 stdpp.namespaces <> <> lib
+R71:85 iris.algebra.reservation_map <> <> lib
+R87:91 iris.algebra.agree <> <> lib
+R93:96 iris.algebra.frac <> <> lib
+R132:136 iris.algebra.dfrac <> <> lib
+R171:180 iris.bi.lib.fractional <> <> lib
+R218:226 iris.proofmode.proofmode <> <> lib
+R269:271 iris.base_logic.lib.own <> <> lib
+R314:322 iris.base_logic.lib.ghost_map <> <> lib
+R358:364 iris.prelude.options <> <> lib
+def 3784:3793 <> gen_heapUR
+binder 3796:3796 <> L:1
+binder 3798:3798 <> V:2
+R3810:3818 stdpp.countable <> Countable class
+R3820:3820 iris.base_logic.lib.gen_heap <> L:1 var
+binder 3810:3820 <> H:4
+R3825:3829 iris.algebra.cmra <> ucmra rec
+R3836:3841 iris.algebra.gmap <> gmapUR canonstruc
+R3846:3850 iris.algebra.cmra <> prodR canonstruc
+R3859:3864 iris.algebra.agree <> agreeR canonstruc
+R3867:3874 iris.algebra.ofe <> leibnizO syndef
+R3876:3876 iris.base_logic.lib.gen_heap <> V:2 var
+R3852:3856 iris.algebra.frac <> fracR canonstruc
+R3843:3843 iris.base_logic.lib.gen_heap <> L:1 var
+rec 3889:3901 <> gen_heapGpreS
+proj 3955:3972 <> gen_heapGpreS_heap
+proj 3998:4015 <> gen_heapGpreS_meta
+proj 4045:4067 <> gen_heapGpreS_meta_data
+binder 3904:3904 <> L:5
+binder 3906:3906 <> V:6
+R3922:3930 iris.base_logic.lib.iprop <> gFunctors def
+binder 3917:3918 <> Σ:7
+R3935:3943 stdpp.countable <> Countable class
+R3945:3945 iris.base_logic.lib.gen_heap <> L:5 var
+binder 3935:3945 <> H:9
+R3977:3986 iris.base_logic.lib.ghost_map <> ghost_mapG class
+R3993:3993 iris.base_logic.lib.gen_heap <> V:6 var
+R3991:3991 iris.base_logic.lib.gen_heap <> L:5 var
+R3988:3989 iris.base_logic.lib.gen_heap <> Σ:7 var
+R4020:4029 iris.base_logic.lib.ghost_map <> ghost_mapG class
+R4036:4040 iris.base_logic.lib.iprop <> gname def
+R4034:4034 iris.base_logic.lib.gen_heap <> L:5 var
+R4031:4032 iris.base_logic.lib.gen_heap <> Σ:7 var
+R4072:4074 iris.base_logic.lib.own <> inG class
+R4080:4095 iris.algebra.reservation_map <> reservation_mapR canonstruc
+R4098:4103 iris.algebra.agree <> agreeR canonstruc
+R4105:4113 iris.algebra.ofe <> positiveO canonstruc
+R4076:4077 iris.base_logic.lib.gen_heap <> Σ:7 var
+constr 4187:4195 <> GenHeapGS
+rec 4128:4137 <> gen_heapGS
+proj 4201:4212 <> gen_heap_inG
+proj 4241:4253 <> gen_heap_name
+proj 4266:4278 <> gen_meta_name
+binder 4140:4140 <> L:14
+binder 4142:4142 <> V:15
+R4158:4166 iris.base_logic.lib.iprop <> gFunctors def
+binder 4153:4154 <> Σ:16
+R4171:4179 stdpp.countable <> Countable class
+R4181:4181 iris.base_logic.lib.gen_heap <> L:14 var
+binder 4171:4181 <> H:18
+R4217:4229 iris.base_logic.lib.gen_heap <> gen_heapGpreS class
+R4235:4236 iris.base_logic.lib.gen_heap <> Σ:16 var
+R4233:4233 iris.base_logic.lib.gen_heap <> V:15 var
+R4231:4231 iris.base_logic.lib.gen_heap <> L:14 var
+R4257:4261 iris.base_logic.lib.iprop <> gname def
+R4282:4286 iris.base_logic.lib.iprop <> gname def
+R4308:4316 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R4308:4316 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R4355:4367 iris.base_logic.lib.gen_heap <> gen_heap_name meth
+R4355:4367 iris.base_logic.lib.gen_heap <> gen_heap_name meth
+R4411:4423 iris.base_logic.lib.gen_heap <> gen_meta_name meth
+R4411:4423 iris.base_logic.lib.gen_heap <> gen_meta_name meth
+def 4462:4471 <> gen_heapΣ
+binder 4474:4474 <> L:23
+binder 4476:4476 <> V:24
+R4488:4496 stdpp.countable <> Countable class
+R4498:4498 iris.base_logic.lib.gen_heap <> L:23 var
+binder 4488:4498 <> H:26
+R4503:4511 iris.base_logic.lib.iprop <> gFunctors def
+R4516:4520 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R4536:4539 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R4559:4562 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R4609:4610 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R4521:4531 iris.base_logic.lib.ghost_map <> ghost_mapΣ def
+R4535:4535 iris.base_logic.lib.gen_heap <> V:24 var
+R4533:4533 iris.base_logic.lib.gen_heap <> L:23 var
+R4540:4550 iris.base_logic.lib.ghost_map <> ghost_mapΣ def
+R4554:4558 iris.base_logic.lib.iprop <> gname def
+R4552:4552 iris.base_logic.lib.gen_heap <> L:23 var
+R4563:4570 iris.base_logic.lib.iprop <> GFunctor constr
+R4573:4588 iris.algebra.reservation_map <> reservation_mapR canonstruc
+R4591:4596 iris.algebra.agree <> agreeR canonstruc
+R4598:4606 iris.algebra.ofe <> positiveO canonstruc
+inst 4630:4647 <> subG_gen_heapGpreS
+binder 4650:4651 <> Σ:27
+binder 4653:4653 <> L:28
+binder 4655:4655 <> V:29
+R4660:4668 stdpp.countable <> Countable class
+R4670:4670 iris.base_logic.lib.gen_heap <> L:28 var
+binder 4660:4670 <> H:31
+R4701:4705 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4706:4718 iris.base_logic.lib.gen_heap <> gen_heapGpreS class
+R4724:4725 iris.base_logic.lib.gen_heap <> Σ:27 var
+R4722:4722 iris.base_logic.lib.gen_heap <> V:29 var
+R4720:4720 iris.base_logic.lib.gen_heap <> L:28 var
+R4677:4680 iris.base_logic.lib.iprop <> subG class
+R4699:4700 iris.base_logic.lib.gen_heap <> Σ:27 var
+R4683:4692 iris.base_logic.lib.gen_heap <> gen_heapΣ def
+R4696:4696 iris.base_logic.lib.gen_heap <> V:29 var
+R4694:4694 iris.base_logic.lib.gen_heap <> L:28 var
+sec 4760:4770 <> to_gen_heap
+binder 4785:4785 <> L:32
+binder 4787:4787 <> V:33
+R4799:4807 stdpp.countable <> Countable class
+R4809:4809 iris.base_logic.lib.gen_heap <> L:32 var
+binder 4799:4809 <> H:35
+R4835:4838 stdpp.gmap <> gmap rec
+R4842:4842 iris.base_logic.lib.gen_heap <> to_gen_heap.V var
+R4840:4840 iris.base_logic.lib.gen_heap <> to_gen_heap.L var
+def 4858:4868 <> to_gen_heap
+binder 4871:4871 <> L:36
+binder 4873:4873 <> V:37
+R4878:4886 stdpp.countable <> Countable class
+R4888:4888 iris.base_logic.lib.gen_heap <> L:36 var
+binder 4878:4888 <> H0:39
+R4901:4905 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4906:4915 iris.base_logic.lib.gen_heap <> gen_heapUR def
+R4919:4919 iris.base_logic.lib.gen_heap <> V:37 var
+R4917:4917 iris.base_logic.lib.gen_heap <> L:36 var
+R4893:4896 stdpp.gmap <> gmap rec
+R4900:4900 iris.base_logic.lib.gen_heap <> V:37 var
+R4898:4898 iris.base_logic.lib.gen_heap <> L:36 var
+R4928:4931 stdpp.base <> fmap def
+R4934:4936 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R4938:4939 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 4937:4937 <> v:40
+R4940:4940 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4945:4946 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4972:4972 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4947:4954 iris.algebra.agree <> to_agree def
+R4958:4960 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R4961:4968 iris.algebra.ofe <> leibnizO syndef
+R4970:4970 iris.base_logic.lib.gen_heap <> V:37 var
+R4957:4957 iris.base_logic.lib.gen_heap <> v:40 var
+prf 4986:5012 <> gen_heap_singleton_included
+binder 5014:5015 <> σ:41
+binder 5017:5017 <> l:42
+binder 5019:5019 <> q:43
+binder 5021:5021 <> v:44
+R5072:5076 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5084:5086 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5079:5082 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R5083:5083 iris.base_logic.lib.gen_heap <> l:42 var
+R5077:5078 iris.base_logic.lib.gen_heap <> σ:41 var
+R5087:5090 Coq.Init.Datatypes <> Some constr
+R5092:5092 iris.base_logic.lib.gen_heap <> v:44 var
+R5053:5057 iris.algebra.cmra <> ::stdpp_scope:x_'≼'_x not
+R5029:5030 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R5032:5035 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R5051:5052 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R5031:5031 iris.base_logic.lib.gen_heap <> l:42 var
+R5036:5036 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5038:5039 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5050:5050 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5037:5037 iris.base_logic.lib.gen_heap <> q:43 var
+R5040:5047 iris.algebra.agree <> to_agree def
+R5049:5049 iris.base_logic.lib.gen_heap <> v:44 var
+R5058:5068 iris.base_logic.lib.gen_heap <> to_gen_heap def
+R5070:5071 iris.base_logic.lib.gen_heap <> σ:41 var
+R5340:5350 iris.base_logic.lib.gen_heap to_gen_heap <> sec
+sec 5362:5372 <> definitions
+R5387:5395 stdpp.countable <> Countable class
+binder 5397:5397 <> L:45
+binder 5387:5397 <> H:47
+R5406:5415 iris.base_logic.lib.gen_heap <> gen_heapGS class
+R5417:5417 iris.base_logic.lib.gen_heap <> L:45 var
+binder 5419:5419 <> V:48
+binder 5421:5422 <> Σ:49
+binder 5400:5401 <> hG:50
+def 5444:5458 <> gen_heap_interp
+R5466:5469 stdpp.gmap <> gmap rec
+R5473:5473 iris.base_logic.lib.gen_heap <> definitions.V var
+R5471:5471 iris.base_logic.lib.gen_heap <> definitions.L var
+binder 5461:5462 <> σ:51
+R5478:5482 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R5484:5485 iris.base_logic.lib.gen_heap <> definitions.Σ var
+R5490:5493 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R5510:5644 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R5498:5501 stdpp.gmap <> gmap rec
+R5505:5509 iris.base_logic.lib.iprop <> gname def
+R5503:5503 iris.base_logic.lib.gen_heap <> definitions.L var
+binder 5494:5494 <> m:52
+R5680:5688 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5645:5648 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5676:5679 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5656:5660 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R5649:5651 stdpp.base <> dom def
+R5655:5655 iris.base_logic.lib.gen_heap <> m:52 var
+R5661:5663 stdpp.base <> dom def
+R5674:5675 iris.base_logic.lib.gen_heap <> σ:51 var
+R5666:5669 stdpp.gmap <> gset def
+R5671:5671 iris.base_logic.lib.gen_heap <> definitions.L var
+R5727:5735 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5689:5702 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R5725:5726 iris.base_logic.lib.gen_heap <> σ:51 var
+R5705:5717 iris.base_logic.lib.gen_heap <> gen_heap_name meth
+R5719:5720 iris.base_logic.lib.gen_heap <> definitions.hG var
+R5736:5749 iris.base_logic.lib.ghost_map <> ghost_map_auth def
+R5772:5772 iris.base_logic.lib.gen_heap <> m:52 var
+R5752:5764 iris.base_logic.lib.gen_heap <> gen_meta_name meth
+R5766:5767 iris.base_logic.lib.gen_heap <> definitions.hG var
+def 5789:5798 <> mapsto_def
+R5805:5805 iris.base_logic.lib.gen_heap <> definitions.L var
+binder 5801:5801 <> l:53
+R5814:5818 iris.algebra.dfrac <> dfrac ind
+binder 5809:5810 <> dq:54
+R5825:5825 iris.base_logic.lib.gen_heap <> definitions.V var
+binder 5822:5822 <> v:55
+R5830:5834 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R5836:5837 iris.base_logic.lib.gen_heap <> definitions.Σ var
+R5847:5851 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5868:5869 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5872:5873 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']{'_x_'}'_x not
+R5852:5864 iris.base_logic.lib.gen_heap <> gen_heap_name meth
+R5866:5867 iris.base_logic.lib.gen_heap <> definitions.hG var
+R5846:5846 iris.base_logic.lib.gen_heap <> l:53 var
+R5870:5871 iris.base_logic.lib.gen_heap <> dq:54 var
+R5874:5874 iris.base_logic.lib.gen_heap <> v:55 var
+def 5890:5899 <> mapsto_aux
+R5903:5906 stdpp.base <> seal rec
+R5910:5919 iris.base_logic.lib.gen_heap <> mapsto_def def
+def 5960:5965 <> mapsto
+R5982:5987 stdpp.base <> unseal proj
+R5970:5979 iris.base_logic.lib.gen_heap <> mapsto_aux def
+def 6004:6012 <> mapsto_eq
+R6023:6025 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6017:6022 iris.base_logic.lib.gen_heap <> mapsto def
+R6027:6036 iris.base_logic.lib.gen_heap <> mapsto_def def
+R6053:6059 stdpp.base <> seal_eq proj
+R6041:6050 iris.base_logic.lib.gen_heap <> mapsto_aux def
+def 6077:6090 <> meta_token_def
+R6097:6097 iris.base_logic.lib.gen_heap <> definitions.L var
+binder 6093:6093 <> l:56
+R6105:6110 stdpp.coPset <> coPset def
+binder 6101:6101 <> E:57
+R6115:6119 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R6121:6122 iris.base_logic.lib.gen_heap <> definitions.Σ var
+R6131:6134 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6138:6139 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6135:6137 <> γm:58
+R6170:6174 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6141:6145 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R6162:6166 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R6146:6158 iris.base_logic.lib.gen_heap <> gen_meta_name meth
+R6160:6161 iris.base_logic.lib.gen_heap <> definitions.hG var
+R6140:6140 iris.base_logic.lib.gen_heap <> l:56 var
+R6167:6169 iris.base_logic.lib.gen_heap <> γm:58 var
+R6175:6177 iris.base_logic.lib.own <> own def
+R6184:6204 iris.algebra.reservation_map <> reservation_map_token def
+R6206:6206 iris.base_logic.lib.gen_heap <> E:57 var
+R6179:6181 iris.base_logic.lib.gen_heap <> γm:58 var
+def 6223:6236 <> meta_token_aux
+R6240:6243 stdpp.base <> seal rec
+R6247:6260 iris.base_logic.lib.gen_heap <> meta_token_def def
+def 6301:6310 <> meta_token
+R6331:6336 stdpp.base <> unseal proj
+R6315:6328 iris.base_logic.lib.gen_heap <> meta_token_aux def
+def 6353:6365 <> meta_token_eq
+R6380:6382 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6370:6379 iris.base_logic.lib.gen_heap <> meta_token def
+R6384:6397 iris.base_logic.lib.gen_heap <> meta_token_def def
+R6418:6424 stdpp.base <> seal_eq proj
+R6402:6415 iris.base_logic.lib.gen_heap <> meta_token_aux def
+def 6555:6562 <> meta_def
+R6566:6574 stdpp.countable <> Countable class
+binder 6576:6576 <> A:59
+binder 6566:6576 <> H0:61
+R6584:6584 iris.base_logic.lib.gen_heap <> definitions.L var
+binder 6580:6580 <> l:62
+R6592:6600 stdpp.namespaces <> namespace def
+binder 6588:6588 <> N:63
+R6608:6608 iris.base_logic.lib.gen_heap <> A:59 var
+binder 6604:6604 <> x:64
+R6613:6617 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R6619:6620 iris.base_logic.lib.gen_heap <> definitions.Σ var
+R6629:6632 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6636:6637 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6633:6635 <> γm:65
+R6668:6682 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6639:6643 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R6660:6664 iris.base_logic.lib.ghost_map <> ::bi_scope:x_'↪['_x_']□'_x not
+R6644:6656 iris.base_logic.lib.gen_heap <> gen_meta_name meth
+R6658:6659 iris.base_logic.lib.gen_heap <> definitions.hG var
+R6638:6638 iris.base_logic.lib.gen_heap <> l:62 var
+R6665:6667 iris.base_logic.lib.gen_heap <> γm:65 var
+R6683:6685 iris.base_logic.lib.own <> own def
+R6692:6711 iris.algebra.reservation_map <> reservation_map_data def
+R6736:6743 iris.algebra.agree <> to_agree def
+R6746:6751 stdpp.countable <> encode meth
+R6753:6753 iris.base_logic.lib.gen_heap <> x:64 var
+R6714:6730 stdpp.list <> positives_flatten def
+R6732:6732 iris.base_logic.lib.gen_heap <> N:63 var
+R6687:6689 iris.base_logic.lib.gen_heap <> γm:65 var
+def 6772:6779 <> meta_aux
+R6783:6786 stdpp.base <> seal rec
+R6790:6797 iris.base_logic.lib.gen_heap <> meta_def def
+def 6838:6841 <> meta
+R6856:6861 stdpp.base <> unseal proj
+R6846:6853 iris.base_logic.lib.gen_heap <> meta_aux def
+def 6878:6884 <> meta_eq
+R6893:6895 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6889:6892 iris.base_logic.lib.gen_heap <> meta def
+R6897:6904 iris.base_logic.lib.gen_heap <> meta_def def
+R6919:6925 stdpp.base <> seal_eq proj
+R6909:6916 iris.base_logic.lib.gen_heap <> meta_aux def
+R6933:6943 iris.base_logic.lib.gen_heap definitions <> sec
+R6963:6966 iris.base_logic.lib.gen_heap <> meta def
+R6963:6966 iris.base_logic.lib.gen_heap <> meta def
+R7128:7133 iris.base_logic.lib.gen_heap <> mapsto def
+not 7108:7108 <> ::bi_scope:x_'↦{'_x_'}'_x
+R7229:7234 iris.base_logic.lib.gen_heap <> mapsto def
+R7238:7251 iris.algebra.dfrac <> DfracDiscarded constr
+not 7212:7212 <> ::bi_scope:x_'↦□'_x
+R7342:7347 iris.base_logic.lib.gen_heap <> mapsto def
+R7352:7359 iris.algebra.dfrac <> DfracOwn constr
+not 7322:7322 <> ::bi_scope:x_'↦{#'_x_'}'_x
+R7450:7455 iris.base_logic.lib.gen_heap <> mapsto def
+R7460:7467 iris.algebra.dfrac <> DfracOwn constr
+not 7436:7436 <> ::bi_scope:x_'↦'_x
+sec 7532:7539 <> gen_heap
+binder 7553:7553 <> L:66
+binder 7555:7555 <> V:67
+R7560:7568 stdpp.countable <> Countable class
+R7570:7570 iris.base_logic.lib.gen_heap <> L:66 var
+binder 7560:7570 <> H:69
+R7574:7583 iris.base_logic.lib.gen_heap <> gen_heapGS class
+R7587:7587 iris.base_logic.lib.gen_heap <> V:67 var
+R7585:7585 iris.base_logic.lib.gen_heap <> L:66 var
+binder 7589:7590 <> Σ:70
+binder 7573:7590 <> gen_heapGS0:71
+R7617:7621 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R7623:7624 iris.base_logic.lib.gen_heap <> gen_heap.Σ var
+R7650:7654 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R7655:7659 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R7661:7662 iris.base_logic.lib.gen_heap <> gen_heap.Σ var
+R7649:7649 iris.base_logic.lib.gen_heap <> gen_heap.V var
+R7687:7690 stdpp.gmap <> gmap rec
+R7694:7694 iris.base_logic.lib.gen_heap <> gen_heap.V var
+R7692:7692 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R7718:7721 stdpp.gmap <> gmap rec
+R7725:7729 iris.base_logic.lib.iprop <> gname def
+R7723:7723 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R7753:7753 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R7777:7777 iris.base_logic.lib.gen_heap <> gen_heap.V var
+inst 7837:7851 <> mapsto_timeless
+binder 7853:7853 <> l:72
+binder 7855:7856 <> dq:73
+binder 7858:7858 <> v:74
+R7862:7869 iris.bi.derived_connectives <> Timeless class
+R7873:7877 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R7880:7881 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R7872:7872 iris.base_logic.lib.gen_heap <> l:72 var
+R7878:7879 iris.base_logic.lib.gen_heap <> dq:73 var
+R7882:7882 iris.base_logic.lib.gen_heap <> v:74 var
+R7903:7911 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R7903:7911 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R7903:7911 iris.base_logic.lib.gen_heap <> mapsto_eq def
+inst 7946:7962 <> mapsto_fractional
+binder 7964:7964 <> l:75
+binder 7966:7966 <> v:76
+R7970:7979 iris.bi.lib.fractional <> Fractional class
+R7982:7984 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R7986:7987 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 7985:7985 <> q:77
+R7989:7994 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R7996:7997 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R7988:7988 iris.base_logic.lib.gen_heap <> l:75 var
+R7995:7995 iris.base_logic.lib.gen_heap <> q:77 var
+R7998:7998 iris.base_logic.lib.gen_heap <> v:76 var
+R8021:8029 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8021:8029 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8021:8029 iris.base_logic.lib.gen_heap <> mapsto_eq def
+inst 8064:8083 <> mapsto_as_fractional
+binder 8085:8085 <> l:78
+binder 8087:8087 <> q:79
+binder 8089:8089 <> v:80
+R8097:8108 iris.bi.lib.fractional <> AsFractional class
+R8146:8146 iris.base_logic.lib.gen_heap <> q:79 var
+R8125:8127 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R8129:8130 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 8128:8128 <> q:81
+R8132:8137 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R8139:8140 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R8131:8131 iris.base_logic.lib.gen_heap <> l:78 var
+R8138:8138 iris.base_logic.lib.gen_heap <> q:81 var
+R8141:8141 iris.base_logic.lib.gen_heap <> v:80 var
+R8112:8117 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R8119:8120 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{#'_x_'}'_x not
+R8111:8111 iris.base_logic.lib.gen_heap <> l:78 var
+R8118:8118 iris.base_logic.lib.gen_heap <> q:79 var
+R8121:8121 iris.base_logic.lib.gen_heap <> v:80 var
+R8166:8174 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8166:8174 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8166:8174 iris.base_logic.lib.gen_heap <> mapsto_eq def
+inst 8209:8225 <> mapsto_persistent
+binder 8227:8227 <> l:82
+binder 8229:8229 <> v:83
+R8233:8242 iris.bi.derived_connectives <> Persistent class
+R8246:8253 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦□'_x not
+R8245:8245 iris.base_logic.lib.gen_heap <> l:82 var
+R8254:8254 iris.base_logic.lib.gen_heap <> v:83 var
+R8275:8283 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8275:8283 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8275:8283 iris.base_logic.lib.gen_heap <> mapsto_eq def
+prf 8309:8320 <> mapsto_valid
+binder 8322:8322 <> l:84
+binder 8324:8325 <> dq:85
+binder 8327:8327 <> v:86
+R8342:8347 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8332:8336 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8339:8340 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8331:8331 iris.base_logic.lib.gen_heap <> l:84 var
+R8337:8338 iris.base_logic.lib.gen_heap <> dq:85 var
+R8341:8341 iris.base_logic.lib.gen_heap <> v:86 var
+R8348:8350 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8357:8359 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8351:8354 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R8355:8356 iris.base_logic.lib.gen_heap <> dq:85 var
+R8382:8390 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8382:8390 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8382:8390 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8399:8418 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid thm
+R8399:8418 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid thm
+prf 8434:8447 <> mapsto_valid_2
+binder 8449:8449 <> l:87
+binder 8451:8453 <> dq1:88
+binder 8455:8457 <> dq2:89
+binder 8459:8460 <> v1:90
+binder 8462:8463 <> v2:91
+R8480:8485 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8468:8472 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8476:8477 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8467:8467 iris.base_logic.lib.gen_heap <> l:87 var
+R8473:8475 iris.base_logic.lib.gen_heap <> dq1:88 var
+R8478:8479 iris.base_logic.lib.gen_heap <> v1:90 var
+R8499:8504 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8487:8491 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8495:8496 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8486:8486 iris.base_logic.lib.gen_heap <> l:87 var
+R8492:8494 iris.base_logic.lib.gen_heap <> dq2:89 var
+R8497:8498 iris.base_logic.lib.gen_heap <> v2:91 var
+R8505:8507 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8537:8539 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8525:8529 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R8508:8512 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R8524:8524 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R8516:8520 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R8513:8515 iris.base_logic.lib.gen_heap <> dq1:88 var
+R8521:8523 iris.base_logic.lib.gen_heap <> dq2:89 var
+R8532:8534 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8530:8531 iris.base_logic.lib.gen_heap <> v1:90 var
+R8535:8536 iris.base_logic.lib.gen_heap <> v2:91 var
+R8559:8567 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8559:8567 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8559:8567 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8576:8597 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R8576:8597 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+prf 8672:8683 <> mapsto_agree
+binder 8685:8685 <> l:92
+binder 8687:8689 <> dq1:93
+binder 8691:8693 <> dq2:94
+binder 8695:8696 <> v1:95
+binder 8698:8699 <> v2:96
+R8716:8721 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8704:8708 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8712:8713 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8703:8703 iris.base_logic.lib.gen_heap <> l:92 var
+R8709:8711 iris.base_logic.lib.gen_heap <> dq1:93 var
+R8714:8715 iris.base_logic.lib.gen_heap <> v1:95 var
+R8735:8740 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8723:8727 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8731:8732 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8722:8722 iris.base_logic.lib.gen_heap <> l:92 var
+R8728:8730 iris.base_logic.lib.gen_heap <> dq2:94 var
+R8733:8734 iris.base_logic.lib.gen_heap <> v2:96 var
+R8741:8743 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8751:8753 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8746:8748 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8744:8745 iris.base_logic.lib.gen_heap <> v1:95 var
+R8749:8750 iris.base_logic.lib.gen_heap <> v2:96 var
+R8773:8781 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8773:8781 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8773:8781 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8790:8809 iris.base_logic.lib.ghost_map <> ghost_map_elem_agree thm
+R8790:8809 iris.base_logic.lib.ghost_map <> ghost_map_elem_agree thm
+prf 8826:8839 <> mapsto_combine
+binder 8841:8841 <> l:97
+binder 8843:8845 <> dq1:98
+binder 8847:8849 <> dq2:99
+binder 8851:8852 <> v1:100
+binder 8854:8855 <> v2:101
+R8876:8881 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8864:8868 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8872:8873 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8863:8863 iris.base_logic.lib.gen_heap <> l:97 var
+R8869:8871 iris.base_logic.lib.gen_heap <> dq1:98 var
+R8874:8875 iris.base_logic.lib.gen_heap <> v1:100 var
+R8895:8900 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8883:8887 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8891:8892 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8882:8882 iris.base_logic.lib.gen_heap <> l:97 var
+R8888:8890 iris.base_logic.lib.gen_heap <> dq2:99 var
+R8893:8894 iris.base_logic.lib.gen_heap <> v2:101 var
+R8922:8926 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R8902:8906 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8918:8919 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R8901:8901 iris.base_logic.lib.gen_heap <> l:97 var
+R8910:8914 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R8907:8909 iris.base_logic.lib.gen_heap <> dq1:98 var
+R8915:8917 iris.base_logic.lib.gen_heap <> dq2:99 var
+R8920:8921 iris.base_logic.lib.gen_heap <> v1:100 var
+R8927:8929 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8937:8939 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R8932:8934 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8930:8931 iris.base_logic.lib.gen_heap <> v1:100 var
+R8935:8936 iris.base_logic.lib.gen_heap <> v2:101 var
+R8959:8967 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8959:8967 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8959:8967 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R8976:8997 iris.base_logic.lib.ghost_map <> ghost_map_elem_combine thm
+R8976:8997 iris.base_logic.lib.ghost_map <> ghost_map_elem_combine thm
+prf 9014:9027 <> mapsto_frac_ne
+binder 9029:9030 <> l1:102
+binder 9032:9033 <> l2:103
+binder 9035:9037 <> dq1:104
+binder 9039:9041 <> dq2:105
+binder 9043:9044 <> v1:106
+binder 9046:9047 <> v2:107
+R9074:9078 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9093:9098 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R9081:9085 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9089:9090 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9079:9080 iris.base_logic.lib.gen_heap <> l1:102 var
+R9086:9088 iris.base_logic.lib.gen_heap <> dq1:104 var
+R9091:9092 iris.base_logic.lib.gen_heap <> v1:106 var
+R9113:9118 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R9101:9105 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9109:9110 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9099:9100 iris.base_logic.lib.gen_heap <> l2:103 var
+R9106:9108 iris.base_logic.lib.gen_heap <> dq2:105 var
+R9111:9112 iris.base_logic.lib.gen_heap <> v2:107 var
+R9119:9121 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9131:9133 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9124:9128 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R9122:9123 iris.base_logic.lib.gen_heap <> l1:102 var
+R9129:9130 iris.base_logic.lib.gen_heap <> l2:103 var
+R9055:9057 Coq.Unicode.Utf8_core <> ::type_scope:'¬'_x not
+R9058:9061 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R9073:9073 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R9065:9069 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R9062:9064 iris.base_logic.lib.gen_heap <> dq1:104 var
+R9070:9072 iris.base_logic.lib.gen_heap <> dq2:105 var
+R9153:9161 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9153:9161 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9153:9161 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9170:9191 iris.base_logic.lib.ghost_map <> ghost_map_elem_frac_ne thm
+R9170:9191 iris.base_logic.lib.ghost_map <> ghost_map_elem_frac_ne thm
+prf 9207:9215 <> mapsto_ne
+binder 9217:9218 <> l1:108
+binder 9220:9221 <> l2:109
+binder 9223:9225 <> dq2:110
+binder 9227:9228 <> v1:111
+binder 9230:9231 <> v2:112
+R9244:9249 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R9237:9241 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R9235:9236 iris.base_logic.lib.gen_heap <> l1:108 var
+R9242:9243 iris.base_logic.lib.gen_heap <> v1:111 var
+R9264:9269 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R9252:9256 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9260:9261 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9250:9251 iris.base_logic.lib.gen_heap <> l2:109 var
+R9257:9259 iris.base_logic.lib.gen_heap <> dq2:110 var
+R9262:9263 iris.base_logic.lib.gen_heap <> v2:112 var
+R9270:9272 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9282:9284 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9275:9279 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R9273:9274 iris.base_logic.lib.gen_heap <> l1:108 var
+R9280:9281 iris.base_logic.lib.gen_heap <> l2:109 var
+R9304:9312 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9304:9312 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9304:9312 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9321:9337 iris.base_logic.lib.ghost_map <> ghost_map_elem_ne thm
+R9321:9337 iris.base_logic.lib.ghost_map <> ghost_map_elem_ne thm
+prf 9449:9462 <> mapsto_persist
+binder 9464:9464 <> l:113
+binder 9466:9467 <> dq:114
+binder 9469:9469 <> v:115
+R9484:9490 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R9474:9478 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9481:9482 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R9473:9473 iris.base_logic.lib.gen_heap <> l:113 var
+R9479:9480 iris.base_logic.lib.gen_heap <> dq:114 var
+R9483:9483 iris.base_logic.lib.gen_heap <> v:115 var
+R9492:9499 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦□'_x not
+R9491:9491 iris.base_logic.lib.gen_heap <> l:113 var
+R9500:9500 iris.base_logic.lib.gen_heap <> v:115 var
+R9520:9528 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9520:9528 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9520:9528 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R9537:9558 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+R9537:9558 iris.base_logic.lib.ghost_map <> ghost_map_elem_persist thm
+inst 9640:9658 <> meta_token_timeless
+binder 9660:9660 <> l:116
+binder 9662:9662 <> N:117
+R9666:9673 iris.bi.derived_connectives <> Timeless class
+R9676:9685 iris.base_logic.lib.gen_heap <> meta_token def
+R9689:9689 iris.base_logic.lib.gen_heap <> N:117 var
+R9687:9687 iris.base_logic.lib.gen_heap <> l:116 var
+R9710:9722 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R9710:9722 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R9710:9722 iris.base_logic.lib.gen_heap <> meta_token_eq def
+inst 9757:9769 <> meta_timeless
+R9773:9781 stdpp.countable <> Countable class
+binder 9783:9783 <> A:118
+binder 9773:9783 <> H0:120
+binder 9786:9786 <> l:121
+binder 9788:9788 <> N:122
+R9795:9795 iris.base_logic.lib.gen_heap <> A:118 var
+binder 9791:9791 <> x:123
+R9800:9807 iris.bi.derived_connectives <> Timeless class
+R9810:9813 iris.base_logic.lib.gen_heap <> meta def
+R9819:9819 iris.base_logic.lib.gen_heap <> x:123 var
+R9817:9817 iris.base_logic.lib.gen_heap <> N:122 var
+R9815:9815 iris.base_logic.lib.gen_heap <> l:121 var
+R9840:9846 iris.base_logic.lib.gen_heap <> meta_eq def
+R9840:9846 iris.base_logic.lib.gen_heap <> meta_eq def
+R9840:9846 iris.base_logic.lib.gen_heap <> meta_eq def
+inst 9881:9895 <> meta_persistent
+R9899:9907 stdpp.countable <> Countable class
+binder 9909:9909 <> A:124
+binder 9899:9909 <> H0:126
+binder 9912:9912 <> l:127
+binder 9914:9914 <> N:128
+R9921:9921 iris.base_logic.lib.gen_heap <> A:124 var
+binder 9917:9917 <> x:129
+R9926:9935 iris.bi.derived_connectives <> Persistent class
+R9938:9941 iris.base_logic.lib.gen_heap <> meta def
+R9947:9947 iris.base_logic.lib.gen_heap <> x:129 var
+R9945:9945 iris.base_logic.lib.gen_heap <> N:128 var
+R9943:9943 iris.base_logic.lib.gen_heap <> l:127 var
+R9968:9974 iris.base_logic.lib.gen_heap <> meta_eq def
+R9968:9974 iris.base_logic.lib.gen_heap <> meta_eq def
+R9968:9974 iris.base_logic.lib.gen_heap <> meta_eq def
+prf 10000:10017 <> meta_token_union_1
+binder 10019:10019 <> l:130
+binder 10021:10022 <> E1:131
+binder 10024:10025 <> E2:132
+R10041:10045 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10070:10075 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R10046:10055 iris.base_logic.lib.gen_heap <> meta_token def
+R10062:10066 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R10060:10061 iris.base_logic.lib.gen_heap <> E1:131 var
+R10067:10068 iris.base_logic.lib.gen_heap <> E2:132 var
+R10057:10057 iris.base_logic.lib.gen_heap <> l:130 var
+R10091:10095 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R10076:10085 iris.base_logic.lib.gen_heap <> meta_token def
+R10089:10090 iris.base_logic.lib.gen_heap <> E1:131 var
+R10087:10087 iris.base_logic.lib.gen_heap <> l:130 var
+R10096:10105 iris.base_logic.lib.gen_heap <> meta_token def
+R10109:10110 iris.base_logic.lib.gen_heap <> E2:132 var
+R10107:10107 iris.base_logic.lib.gen_heap <> l:130 var
+R10035:10038 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R10033:10034 iris.base_logic.lib.gen_heap <> E1:131 var
+R10039:10040 iris.base_logic.lib.gen_heap <> E2:132 var
+R10134:10146 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10149:10162 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10134:10146 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10134:10146 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10149:10162 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10149:10162 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10223:10249 iris.algebra.reservation_map <> reservation_map_token_union thm
+R10223:10249 iris.algebra.reservation_map <> reservation_map_token_union thm
+R10223:10249 iris.algebra.reservation_map <> reservation_map_token_union thm
+prf 10327:10344 <> meta_token_union_2
+binder 10346:10346 <> l:133
+binder 10348:10349 <> E1:134
+binder 10351:10352 <> E2:135
+R10375:10380 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R10360:10369 iris.base_logic.lib.gen_heap <> meta_token def
+R10373:10374 iris.base_logic.lib.gen_heap <> E1:134 var
+R10371:10371 iris.base_logic.lib.gen_heap <> l:133 var
+R10396:10401 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R10381:10390 iris.base_logic.lib.gen_heap <> meta_token def
+R10394:10395 iris.base_logic.lib.gen_heap <> E2:135 var
+R10392:10392 iris.base_logic.lib.gen_heap <> l:133 var
+R10402:10411 iris.base_logic.lib.gen_heap <> meta_token def
+R10418:10422 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R10416:10417 iris.base_logic.lib.gen_heap <> E1:134 var
+R10423:10424 iris.base_logic.lib.gen_heap <> E2:135 var
+R10413:10413 iris.base_logic.lib.gen_heap <> l:133 var
+R10449:10461 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10464:10477 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10449:10461 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10449:10461 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R10464:10477 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10464:10477 iris.base_logic.lib.gen_heap <> meta_token_def def
+R10555:10555 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10578:10583 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10597:10597 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10556:10577 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R10555:10555 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10578:10583 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10597:10597 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10556:10577 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R10625:10625 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10637:10642 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10652:10652 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10626:10636 iris.base_logic.lib.own <> own_valid_2 thm
+R10660:10689 iris.algebra.reservation_map <> reservation_map_token_valid_op thm
+R10625:10625 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10637:10642 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10652:10652 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R10626:10636 iris.base_logic.lib.own <> own_valid_2 thm
+R10660:10689 iris.algebra.reservation_map <> reservation_map_token_valid_op thm
+R10734:10760 iris.algebra.reservation_map <> reservation_map_token_union thm
+R10734:10760 iris.algebra.reservation_map <> reservation_map_token_union thm
+R10734:10760 iris.algebra.reservation_map <> reservation_map_token_union thm
+prf 10799:10814 <> meta_token_union
+binder 10816:10816 <> l:136
+binder 10818:10819 <> E1:137
+binder 10821:10822 <> E2:138
+R10838:10842 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10867:10874 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R10843:10852 iris.base_logic.lib.gen_heap <> meta_token def
+R10859:10863 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R10857:10858 iris.base_logic.lib.gen_heap <> E1:137 var
+R10864:10865 iris.base_logic.lib.gen_heap <> E2:138 var
+R10854:10854 iris.base_logic.lib.gen_heap <> l:136 var
+R10890:10894 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R10875:10884 iris.base_logic.lib.gen_heap <> meta_token def
+R10888:10889 iris.base_logic.lib.gen_heap <> E1:137 var
+R10886:10886 iris.base_logic.lib.gen_heap <> l:136 var
+R10895:10904 iris.base_logic.lib.gen_heap <> meta_token def
+R10908:10909 iris.base_logic.lib.gen_heap <> E2:138 var
+R10906:10906 iris.base_logic.lib.gen_heap <> l:136 var
+R10832:10835 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R10830:10831 iris.base_logic.lib.gen_heap <> E1:137 var
+R10836:10837 iris.base_logic.lib.gen_heap <> E2:138 var
+R10957:10974 iris.base_logic.lib.gen_heap <> meta_token_union_1 thm
+R10957:10974 iris.base_logic.lib.gen_heap <> meta_token_union_1 thm
+R11012:11012 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11031:11036 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11046:11046 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11013:11030 iris.base_logic.lib.gen_heap <> meta_token_union_2 thm
+R11012:11012 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11031:11036 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11046:11046 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11013:11030 iris.base_logic.lib.gen_heap <> meta_token_union_2 thm
+prf 11065:11085 <> meta_token_difference
+binder 11087:11087 <> l:139
+binder 11089:11090 <> E1:140
+binder 11092:11093 <> E2:141
+R11110:11114 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11130:11137 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R11115:11124 iris.base_logic.lib.gen_heap <> meta_token def
+R11128:11129 iris.base_logic.lib.gen_heap <> E2:141 var
+R11126:11126 iris.base_logic.lib.gen_heap <> l:139 var
+R11153:11157 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R11138:11147 iris.base_logic.lib.gen_heap <> meta_token def
+R11151:11152 iris.base_logic.lib.gen_heap <> E1:140 var
+R11149:11149 iris.base_logic.lib.gen_heap <> l:139 var
+R11158:11167 iris.base_logic.lib.gen_heap <> meta_token def
+R11174:11178 stdpp.base <> ::stdpp_scope:x_'∖'_x not
+R11172:11173 iris.base_logic.lib.gen_heap <> E2:141 var
+R11179:11180 iris.base_logic.lib.gen_heap <> E1:140 var
+R11169:11169 iris.base_logic.lib.gen_heap <> l:139 var
+R11103:11107 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R11101:11102 iris.base_logic.lib.gen_heap <> E1:140 var
+R11108:11109 iris.base_logic.lib.gen_heap <> E2:141 var
+R11217:11234 stdpp.sets <> union_difference_L thm
+R11217:11234 stdpp.sets <> union_difference_L thm
+R11217:11234 stdpp.sets <> union_difference_L thm
+R11262:11277 iris.base_logic.lib.gen_heap <> meta_token_union thm
+R11262:11277 iris.base_logic.lib.gen_heap <> meta_token_union thm
+R11262:11277 iris.base_logic.lib.gen_heap <> meta_token_union thm
+prf 11313:11322 <> meta_agree
+R11326:11334 stdpp.countable <> Countable class
+binder 11336:11336 <> A:142
+binder 11326:11336 <> H0:144
+binder 11339:11339 <> l:145
+binder 11341:11341 <> i:146
+R11352:11352 iris.base_logic.lib.gen_heap <> A:142 var
+binder 11344:11345 <> x1:147
+binder 11347:11348 <> x2:148
+R11372:11377 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R11361:11364 iris.base_logic.lib.gen_heap <> meta def
+R11370:11371 iris.base_logic.lib.gen_heap <> x1:147 var
+R11368:11368 iris.base_logic.lib.gen_heap <> i:146 var
+R11366:11366 iris.base_logic.lib.gen_heap <> l:145 var
+R11389:11394 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R11378:11381 iris.base_logic.lib.gen_heap <> meta def
+R11387:11388 iris.base_logic.lib.gen_heap <> x2:148 var
+R11385:11385 iris.base_logic.lib.gen_heap <> i:146 var
+R11383:11383 iris.base_logic.lib.gen_heap <> l:145 var
+R11395:11397 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11405:11407 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11400:11402 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11398:11399 iris.base_logic.lib.gen_heap <> x1:147 var
+R11403:11404 iris.base_logic.lib.gen_heap <> x2:148 var
+R11431:11437 iris.base_logic.lib.gen_heap <> meta_eq def
+R11440:11447 iris.base_logic.lib.gen_heap <> meta_def def
+R11431:11437 iris.base_logic.lib.gen_heap <> meta_eq def
+R11431:11437 iris.base_logic.lib.gen_heap <> meta_eq def
+R11440:11447 iris.base_logic.lib.gen_heap <> meta_def def
+R11440:11447 iris.base_logic.lib.gen_heap <> meta_def def
+R11523:11523 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11546:11551 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11565:11565 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11524:11545 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R11523:11523 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11546:11551 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11565:11565 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11524:11545 iris.base_logic.lib.ghost_map <> ghost_map_elem_valid_2 thm
+R11593:11593 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11605:11610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11620:11620 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11594:11604 iris.base_logic.lib.own <> own_valid_2 thm
+R11593:11593 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11605:11610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11620:11620 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R11594:11604 iris.base_logic.lib.own <> own_valid_2 thm
+R11667:11689 iris.algebra.reservation_map <> reservation_map_data_op thm
+R11691:11716 iris.algebra.reservation_map <> reservation_map_data_valid thm
+R11667:11689 iris.algebra.reservation_map <> reservation_map_data_op thm
+R11667:11689 iris.algebra.reservation_map <> reservation_map_data_op thm
+R11691:11716 iris.algebra.reservation_map <> reservation_map_data_valid thm
+R11691:11716 iris.algebra.reservation_map <> reservation_map_data_valid thm
+R11731:11747 iris.algebra.agree <> to_agree_op_inv_L thm
+prf 11779:11786 <> meta_set
+R11790:11798 stdpp.countable <> Countable class
+binder 11800:11800 <> A:149
+binder 11790:11800 <> H0:151
+binder 11803:11803 <> E:152
+binder 11805:11805 <> l:153
+R11812:11812 iris.base_logic.lib.gen_heap <> A:149 var
+binder 11808:11808 <> x:154
+binder 11815:11815 <> N:155
+R11834:11838 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11853:11859 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R11839:11848 iris.base_logic.lib.gen_heap <> meta_token def
+R11852:11852 iris.base_logic.lib.gen_heap <> E:152 var
+R11850:11850 iris.base_logic.lib.gen_heap <> l:153 var
+R11860:11863 iris.base_logic.lib.gen_heap <> meta def
+R11869:11869 iris.base_logic.lib.gen_heap <> x:154 var
+R11867:11867 iris.base_logic.lib.gen_heap <> N:155 var
+R11865:11865 iris.base_logic.lib.gen_heap <> l:153 var
+R11828:11832 stdpp.base <> ::stdpp_scope:x_'⊆'_x not
+R11823:11826 stdpp.base <> :::'↑'_x not
+R11827:11827 iris.base_logic.lib.gen_heap <> N:155 var
+R11833:11833 iris.base_logic.lib.gen_heap <> E:152 var
+R11893:11905 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R11907:11913 iris.base_logic.lib.gen_heap <> meta_eq def
+R11916:11929 iris.base_logic.lib.gen_heap <> meta_token_def def
+R11932:11939 iris.base_logic.lib.gen_heap <> meta_def def
+R11893:11905 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R11893:11905 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R11907:11913 iris.base_logic.lib.gen_heap <> meta_eq def
+R11907:11913 iris.base_logic.lib.gen_heap <> meta_eq def
+R11916:11929 iris.base_logic.lib.gen_heap <> meta_token_def def
+R11916:11929 iris.base_logic.lib.gen_heap <> meta_token_def def
+R11932:11939 iris.base_logic.lib.gen_heap <> meta_def def
+R11932:11939 iris.base_logic.lib.gen_heap <> meta_def def
+R12019:12019 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12030:12035 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12040:12040 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12020:12029 iris.base_logic.lib.own <> own_update thm
+R12019:12019 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12030:12035 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12040:12040 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12020:12029 iris.base_logic.lib.own <> own_update thm
+R12053:12073 iris.algebra.reservation_map <> reservation_map_alloc thm
+R12053:12073 iris.algebra.reservation_map <> reservation_map_alloc thm
+R12115:12120 stdpp.base <> ::stdpp_scope:x_'∈@{'_x_'}'_x not
+R12127:12128 stdpp.base <> ::stdpp_scope:x_'∈@{'_x_'}'_x not
+R12121:12126 stdpp.coPset <> coPset def
+R12096:12112 stdpp.list <> positives_flatten def
+R12129:12131 stdpp.base <> :::'↑'_x not
+R12115:12120 stdpp.base <> ::stdpp_scope:x_'∈@{'_x_'}'_x not
+R12127:12128 stdpp.base <> ::stdpp_scope:x_'∈@{'_x_'}'_x not
+R12121:12126 stdpp.coPset <> coPset def
+R12096:12112 stdpp.list <> positives_flatten def
+R12129:12131 stdpp.base <> :::'↑'_x not
+R12169:12177 stdpp.namespaces <> nclose_eq def
+R12169:12177 stdpp.namespaces <> nclose_eq def
+R12169:12177 stdpp.namespaces <> nclose_eq def
+R12186:12205 stdpp.coPset <> elem_coPset_suffixes thm
+R12186:12205 stdpp.coPset <> elem_coPset_suffixes thm
+R12242:12250 stdpp.base <> left_id_L thm
+R12242:12250 stdpp.base <> left_id_L thm
+R12242:12250 stdpp.base <> left_id_L thm
+prf 12292:12305 <> gen_heap_alloc
+binder 12307:12308 <> σ:156
+binder 12310:12310 <> l:157
+binder 12312:12312 <> v:158
+R12334:12342 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R12361:12367 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R12343:12357 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R12359:12360 iris.base_logic.lib.gen_heap <> σ:156 var
+R12396:12400 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R12368:12382 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R12385:12386 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12388:12389 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12391:12394 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12387:12387 iris.base_logic.lib.gen_heap <> l:157 var
+R12390:12390 iris.base_logic.lib.gen_heap <> v:158 var
+R12393:12394 iris.base_logic.lib.gen_heap <> σ:156 var
+R12408:12412 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R12402:12406 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R12401:12401 iris.base_logic.lib.gen_heap <> l:157 var
+R12407:12407 iris.base_logic.lib.gen_heap <> v:158 var
+R12413:12422 iris.base_logic.lib.gen_heap <> meta_token def
+R12426:12428 stdpp.base <> ::stdpp_scope:'⊤' not
+R12424:12424 iris.base_logic.lib.gen_heap <> l:157 var
+R12327:12329 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12322:12325 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R12326:12326 iris.base_logic.lib.gen_heap <> l:157 var
+R12320:12321 iris.base_logic.lib.gen_heap <> σ:156 var
+R12330:12333 Coq.Init.Datatypes <> None constr
+R12469:12483 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R12485:12493 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R12496:12505 iris.base_logic.lib.gen_heap <> mapsto_def def
+R12507:12519 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R12522:12535 iris.base_logic.lib.gen_heap <> meta_token_def def
+R12469:12483 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R12469:12483 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R12485:12493 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R12485:12493 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R12496:12505 iris.base_logic.lib.gen_heap <> mapsto_def def
+R12496:12505 iris.base_logic.lib.gen_heap <> mapsto_def def
+R12507:12519 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R12507:12519 iris.base_logic.lib.gen_heap <> meta_token_eq def
+R12522:12535 iris.base_logic.lib.gen_heap <> meta_token_def def
+R12522:12535 iris.base_logic.lib.gen_heap <> meta_token_def def
+R12590:12590 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12609:12614 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12620:12620 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12591:12606 iris.base_logic.lib.ghost_map <> ghost_map_insert thm
+R12590:12590 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12609:12614 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12620:12620 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12591:12606 iris.base_logic.lib.ghost_map <> ghost_map_insert thm
+R12659:12667 iris.base_logic.lib.own <> own_alloc thm
+R12670:12690 iris.algebra.reservation_map <> reservation_map_token def
+R12692:12694 stdpp.base <> ::stdpp_scope:'⊤' not
+R12659:12667 iris.base_logic.lib.own <> own_alloc thm
+R12670:12690 iris.algebra.reservation_map <> reservation_map_token def
+R12692:12694 stdpp.base <> ::stdpp_scope:'⊤' not
+R12727:12753 iris.algebra.reservation_map <> reservation_map_token_valid thm
+R12727:12753 iris.algebra.reservation_map <> reservation_map_token_valid thm
+R12767:12767 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12794:12799 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12804:12804 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12768:12791 iris.base_logic.lib.ghost_map <> ghost_map_insert_persist thm
+R12767:12767 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12794:12799 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12804:12804 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R12768:12791 iris.base_logic.lib.ghost_map <> ghost_map_insert_persist thm
+R12850:12864 stdpp.fin_map_dom <> not_elem_of_dom thm
+R12870:12873 stdpp.gmap <> gset def
+R12875:12875 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R12850:12864 stdpp.fin_map_dom <> not_elem_of_dom thm
+R12870:12873 stdpp.gmap <> gset def
+R12875:12875 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R12850:12864 stdpp.fin_map_dom <> not_elem_of_dom thm
+R12870:12873 stdpp.gmap <> gset def
+R12875:12875 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R12850:12864 stdpp.fin_map_dom <> not_elem_of_dom thm
+R12870:12873 stdpp.gmap <> gset def
+R12875:12875 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R12850:12864 stdpp.fin_map_dom <> not_elem_of_dom thm
+R12870:12873 stdpp.gmap <> gset def
+R12875:12875 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R12980:12981 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12983:12984 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12988:12991 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12980:12981 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12983:12984 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R12988:12991 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R13028:13039 stdpp.fin_map_dom <> dom_insert_L thm
+R13028:13039 stdpp.fin_map_dom <> dom_insert_L thm
+R13028:13039 stdpp.fin_map_dom <> dom_insert_L thm
+R13028:13039 stdpp.fin_map_dom <> dom_insert_L thm
+R13028:13039 stdpp.fin_map_dom <> dom_insert_L thm
+prf 13070:13087 <> gen_heap_alloc_big
+binder 13089:13090 <> σ:159
+binder 13092:13094 <> σ':160
+R13114:13122 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R13141:13151 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R13123:13137 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13139:13140 iris.base_logic.lib.gen_heap <> σ:159 var
+R13180:13184 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R13152:13166 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13172:13176 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R13169:13171 iris.base_logic.lib.gen_heap <> σ':160 var
+R13177:13178 iris.base_logic.lib.gen_heap <> σ:159 var
+R13185:13185 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R13220:13226 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R13270:13270 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R13186:13195 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13197:13201 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13203:13207 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13211:13212 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 13196:13196 <> l:161
+binder 13202:13202 <> v:162
+R13214:13218 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R13213:13213 iris.base_logic.lib.gen_heap <> l:161 var
+R13219:13219 iris.base_logic.lib.gen_heap <> v:162 var
+R13208:13210 iris.base_logic.lib.gen_heap <> σ':160 var
+R13227:13236 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13238:13242 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13244:13248 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R13252:13253 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 13237:13237 <> l:163
+R13254:13263 iris.base_logic.lib.gen_heap <> meta_token def
+R13267:13269 stdpp.base <> ::stdpp_scope:'⊤' not
+R13265:13265 iris.base_logic.lib.gen_heap <> l:163 var
+R13249:13251 iris.base_logic.lib.gen_heap <> σ':160 var
+R13105:13111 stdpp.fin_maps <> ::stdpp_scope:x_'##ₘ'_x not
+R13102:13104 iris.base_logic.lib.gen_heap <> σ':160 var
+R13112:13113 iris.base_logic.lib.gen_heap <> σ:159 var
+R13338:13344 stdpp.fin_maps <> map_ind thm
+R13338:13344 stdpp.fin_maps <> map_ind thm
+R13387:13395 stdpp.base <> left_id_L thm
+R13387:13395 stdpp.base <> left_id_L thm
+R13387:13395 stdpp.base <> left_id_L thm
+R13415:13415 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13418:13423 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13429:13429 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13467:13487 stdpp.fin_maps <> map_disjoint_insert_l thm
+R13415:13415 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13418:13423 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13429:13429 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13467:13487 stdpp.fin_maps <> map_disjoint_insert_l thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13550:13563 stdpp.fin_maps <> insert_union_l thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13531:13544 iris.algebra.big_op <> big_opM_insert thm
+R13550:13563 stdpp.fin_maps <> insert_union_l thm
+R13550:13563 stdpp.fin_maps <> insert_union_l thm
+R13581:13581 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13596:13601 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13610:13610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13582:13595 iris.base_logic.lib.gen_heap <> gen_heap_alloc thm
+R13651:13667 stdpp.fin_maps <> lookup_union_None thm
+R13581:13581 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13596:13601 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13610:13610 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13582:13595 iris.base_logic.lib.gen_heap <> gen_heap_alloc thm
+R13651:13667 stdpp.fin_maps <> lookup_union_None thm
+prf 13686:13699 <> gen_heap_valid
+binder 13701:13702 <> σ:164
+binder 13704:13704 <> l:165
+binder 13706:13707 <> dq:166
+binder 13709:13709 <> v:167
+R13731:13736 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R13713:13727 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13729:13730 iris.base_logic.lib.gen_heap <> σ:164 var
+R13748:13753 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R13738:13742 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R13745:13746 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦{'_x_'}'_x not
+R13737:13737 iris.base_logic.lib.gen_heap <> l:165 var
+R13743:13744 iris.base_logic.lib.gen_heap <> dq:166 var
+R13747:13747 iris.base_logic.lib.gen_heap <> v:167 var
+R13754:13756 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R13773:13775 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R13764:13766 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13759:13762 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R13763:13763 iris.base_logic.lib.gen_heap <> l:165 var
+R13757:13758 iris.base_logic.lib.gen_heap <> σ:164 var
+R13767:13770 Coq.Init.Datatypes <> Some constr
+R13772:13772 iris.base_logic.lib.gen_heap <> v:167 var
+R13853:13867 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13869:13877 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R13853:13867 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13853:13867 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R13869:13877 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R13869:13877 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R13897:13897 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13914:13919 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13928:13928 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13898:13913 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+R13897:13897 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13914:13919 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13928:13928 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R13898:13913 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+prf 13953:13967 <> gen_heap_update
+binder 13969:13970 <> σ:168
+binder 13972:13972 <> l:169
+binder 13974:13975 <> v1:170
+binder 13977:13978 <> v2:171
+R14004:14009 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R13986:14000 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14002:14003 iris.base_logic.lib.gen_heap <> σ:168 var
+R14018:14024 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R14011:14015 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R14010:14010 iris.base_logic.lib.gen_heap <> l:169 var
+R14016:14017 iris.base_logic.lib.gen_heap <> v1:170 var
+R14054:14058 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R14025:14039 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14042:14043 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R14045:14046 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R14049:14052 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R14044:14044 iris.base_logic.lib.gen_heap <> l:169 var
+R14047:14048 iris.base_logic.lib.gen_heap <> v2:171 var
+R14051:14052 iris.base_logic.lib.gen_heap <> σ:168 var
+R14060:14064 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R14059:14059 iris.base_logic.lib.gen_heap <> l:169 var
+R14065:14066 iris.base_logic.lib.gen_heap <> v2:171 var
+R14145:14159 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14161:14169 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R14172:14181 iris.base_logic.lib.gen_heap <> mapsto_def def
+R14145:14159 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14145:14159 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14161:14169 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R14161:14169 iris.base_logic.lib.gen_heap <> mapsto_eq def
+R14172:14181 iris.base_logic.lib.gen_heap <> mapsto_def def
+R14172:14181 iris.base_logic.lib.gen_heap <> mapsto_def def
+R14198:14198 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14215:14220 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14229:14229 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14199:14214 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+R14198:14198 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14215:14220 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14229:14229 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14199:14214 iris.base_logic.lib.ghost_map <> ghost_map_lookup thm
+R14248:14248 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14265:14270 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14279:14279 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14249:14264 iris.base_logic.lib.ghost_map <> ghost_map_update thm
+R14248:14248 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14265:14270 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14279:14279 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R14249:14264 iris.base_logic.lib.ghost_map <> ghost_map_update thm
+R14366:14378 stdpp.fin_map_dom <> elem_of_dom_2 thm
+R14384:14387 stdpp.gmap <> gset def
+R14389:14389 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R14366:14378 stdpp.fin_map_dom <> elem_of_dom_2 thm
+R14384:14387 stdpp.gmap <> gset def
+R14389:14389 iris.base_logic.lib.gen_heap <> gen_heap.L var
+R14412:14423 stdpp.fin_map_dom <> dom_insert_L thm
+R14412:14423 stdpp.fin_map_dom <> dom_insert_L thm
+R14412:14423 stdpp.fin_map_dom <> dom_insert_L thm
+R14449:14456 iris.base_logic.lib.gen_heap gen_heap <> sec
+prf 14755:14773 <> gen_heap_init_names
+R14777:14785 stdpp.countable <> Countable class
+binder 14787:14787 <> L:172
+binder 14777:14787 <> H:174
+R14791:14803 iris.base_logic.lib.gen_heap <> gen_heapGpreS class
+R14805:14805 iris.base_logic.lib.gen_heap <> L:172 var
+binder 14807:14807 <> V:175
+binder 14809:14810 <> Σ:176
+binder 14790:14810 <> gen_heapGpreS0:177
+binder 14813:14814 <> σ:178
+R14820:14823 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R14824:14828 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R14829:14832 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R14848:14853 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R14843:14847 iris.base_logic.lib.iprop <> gname def
+binder 14833:14835 <> γh:179
+R14843:14847 iris.base_logic.lib.iprop <> gname def
+binder 14837:14839 <> γm:180
+R14864:14872 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R14885:14887 iris.base_logic.lib.gen_heap <> γm:180 var
+R14881:14883 iris.base_logic.lib.gen_heap <> γh:179 var
+R14878:14879 iris.base_logic.lib.gen_heap <> Σ:176 var
+R14876:14876 iris.base_logic.lib.gen_heap <> V:175 var
+R14874:14874 iris.base_logic.lib.gen_heap <> L:172 var
+binder 14858:14859 <> hG:181
+R14914:14918 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R14896:14910 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R14912:14913 iris.base_logic.lib.gen_heap <> σ:178 var
+R14919:14919 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R14953:14959 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R15002:15002 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R14920:14929 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14931:14935 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14937:14941 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14944:14945 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 14930:14930 <> l:182
+binder 14936:14936 <> v:183
+R14947:14951 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R14946:14946 iris.base_logic.lib.gen_heap <> l:182 var
+R14952:14952 iris.base_logic.lib.gen_heap <> v:183 var
+R14942:14943 iris.base_logic.lib.gen_heap <> σ:178 var
+R14960:14969 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14971:14975 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14977:14981 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14984:14985 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 14970:14970 <> l:184
+R14986:14995 iris.base_logic.lib.gen_heap <> meta_token def
+R14999:15001 stdpp.base <> ::stdpp_scope:'⊤' not
+R14997:14997 iris.base_logic.lib.gen_heap <> l:184 var
+R14982:14983 iris.base_logic.lib.gen_heap <> σ:178 var
+R15020:15040 iris.base_logic.lib.ghost_map <> ghost_map_alloc_empty thm
+R15020:15040 iris.base_logic.lib.ghost_map <> ghost_map_alloc_empty thm
+R15080:15100 iris.base_logic.lib.ghost_map <> ghost_map_alloc_empty thm
+R15113:15117 iris.base_logic.lib.iprop <> gname def
+R15080:15100 iris.base_logic.lib.ghost_map <> ghost_map_alloc_empty thm
+R15113:15117 iris.base_logic.lib.iprop <> gname def
+R15167:15181 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R15213:15215 stdpp.base <> ::stdpp_scope:'∅' not
+R15188:15196 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R15167:15181 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R15213:15215 stdpp.base <> ::stdpp_scope:'∅' not
+R15188:15196 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R15259:15261 stdpp.base <> ::stdpp_scope:'∅' not
+R15259:15261 stdpp.base <> ::stdpp_scope:'∅' not
+R15298:15308 stdpp.fin_map_dom <> dom_empty_L thm
+R15298:15308 stdpp.fin_map_dom <> dom_empty_L thm
+R15298:15308 stdpp.fin_map_dom <> dom_empty_L thm
+R15320:15320 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15339:15344 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15354:15354 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15321:15338 iris.base_logic.lib.gen_heap <> gen_heap_alloc_big thm
+R15320:15320 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15339:15344 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15354:15354 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R15321:15338 iris.base_logic.lib.gen_heap <> gen_heap_alloc_big thm
+R15390:15409 stdpp.fin_maps <> map_disjoint_empty_r thm
+R15390:15409 stdpp.fin_maps <> map_disjoint_empty_r thm
+R15424:15433 stdpp.base <> right_id_L thm
+R15424:15433 stdpp.base <> right_id_L thm
+R15424:15433 stdpp.base <> right_id_L thm
+prf 15454:15466 <> gen_heap_init
+R15470:15478 stdpp.countable <> Countable class
+binder 15480:15480 <> L:185
+binder 15470:15480 <> H:187
+R15484:15496 iris.base_logic.lib.gen_heap <> gen_heapGpreS class
+R15498:15498 iris.base_logic.lib.gen_heap <> L:185 var
+binder 15500:15500 <> V:188
+binder 15502:15503 <> Σ:189
+binder 15483:15503 <> gen_heapGpreS0:190
+binder 15506:15507 <> σ:191
+R15513:15516 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R15517:15521 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R15522:15525 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R15547:15552 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R15530:15539 iris.base_logic.lib.gen_heap <> gen_heapGS class
+R15545:15546 iris.base_logic.lib.gen_heap <> Σ:189 var
+R15543:15543 iris.base_logic.lib.gen_heap <> V:188 var
+R15541:15541 iris.base_logic.lib.gen_heap <> L:185 var
+R15571:15575 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R15553:15567 iris.base_logic.lib.gen_heap <> gen_heap_interp def
+R15569:15570 iris.base_logic.lib.gen_heap <> σ:191 var
+R15576:15576 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R15610:15616 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R15659:15659 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R15577:15586 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15588:15592 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15594:15598 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15601:15602 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 15587:15587 <> l:192
+binder 15593:15593 <> v:193
+R15604:15608 iris.base_logic.lib.gen_heap <> ::bi_scope:x_'↦'_x not
+R15603:15603 iris.base_logic.lib.gen_heap <> l:192 var
+R15609:15609 iris.base_logic.lib.gen_heap <> v:193 var
+R15599:15600 iris.base_logic.lib.gen_heap <> σ:191 var
+R15617:15626 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15628:15632 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15634:15638 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15641:15642 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 15627:15627 <> l:194
+R15643:15652 iris.base_logic.lib.gen_heap <> meta_token def
+R15656:15658 stdpp.base <> ::stdpp_scope:'⊤' not
+R15654:15654 iris.base_logic.lib.gen_heap <> l:194 var
+R15639:15640 iris.base_logic.lib.gen_heap <> σ:191 var
+R15677:15695 iris.base_logic.lib.gen_heap <> gen_heap_init_names thm
+R15677:15695 iris.base_logic.lib.gen_heap <> gen_heap_init_names thm
+R15734:15742 iris.base_logic.lib.gen_heap <> GenHeapGS constr
+R15734:15742 iris.base_logic.lib.gen_heap <> GenHeapGS constr

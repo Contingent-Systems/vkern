@@ -1,0 +1,377 @@
+DIGEST 33ce5b92d0a33dd997363d6fa5145bf8
+Firis.base_logic.lib.iprop
+R33:36 iris.algebra.gmap <> <> lib
+R65:75 iris.algebra.cofe_solver <> <> lib
+R114:123 iris.base_logic.base_logic <> <> lib
+R159:165 iris.prelude.options <> <> lib
+constr 1088:1095 <> GFunctor
+rec 1076:1083 <> gFunctor
+proj 1101:1110 <> gFunctor_F
+proj 1127:1150 <> gFunctor_map_contractive
+R1115:1122 iris.algebra.cmra <> rFunctor rec
+R1154:1172 iris.algebra.cmra <> rFunctorContractive class
+R1174:1183 iris.base_logic.lib.iprop <> gFunctor_F:2 meth
+R1206:1213 iris.base_logic.lib.iprop <> GFunctor constr
+R1206:1213 iris.base_logic.lib.iprop <> GFunctor constr
+def 1598:1606 <> gFunctors
+R1611:1612 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'&'_x_'}' not
+R1614:1616 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'&'_x_'}' not
+R1620:1622 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'&'_x_'}' not
+R1641:1642 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'&'_x_'}' not
+R1617:1619 Coq.Init.Datatypes <> nat ind
+binder 1613:1613 <> n:4
+R1628:1632 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1633:1640 iris.base_logic.lib.iprop <> gFunctor rec
+R1623:1625 stdpp.fin <> fin syndef
+R1627:1627 iris.base_logic.lib.iprop <> n:4 var
+def 1657:1659 <> gid
+R1667:1675 iris.base_logic.lib.iprop <> gFunctors def
+binder 1662:1663 <> Σ:5
+R1681:1683 stdpp.fin <> fin syndef
+R1686:1691 Coq.Init.Specif <> projT1 def
+R1693:1694 iris.base_logic.lib.iprop <> Σ:5 var
+def 1709:1724 <> gFunctors_lookup
+R1732:1740 iris.base_logic.lib.iprop <> gFunctors def
+binder 1727:1728 <> Σ:6
+R1751:1755 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1756:1763 iris.base_logic.lib.iprop <> gFunctor rec
+R1745:1747 iris.base_logic.lib.iprop <> gid def
+R1749:1750 iris.base_logic.lib.iprop <> Σ:6 var
+R1768:1773 Coq.Init.Specif <> projT2 def
+R1775:1776 iris.base_logic.lib.iprop <> Σ:6 var
+def 1791:1795 <> gname
+R1800:1807 Coq.Numbers.BinNums <> positive ind
+def 1830:1835 <> gnameO
+R1840:1847 iris.algebra.ofe <> leibnizO syndef
+R1849:1853 iris.base_logic.lib.iprop <> gname def
+def 1949:1953 <> iResF
+R1961:1969 iris.base_logic.lib.iprop <> gFunctors def
+binder 1956:1957 <> Σ:7
+R1974:1982 iris.algebra.cmra <> urFunctor rec
+R1989:2003 iris.algebra.cmra <> discrete_funURF def
+R2006:2008 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R2010:2011 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 2009:2009 <> i:8
+R2012:2018 iris.algebra.gmap <> gmapURF def
+R2027:2042 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R2047:2047 iris.base_logic.lib.iprop <> i:8 var
+R2044:2045 iris.base_logic.lib.iprop <> Σ:7 var
+R2020:2024 iris.base_logic.lib.iprop <> gname def
+mod 2259:2267 <> gFunctors
+def 2283:2285 gFunctors nil
+R2289:2297 iris.base_logic.lib.iprop <> gFunctors def
+R2302:2307 Coq.Init.Specif <> existT constr
+R2312:2320 stdpp.fin <> fin_0_inv syndef
+def 2340:2348 gFunctors singleton
+R2355:2362 iris.base_logic.lib.iprop <> gFunctor rec
+binder 2351:2351 <> F:9
+R2367:2375 iris.base_logic.lib.iprop <> gFunctors def
+R2384:2389 Coq.Init.Specif <> existT constr
+R2394:2402 stdpp.fin <> fin_S_inv def
+R2424:2432 stdpp.fin <> fin_0_inv syndef
+R2421:2421 iris.base_logic.lib.iprop <> F:9 var
+R2405:2407 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R2409:2410 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R2411:2418 iris.base_logic.lib.iprop <> gFunctor rec
+def 2453:2455 gFunctors app
+R2468:2476 iris.base_logic.lib.iprop <> gFunctors def
+binder 2458:2460 <> Σ1:10
+binder 2462:2464 <> Σ2:11
+R2481:2489 iris.base_logic.lib.iprop <> gFunctors def
+R2498:2503 Coq.Init.Specif <> existT constr
+R2532:2543 stdpp.fin <> fin_plus_inv def
+R2561:2566 Coq.Init.Specif <> projT2 def
+R2568:2570 iris.base_logic.lib.iprop <> Σ2:11 var
+R2548:2553 Coq.Init.Specif <> projT2 def
+R2555:2557 iris.base_logic.lib.iprop <> Σ1:10 var
+R2516:2518 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R2506:2511 Coq.Init.Specif <> projT1 def
+R2513:2515 iris.base_logic.lib.iprop <> Σ1:10 var
+R2519:2524 Coq.Init.Specif <> projT1 def
+R2526:2528 iris.base_logic.lib.iprop <> Σ2:11 var
+R2579:2587 iris.base_logic.lib.iprop gFunctors <> mod
+R2591:2643 iris.base_logic.lib.iprop <> singleton def
+R2665:2677 iris.base_logic.lib.iprop <> nil def
+not 2655:2655 <> :::'#['_']'
+R2733:2745 iris.base_logic.lib.iprop <> app def
+R2755:2767 iris.base_logic.lib.iprop <> app def
+R2773:2785 iris.base_logic.lib.iprop <> nil def
+not 2705:2705 <> :::'#['_x_';'_'..'_';'_x_']'
+ind 3371:3374 <> subG
+constr 3401:3407 <> in_subG
+rec 3371:3374 <> subG
+proj 3401:3407 <> in_subG
+R3387:3395 iris.base_logic.lib.iprop <> gFunctors def
+binder 3377:3379 <> Σ1:12
+binder 3381:3383 <> Σ2:13
+binder 3409:3409 <> i:15
+R3415:3416 Coq.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R3418:3420 Coq.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R3468:3469 Coq.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+binder 3417:3417 <> j:16
+R3443:3445 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3421:3436 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R3442:3442 iris.base_logic.lib.iprop <> i:15 var
+R3438:3440 iris.base_logic.lib.iprop <> Σ1:12 var
+R3446:3461 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R3467:3467 iris.base_logic.lib.iprop <> j:16 var
+R3463:3465 iris.base_logic.lib.iprop <> Σ2:13 var
+R3887:3890 iris.base_logic.lib.iprop <> subG class
+prf 3926:3933 <> subG_inv
+binder 3935:3937 <> Σ1:18
+binder 3939:3941 <> Σ2:19
+binder 3943:3944 <> Σ:20
+R3979:3983 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3995:3997 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3984:3987 iris.base_logic.lib.iprop <> subG class
+R3993:3994 iris.base_logic.lib.iprop <> Σ:20 var
+R3989:3991 iris.base_logic.lib.iprop <> Σ1:18 var
+R3998:4001 iris.base_logic.lib.iprop <> subG class
+R4007:4008 iris.base_logic.lib.iprop <> Σ:20 var
+R4003:4005 iris.base_logic.lib.iprop <> Σ2:19 var
+R3948:3951 iris.base_logic.lib.iprop <> subG class
+R3977:3978 iris.base_logic.lib.iprop <> Σ:20 var
+R3954:3966 iris.base_logic.lib.iprop <> app def
+R3972:3974 iris.base_logic.lib.iprop <> Σ2:19 var
+R3968:3970 iris.base_logic.lib.iprop <> Σ1:18 var
+R4066:4070 Coq.Vectors.Fin <> L def
+R4094:4107 stdpp.fin <> fin_plus_inv_L thm
+R4094:4107 stdpp.fin <> fin_plus_inv_L thm
+R4094:4107 stdpp.fin <> fin_plus_inv_L thm
+R4146:4150 Coq.Vectors.Fin <> R def
+R4174:4187 stdpp.fin <> fin_plus_inv_R thm
+R4174:4187 stdpp.fin <> fin_plus_inv_R thm
+R4174:4187 stdpp.fin <> fin_plus_inv_R thm
+inst 4219:4227 <> subG_refl
+binder 4229:4230 <> Σ:21
+R4234:4237 iris.base_logic.lib.iprop <> subG class
+R4242:4243 iris.base_logic.lib.iprop <> Σ:21 var
+R4239:4240 iris.base_logic.lib.iprop <> Σ:21 var
+inst 4297:4306 <> subG_app_l
+binder 4308:4309 <> Σ:22
+binder 4311:4313 <> Σ1:23
+binder 4315:4317 <> Σ2:24
+R4332:4336 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4337:4340 iris.base_logic.lib.iprop <> subG class
+R4346:4358 iris.base_logic.lib.iprop <> app def
+R4364:4366 iris.base_logic.lib.iprop <> Σ2:24 var
+R4360:4362 iris.base_logic.lib.iprop <> Σ1:23 var
+R4342:4343 iris.base_logic.lib.iprop <> Σ:22 var
+R4321:4324 iris.base_logic.lib.iprop <> subG class
+R4329:4331 iris.base_logic.lib.iprop <> Σ1:23 var
+R4326:4327 iris.base_logic.lib.iprop <> Σ:22 var
+R4425:4429 Coq.Vectors.Fin <> L def
+R4425:4429 Coq.Vectors.Fin <> L def
+R4451:4464 stdpp.fin <> fin_plus_inv_L thm
+R4451:4464 stdpp.fin <> fin_plus_inv_L thm
+R4451:4464 stdpp.fin <> fin_plus_inv_L thm
+inst 4488:4497 <> subG_app_r
+binder 4499:4500 <> Σ:25
+binder 4502:4504 <> Σ1:26
+binder 4506:4508 <> Σ2:27
+R4523:4527 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R4528:4531 iris.base_logic.lib.iprop <> subG class
+R4537:4549 iris.base_logic.lib.iprop <> app def
+R4555:4557 iris.base_logic.lib.iprop <> Σ2:27 var
+R4551:4553 iris.base_logic.lib.iprop <> Σ1:26 var
+R4533:4534 iris.base_logic.lib.iprop <> Σ:25 var
+R4512:4515 iris.base_logic.lib.iprop <> subG class
+R4520:4522 iris.base_logic.lib.iprop <> Σ2:27 var
+R4517:4518 iris.base_logic.lib.iprop <> Σ:25 var
+R4616:4620 Coq.Vectors.Fin <> R def
+R4616:4620 Coq.Vectors.Fin <> R def
+R4642:4655 stdpp.fin <> fin_plus_inv_R thm
+R4642:4655 stdpp.fin <> fin_plus_inv_R thm
+R4642:4655 stdpp.fin <> fin_plus_inv_R thm
+modtype 4949:4966 <> iProp_solution_sig
+ax 4981:4989 iProp_solution_sig iPrePropO
+R5002:5006 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5007:5009 iris.algebra.ofe <> ofe rec
+R4993:5001 iris.base_logic.lib.iprop <> gFunctors def
+inst 5038:5050 iProp_solution_sig iPreProp_cofe
+binder 5053:5054 <> Σ:29
+R5059:5062 iris.algebra.ofe <> Cofe class
+R5065:5073 iris.base_logic.lib.iprop iProp_solution_sig iPrePropO defax
+R5075:5076 iris.base_logic.lib.iprop <> Σ:29 var
+def 5094:5099 iProp_solution_sig iResUR
+R5107:5115 iris.base_logic.lib.iprop <> gFunctors def
+binder 5102:5103 <> Σ:30
+R5120:5124 iris.algebra.cmra <> ucmra rec
+R5133:5146 iris.algebra.cmra <> discrete_funUR canonstruc
+R5149:5151 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5153:5160 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 5152:5152 <> i:31
+R5161:5166 iris.algebra.gmap <> gmapUR canonstruc
+R5175:5188 iris.algebra.cmra <> rFunctor_apply def
+R5215:5223 iris.base_logic.lib.iprop iProp_solution_sig iPrePropO defax
+R5225:5226 iris.base_logic.lib.iprop <> Σ:30 var
+R5191:5206 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R5211:5211 iris.base_logic.lib.iprop <> i:31 var
+R5208:5209 iris.base_logic.lib.iprop <> Σ:30 var
+R5168:5172 iris.base_logic.lib.iprop <> gname def
+syndef 5243:5247 iProp_solution_sig iProp
+R5256:5260 iris.base_logic.upred <> uPred rec
+R5263:5268 iris.base_logic.lib.iprop iProp_solution_sig iResUR def
+syndef 5287:5292 iProp_solution_sig iPropO
+R5301:5306 iris.base_logic.upred <> uPredO canonstruc
+R5309:5314 iris.base_logic.lib.iprop iProp_solution_sig iResUR def
+syndef 5333:5338 iProp_solution_sig iPropI
+R5347:5352 iris.base_logic.bi <> uPredI canonstruc
+R5355:5360 iris.base_logic.lib.iprop iProp_solution_sig iResUR def
+ax 5381:5392 iProp_solution_sig iProp_unfold
+R5395:5398 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5403:5404 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 5400:5401 <> Σ:32
+R5414:5418 iris.algebra.ofe <> :::x_'-n>'_x not
+R5405:5410 iris.base_logic.lib.iprop iProp_solution_sig iPropO syndef
+R5412:5413 iris.base_logic.lib.iprop <> Σ:32 var
+R5419:5427 iris.base_logic.lib.iprop iProp_solution_sig iPrePropO defax
+R5429:5430 iris.base_logic.lib.iprop <> Σ:32 var
+ax 5445:5454 iProp_solution_sig iProp_fold
+R5457:5460 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5465:5466 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 5462:5463 <> Σ:34
+R5479:5483 iris.algebra.ofe <> :::x_'-n>'_x not
+R5467:5475 iris.base_logic.lib.iprop iProp_solution_sig iPrePropO defax
+R5477:5478 iris.base_logic.lib.iprop <> Σ:34 var
+R5484:5489 iris.base_logic.lib.iprop iProp_solution_sig iPropO syndef
+R5491:5492 iris.base_logic.lib.iprop <> Σ:34 var
+ax 5507:5523 iProp_solution_sig iProp_fold_unfold
+R5526:5529 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5548:5554 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 5531:5532 <> Σ:36
+R5540:5544 iris.base_logic.lib.iprop iProp_solution_sig iProp syndef
+R5546:5547 iris.base_logic.lib.iprop <> Σ:36 var
+binder 5536:5536 <> P:37
+R5582:5586 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R5555:5564 iris.base_logic.lib.iprop iProp_solution_sig iProp_fold defax
+R5567:5578 iris.base_logic.lib.iprop iProp_solution_sig iProp_unfold defax
+R5580:5580 iris.base_logic.lib.iprop <> P:37 var
+R5587:5587 iris.base_logic.lib.iprop <> P:37 var
+ax 5602:5618 iProp_solution_sig iProp_unfold_fold
+R5621:5624 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5647:5653 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 5626:5627 <> Σ:39
+R5635:5643 iris.base_logic.lib.iprop iProp_solution_sig iPrePropO defax
+R5645:5646 iris.base_logic.lib.iprop <> Σ:39 var
+binder 5631:5631 <> P:40
+R5681:5685 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R5654:5665 iris.base_logic.lib.iprop iProp_solution_sig iProp_unfold defax
+R5668:5677 iris.base_logic.lib.iprop iProp_solution_sig iProp_fold defax
+R5679:5679 iris.base_logic.lib.iprop <> P:40 var
+R5686:5686 iris.base_logic.lib.iprop <> P:40 var
+R5693:5710 iris.base_logic.lib.iprop iProp_solution_sig <> modtype
+R5745:5762 iris.base_logic.lib.iprop iProp_solution_sig <> mod
+mod 5728:5741 <> iProp_solution
+def 5800:5811 iProp_solution iProp_result
+R5819:5827 iris.base_logic.lib.iprop <> gFunctors def
+binder 5814:5815 <> Σ:42
+R5836:5843 iris.algebra.cofe_solver <> solution rec
+R5846:5852 iris.base_logic.upred <> uPredOF def
+R5855:5859 iris.base_logic.lib.iprop <> iResF def
+R5861:5862 iris.base_logic.lib.iprop <> Σ:42 var
+R5869:5881 iris.algebra.cofe_solver solver result thm
+def 5899:5907 iProp_solution iPrePropO
+R5915:5923 iris.base_logic.lib.iprop <> gFunctors def
+binder 5910:5911 <> Σ:43
+R5928:5930 iris.algebra.ofe <> ofe rec
+R5935:5946 iris.base_logic.lib.iprop iProp_solution iProp_result def
+R5948:5949 iris.base_logic.lib.iprop <> Σ:43 var
+inst 5970:5982 iProp_solution iPreProp_cofe
+binder 5985:5986 <> Σ:44
+R5991:5994 iris.algebra.ofe <> Cofe class
+R5997:6005 iris.base_logic.lib.iprop iProp_solution iPrePropO def
+R6007:6008 iris.base_logic.lib.iprop <> Σ:44 var
+def 6031:6036 iProp_solution iResUR
+R6044:6052 iris.base_logic.lib.iprop <> gFunctors def
+binder 6039:6040 <> Σ:45
+R6057:6061 iris.algebra.cmra <> ucmra rec
+R6070:6083 iris.algebra.cmra <> discrete_funUR canonstruc
+R6086:6088 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6090:6097 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 6089:6089 <> i:46
+R6098:6103 iris.algebra.gmap <> gmapUR canonstruc
+R6112:6125 iris.algebra.cmra <> rFunctor_apply def
+R6152:6160 iris.base_logic.lib.iprop iProp_solution iPrePropO def
+R6162:6163 iris.base_logic.lib.iprop <> Σ:45 var
+R6128:6143 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R6148:6148 iris.base_logic.lib.iprop <> i:46 var
+R6145:6146 iris.base_logic.lib.iprop <> Σ:45 var
+R6105:6109 iris.base_logic.lib.iprop <> gname def
+syndef 6180:6184 iProp_solution iProp
+R6193:6197 iris.base_logic.upred <> uPred rec
+R6200:6205 iris.base_logic.lib.iprop iProp_solution iResUR def
+syndef 6224:6229 iProp_solution iPropO
+R6238:6243 iris.base_logic.upred <> uPredO canonstruc
+R6246:6251 iris.base_logic.lib.iprop iProp_solution iResUR def
+def 6273:6284 iProp_solution iProp_unfold
+binder 6287:6288 <> Σ:47
+R6302:6306 iris.algebra.ofe <> :::x_'-n>'_x not
+R6293:6298 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R6300:6301 iris.base_logic.lib.iprop <> Σ:47 var
+R6307:6315 iris.base_logic.lib.iprop iProp_solution iPrePropO def
+R6317:6318 iris.base_logic.lib.iprop <> Σ:47 var
+R6327:6335 iris.algebra.ofe <> ofe_iso_1 proj
+R6338:6349 iris.base_logic.lib.iprop iProp_solution iProp_result def
+R6351:6352 iris.base_logic.lib.iprop <> Σ:47 var
+def 6369:6378 iProp_solution iProp_fold
+binder 6381:6382 <> Σ:48
+R6399:6403 iris.algebra.ofe <> :::x_'-n>'_x not
+R6387:6395 iris.base_logic.lib.iprop iProp_solution iPrePropO def
+R6397:6398 iris.base_logic.lib.iprop <> Σ:48 var
+R6404:6409 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R6411:6412 iris.base_logic.lib.iprop <> Σ:48 var
+R6421:6429 iris.algebra.ofe <> ofe_iso_2 proj
+R6432:6443 iris.base_logic.lib.iprop iProp_solution iProp_result def
+R6445:6446 iris.base_logic.lib.iprop <> Σ:48 var
+prf 6458:6474 iProp_solution iProp_fold_unfold
+binder 6477:6478 <> Σ:49
+R6486:6490 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R6492:6493 iris.base_logic.lib.iprop <> Σ:49 var
+binder 6482:6482 <> P:50
+R6525:6529 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R6498:6507 iris.base_logic.lib.iprop iProp_solution iProp_fold def
+R6510:6521 iris.base_logic.lib.iprop iProp_solution iProp_unfold def
+R6523:6523 iris.base_logic.lib.iprop <> P:50 var
+R6530:6530 iris.base_logic.lib.iprop <> P:50 var
+R6548:6557 iris.algebra.ofe <> ofe_iso_21 proj
+R6548:6557 iris.algebra.ofe <> ofe_iso_21 proj
+prf 6573:6589 iProp_solution iProp_unfold_fold
+binder 6592:6593 <> Σ:51
+R6601:6609 iris.base_logic.lib.iprop iProp_solution iPrePropO def
+R6611:6612 iris.base_logic.lib.iprop <> Σ:51 var
+binder 6597:6597 <> P:52
+R6644:6648 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R6617:6628 iris.base_logic.lib.iprop iProp_solution iProp_unfold def
+R6631:6640 iris.base_logic.lib.iprop iProp_solution iProp_fold def
+R6642:6642 iris.base_logic.lib.iprop <> P:52 var
+R6649:6649 iris.base_logic.lib.iprop <> P:52 var
+R6667:6676 iris.algebra.ofe <> ofe_iso_12 proj
+R6667:6676 iris.algebra.ofe <> ofe_iso_12 proj
+R6688:6701 iris.base_logic.lib.iprop iProp_solution <> mod
+prf 6781:6799 <> iProp_unfold_equivI
+binder 6802:6803 <> Σ:53
+R6813:6817 iris.base_logic.lib.iprop <> iProp syndef
+R6819:6820 iris.base_logic.lib.iprop <> Σ:53 var
+binder 6807:6807 <> P:54
+binder 6809:6809 <> Q:55
+R6860:6865 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R6875:6876 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R6866:6871 iris.base_logic.lib.iprop <> iPropI syndef
+R6873:6874 iris.base_logic.lib.iprop <> Σ:53 var
+R6841:6845 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R6827:6838 iris.base_logic.lib.iprop <> iProp_unfold defax
+R6840:6840 iris.base_logic.lib.iprop <> P:54 var
+R6846:6857 iris.base_logic.lib.iprop <> iProp_unfold defax
+R6859:6859 iris.base_logic.lib.iprop <> Q:55 var
+R6878:6882 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R6877:6877 iris.base_logic.lib.iprop <> P:54 var
+R6883:6883 iris.base_logic.lib.iprop <> Q:55 var
+R6908:6924 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6934:6950 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6908:6924 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6908:6924 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6934:6950 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6934:6950 iris.base_logic.lib.iprop <> iProp_fold_unfold defax
+R6963:6970 iris.bi.internal_eq <> f_equivI thm
+R6963:6970 iris.bi.internal_eq <> f_equivI thm

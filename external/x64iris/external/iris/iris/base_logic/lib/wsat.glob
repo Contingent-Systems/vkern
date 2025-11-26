@@ -1,0 +1,913 @@
+DIGEST bed6cd55d2828057fca11354db306df3
+Firis.base_logic.lib.wsat
+R26:31 stdpp.coPset <> <> lib
+R67:75 iris.algebra.lib.gmap_view <> <> lib
+R77:80 iris.algebra.gset <> <> lib
+R82:87 iris.algebra.coPset <> <> lib
+R125:133 iris.proofmode.proofmode <> <> lib
+R176:178 iris.base_logic.lib.own <> <> lib
+R214:220 iris.prelude.options <> <> lib
+mod 438:442 <> invGS
+constr 488:495 invGS InvGpreS
+rec 453:460 invGS invGpreS
+proj 503:514 invGS invGpreS_inv
+proj 574:589 invGS invGpreS_enabled
+proj 619:635 invGS invGpreS_disabled
+R468:476 iris.base_logic.lib.iprop <> gFunctors def
+binder 463:464 <> Σ:1
+R519:521 iris.base_logic.lib.own <> inG class
+R527:536 iris.algebra.lib.gmap_view <> gmap_viewR def
+R548:553 iris.algebra.ofe <> laterO canonstruc
+R556:561 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R563:564 iris.base_logic.lib.wsat <> Σ:1 var
+R538:545 Coq.Numbers.BinNums <> positive ind
+R523:524 iris.base_logic.lib.wsat <> Σ:1 var
+R594:596 iris.base_logic.lib.own <> inG class
+R601:612 iris.algebra.coPset <> coPset_disjR canonstruc
+R598:599 iris.base_logic.lib.wsat <> Σ:1 var
+R640:642 iris.base_logic.lib.own <> inG class
+R648:657 iris.algebra.gset <> gset_disjR canonstruc
+R659:666 Coq.Numbers.BinNums <> positive ind
+R644:645 iris.base_logic.lib.wsat <> Σ:1 var
+constr 716:719 invGS InvG
+rec 684:688 invGS invGS
+proj 727:733 invGS inv_inG
+proj 755:768 invGS invariant_name
+proj 783:794 invGS enabled_name
+proj 809:821 invGS disabled_name
+R696:704 iris.base_logic.lib.iprop <> gFunctors def
+binder 691:692 <> Σ:6
+R738:745 iris.base_logic.lib.wsat invGS invGpreS class
+R747:748 iris.base_logic.lib.wsat <> Σ:6 var
+R772:776 iris.base_logic.lib.iprop <> gname def
+R798:802 iris.base_logic.lib.iprop <> gname def
+R825:829 iris.base_logic.lib.iprop <> gname def
+def 851:855 invGS invΣ
+R859:867 iris.base_logic.lib.iprop <> gFunctors def
+R876:877 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R924:931 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R953:960 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R991:991 iris.base_logic.lib.iprop <> :::'#['_x_';'_'..'_';'_x_']' not
+R878:885 iris.base_logic.lib.iprop <> GFunctor constr
+R888:898 iris.algebra.lib.gmap_view <> gmap_viewRF def
+R910:916 iris.algebra.ofe <> laterOF def
+R918:921 iris.algebra.ofe <> idOF def
+R900:907 Coq.Numbers.BinNums <> positive ind
+R932:939 iris.base_logic.lib.iprop <> GFunctor constr
+R941:952 iris.algebra.coPset <> coPset_disjR canonstruc
+R961:968 iris.base_logic.lib.iprop <> GFunctor constr
+R971:980 iris.algebra.gset <> gset_disjR canonstruc
+R982:989 Coq.Numbers.BinNums <> positive ind
+inst 1013:1022 invGS subG_invΣ
+binder 1025:1026 <> Σ:12
+R1044:1048 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1049:1056 iris.base_logic.lib.wsat invGS invGpreS class
+R1058:1059 iris.base_logic.lib.wsat <> Σ:12 var
+R1031:1034 iris.base_logic.lib.iprop <> subG class
+R1042:1043 iris.base_logic.lib.wsat <> Σ:12 var
+R1036:1040 iris.base_logic.lib.wsat invGS invΣ def
+R1091:1095 iris.base_logic.lib.wsat invGS <> mod
+def 1124:1139 <> invariant_unfold
+binder 1142:1143 <> Σ:13
+R1151:1155 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1157:1158 iris.base_logic.lib.wsat <> Σ:13 var
+binder 1147:1147 <> P:14
+R1163:1167 iris.algebra.ofe <> later rec
+R1170:1174 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1176:1177 iris.base_logic.lib.wsat <> Σ:13 var
+R1185:1188 iris.algebra.ofe <> Next constr
+R1190:1190 iris.base_logic.lib.wsat <> P:14 var
+def 1204:1207 <> ownI
+R1212:1216 iris.base_logic.lib.wsat <> invGS class
+binder 1218:1219 <> Σ:15
+binder 1211:1219 <> invGS0:16
+R1227:1234 Coq.Numbers.BinNums <> positive ind
+binder 1223:1223 <> i:17
+R1242:1246 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1248:1249 iris.base_logic.lib.wsat <> Σ:15 var
+binder 1238:1238 <> P:18
+R1254:1258 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1260:1261 iris.base_logic.lib.wsat <> Σ:15 var
+R1268:1270 iris.base_logic.lib.own <> own def
+R1288:1301 iris.algebra.lib.gmap_view <> gmap_view_frag def
+R1321:1336 iris.base_logic.lib.wsat <> invariant_unfold def
+R1338:1338 iris.base_logic.lib.wsat <> P:18 var
+R1305:1318 iris.algebra.dfrac <> DfracDiscarded constr
+R1303:1303 iris.base_logic.lib.wsat <> i:17 var
+R1272:1285 iris.base_logic.lib.wsat <> invariant_name meth
+R1385:1390 Coq.Classes.Morphisms <> Params class
+R1394:1409 iris.base_logic.lib.wsat <> invariant_unfold def
+R1438:1443 Coq.Classes.Morphisms <> Params class
+R1447:1450 iris.base_logic.lib.wsat <> ownI def
+def 1474:1477 <> ownE
+R1482:1486 iris.base_logic.lib.wsat <> invGS class
+binder 1488:1489 <> Σ:19
+binder 1481:1489 <> invGS0:20
+R1497:1502 stdpp.coPset <> coPset def
+binder 1493:1493 <> E:21
+R1507:1511 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1513:1514 iris.base_logic.lib.wsat <> Σ:19 var
+R1521:1523 iris.base_logic.lib.own <> own def
+R1539:1544 iris.algebra.coPset <> CoPset constr
+R1546:1546 iris.base_logic.lib.wsat <> E:21 var
+R1525:1536 iris.base_logic.lib.wsat <> enabled_name meth
+R1592:1597 Coq.Classes.Morphisms <> Params class
+R1601:1604 iris.base_logic.lib.wsat <> ownE def
+def 1628:1631 <> ownD
+R1636:1640 iris.base_logic.lib.wsat <> invGS class
+binder 1642:1643 <> Σ:22
+binder 1635:1643 <> invGS0:23
+R1651:1654 stdpp.gmap <> gset def
+R1656:1663 Coq.Numbers.BinNums <> positive ind
+binder 1647:1647 <> E:24
+R1668:1672 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1674:1675 iris.base_logic.lib.wsat <> Σ:22 var
+R1682:1684 iris.base_logic.lib.own <> own def
+R1701:1704 iris.algebra.gset <> GSet constr
+R1706:1706 iris.base_logic.lib.wsat <> E:24 var
+R1686:1698 iris.base_logic.lib.wsat <> disabled_name meth
+R1752:1757 Coq.Classes.Morphisms <> Params class
+R1761:1764 iris.base_logic.lib.wsat <> ownD def
+def 1788:1791 <> wsat
+R1796:1800 iris.base_logic.lib.wsat <> invGS class
+binder 1802:1803 <> Σ:25
+binder 1795:1803 <> invGS0:26
+R1808:1812 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1814:1815 iris.base_logic.lib.wsat <> Σ:25 var
+R1822:1827 Coq.ssr.ssreflect <> locked def
+R1830:1833 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1862:1867 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1838:1841 stdpp.gmap <> gmap rec
+R1853:1857 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R1859:1860 iris.base_logic.lib.wsat <> Σ:25 var
+R1843:1850 Coq.Numbers.BinNums <> positive ind
+binder 1834:1834 <> I:27
+R1930:1938 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1868:1870 iris.base_logic.lib.own <> own def
+R1888:1901 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R1922:1926 stdpp.base <> ::stdpp_scope:x_'<$>'_x not
+R1906:1921 iris.base_logic.lib.wsat <> invariant_unfold def
+R1927:1927 iris.base_logic.lib.wsat <> I:27 var
+R1872:1885 iris.base_logic.lib.wsat <> invariant_name meth
+R1939:1948 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R1950:1954 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R1956:1960 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R1962:1963 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 1949:1949 <> i:28
+binder 1955:1955 <> Q:29
+R1984:1988 iris.bi.interface <> ::bi_scope:x_'∨'_x not
+R1969:1973 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1964:1967 iris.bi.interface <> ::bi_scope:'▷'_x not
+R1968:1968 iris.base_logic.lib.wsat <> Q:29 var
+R1974:1977 iris.base_logic.lib.wsat <> ownD def
+R1979:1980 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1982:1983 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1981:1981 iris.base_logic.lib.wsat <> i:28 var
+R1989:1992 iris.base_logic.lib.wsat <> ownE def
+R1994:1995 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1997:1998 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R1996:1996 iris.base_logic.lib.wsat <> i:28 var
+R1961:1961 iris.base_logic.lib.wsat <> I:27 var
+sec 2013:2016 <> wsat
+R2030:2034 iris.base_logic.lib.wsat <> invGS class
+binder 2036:2037 <> Σ:30
+binder 2029:2037 <> invGS0:31
+R2060:2064 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R2066:2067 iris.base_logic.lib.wsat <> wsat.Σ var
+inst 2103:2130 <> invariant_unfold_contractive
+R2134:2144 iris.algebra.ofe <> Contractive syndef
+R2148:2163 iris.base_logic.lib.wsat <> invariant_unfold def
+R2165:2166 iris.base_logic.lib.wsat <> wsat.Σ var
+inst 2217:2232 <> ownI_contractive
+binder 2234:2234 <> i:32
+R2238:2248 iris.algebra.ofe <> Contractive syndef
+R2252:2255 iris.base_logic.lib.wsat <> ownI def
+R2262:2262 iris.base_logic.lib.wsat <> i:32 var
+R2257:2258 iris.base_logic.lib.wsat <> wsat.Σ var
+inst 2313:2327 <> ownI_persistent
+binder 2329:2329 <> i:33
+binder 2331:2331 <> P:34
+R2335:2344 iris.bi.derived_connectives <> Persistent class
+R2347:2350 iris.base_logic.lib.wsat <> ownI def
+R2354:2354 iris.base_logic.lib.wsat <> P:34 var
+R2352:2352 iris.base_logic.lib.wsat <> i:33 var
+R2374:2377 iris.base_logic.lib.wsat <> ownI def
+R2374:2377 iris.base_logic.lib.wsat <> ownI def
+R2374:2377 iris.base_logic.lib.wsat <> ownI def
+prf 2401:2410 <> ownE_empty
+R2414:2417 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R2418:2422 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R2423:2426 iris.base_logic.lib.wsat <> ownE def
+R2428:2430 stdpp.base <> ::stdpp_scope:'∅' not
+R2451:2462 iris.bi.interface <> bi_emp_valid def
+R2451:2462 iris.bi.interface <> bi_emp_valid def
+R2451:2462 iris.bi.interface <> bi_emp_valid def
+R2479:2486 iris.base_logic.lib.own <> own_unit thm
+R2504:2515 iris.base_logic.lib.wsat <> enabled_name meth
+R2489:2501 iris.algebra.coPset <> coPset_disjUR canonstruc
+R2479:2486 iris.base_logic.lib.own <> own_unit thm
+R2504:2515 iris.base_logic.lib.wsat <> enabled_name meth
+R2489:2501 iris.algebra.coPset <> coPset_disjUR canonstruc
+R2479:2486 iris.base_logic.lib.own <> own_unit thm
+R2504:2515 iris.base_logic.lib.wsat <> enabled_name meth
+R2489:2501 iris.algebra.coPset <> coPset_disjUR canonstruc
+prf 2530:2536 <> ownE_op
+binder 2538:2539 <> E1:35
+binder 2541:2542 <> E2:36
+R2554:2558 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R2575:2582 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R2559:2562 iris.base_logic.lib.wsat <> ownE def
+R2567:2571 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R2565:2566 iris.base_logic.lib.wsat <> E1:35 var
+R2572:2573 iris.base_logic.lib.wsat <> E2:36 var
+R2590:2594 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2583:2586 iris.base_logic.lib.wsat <> ownE def
+R2588:2589 iris.base_logic.lib.wsat <> E1:35 var
+R2595:2598 iris.base_logic.lib.wsat <> ownE def
+R2600:2601 iris.base_logic.lib.wsat <> E2:36 var
+R2548:2551 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R2546:2547 iris.base_logic.lib.wsat <> E1:35 var
+R2552:2553 iris.base_logic.lib.wsat <> E2:36 var
+R2631:2634 iris.base_logic.lib.wsat <> ownE def
+R2637:2642 iris.base_logic.lib.own <> own_op thm
+R2644:2660 iris.algebra.coPset <> coPset_disj_union thm
+R2631:2634 iris.base_logic.lib.wsat <> ownE def
+R2631:2634 iris.base_logic.lib.wsat <> ownE def
+R2637:2642 iris.base_logic.lib.own <> own_op thm
+R2637:2642 iris.base_logic.lib.own <> own_op thm
+R2644:2660 iris.algebra.coPset <> coPset_disj_union thm
+R2644:2660 iris.algebra.coPset <> coPset_disj_union thm
+prf 2674:2686 <> ownE_disjoint
+binder 2688:2689 <> E1:37
+binder 2691:2692 <> E2:38
+R2715:2719 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R2703:2707 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2696:2699 iris.base_logic.lib.wsat <> ownE def
+R2701:2702 iris.base_logic.lib.wsat <> E1:37 var
+R2708:2711 iris.base_logic.lib.wsat <> ownE def
+R2713:2714 iris.base_logic.lib.wsat <> E2:38 var
+R2720:2722 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2731:2733 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2725:2728 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R2723:2724 iris.base_logic.lib.wsat <> E1:37 var
+R2729:2730 iris.base_logic.lib.wsat <> E2:38 var
+R2752:2755 iris.base_logic.lib.wsat <> ownE def
+R2758:2763 iris.base_logic.lib.own <> own_op thm
+R2765:2773 iris.base_logic.lib.own <> own_valid thm
+R2752:2755 iris.base_logic.lib.wsat <> ownE def
+R2752:2755 iris.base_logic.lib.wsat <> ownE def
+R2758:2763 iris.base_logic.lib.own <> own_op thm
+R2758:2763 iris.base_logic.lib.own <> own_op thm
+R2765:2773 iris.base_logic.lib.own <> own_valid thm
+R2765:2773 iris.base_logic.lib.own <> own_valid thm
+R2790:2809 iris.algebra.coPset <> coPset_disj_valid_op thm
+R2790:2809 iris.algebra.coPset <> coPset_disj_valid_op thm
+prf 2824:2831 <> ownE_op'
+binder 2833:2834 <> E1:39
+binder 2836:2837 <> E2:40
+R2876:2883 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R2855:2859 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R2841:2843 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2852:2854 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2846:2849 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R2844:2845 iris.base_logic.lib.wsat <> E1:39 var
+R2850:2851 iris.base_logic.lib.wsat <> E2:40 var
+R2860:2863 iris.base_logic.lib.wsat <> ownE def
+R2868:2872 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R2866:2867 iris.base_logic.lib.wsat <> E1:39 var
+R2873:2874 iris.base_logic.lib.wsat <> E2:40 var
+R2891:2895 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2884:2887 iris.base_logic.lib.wsat <> ownE def
+R2889:2890 iris.base_logic.lib.wsat <> E1:39 var
+R2896:2899 iris.base_logic.lib.wsat <> ownE def
+R2901:2902 iris.base_logic.lib.wsat <> E2:40 var
+R2950:2956 iris.base_logic.lib.wsat <> ownE_op thm
+R2950:2956 iris.base_logic.lib.wsat <> ownE_op thm
+R2987:2987 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3001:3006 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3011:3011 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2988:3000 iris.base_logic.lib.wsat <> ownE_disjoint thm
+R2987:2987 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3001:3006 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3011:3011 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2988:3000 iris.base_logic.lib.wsat <> ownE_disjoint thm
+R3049:3055 iris.base_logic.lib.wsat <> ownE_op thm
+R3049:3055 iris.base_logic.lib.wsat <> ownE_op thm
+prf 3084:3103 <> ownE_singleton_twice
+binder 3105:3105 <> i:41
+R3134:3138 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R3119:3123 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3109:3112 iris.base_logic.lib.wsat <> ownE def
+R3114:3115 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3117:3118 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3116:3116 iris.base_logic.lib.wsat <> i:41 var
+R3124:3127 iris.base_logic.lib.wsat <> ownE def
+R3129:3130 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3132:3133 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3131:3131 iris.base_logic.lib.wsat <> i:41 var
+R3139:3143 iris.bi.interface <> ::bi_scope:'False' not
+R3161:3173 iris.base_logic.lib.wsat <> ownE_disjoint thm
+R3161:3173 iris.base_logic.lib.wsat <> ownE_disjoint thm
+R3161:3173 iris.base_logic.lib.wsat <> ownE_disjoint thm
+prf 3213:3222 <> ownD_empty
+R3226:3229 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R3230:3234 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R3235:3238 iris.base_logic.lib.wsat <> ownD def
+R3240:3242 stdpp.base <> ::stdpp_scope:'∅' not
+R3263:3274 iris.bi.interface <> bi_emp_valid def
+R3263:3274 iris.bi.interface <> bi_emp_valid def
+R3263:3274 iris.bi.interface <> bi_emp_valid def
+R3291:3298 iris.base_logic.lib.own <> own_unit thm
+R3323:3335 iris.base_logic.lib.wsat <> disabled_name meth
+R3301:3311 iris.algebra.gset <> gset_disjUR canonstruc
+R3313:3320 Coq.Numbers.BinNums <> positive ind
+R3291:3298 iris.base_logic.lib.own <> own_unit thm
+R3323:3335 iris.base_logic.lib.wsat <> disabled_name meth
+R3301:3311 iris.algebra.gset <> gset_disjUR canonstruc
+R3313:3320 Coq.Numbers.BinNums <> positive ind
+R3291:3298 iris.base_logic.lib.own <> own_unit thm
+R3323:3335 iris.base_logic.lib.wsat <> disabled_name meth
+R3301:3311 iris.algebra.gset <> gset_disjUR canonstruc
+R3313:3320 Coq.Numbers.BinNums <> positive ind
+prf 3350:3356 <> ownD_op
+binder 3358:3359 <> E1:42
+binder 3361:3362 <> E2:43
+R3374:3378 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3395:3402 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R3379:3382 iris.base_logic.lib.wsat <> ownD def
+R3387:3391 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R3385:3386 iris.base_logic.lib.wsat <> E1:42 var
+R3392:3393 iris.base_logic.lib.wsat <> E2:43 var
+R3410:3414 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3403:3406 iris.base_logic.lib.wsat <> ownD def
+R3408:3409 iris.base_logic.lib.wsat <> E1:42 var
+R3415:3418 iris.base_logic.lib.wsat <> ownD def
+R3420:3421 iris.base_logic.lib.wsat <> E2:43 var
+R3368:3371 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R3366:3367 iris.base_logic.lib.wsat <> E1:42 var
+R3372:3373 iris.base_logic.lib.wsat <> E2:43 var
+R3451:3454 iris.base_logic.lib.wsat <> ownD def
+R3457:3462 iris.base_logic.lib.own <> own_op thm
+R3464:3478 iris.algebra.gset <> gset_disj_union thm
+R3451:3454 iris.base_logic.lib.wsat <> ownD def
+R3451:3454 iris.base_logic.lib.wsat <> ownD def
+R3457:3462 iris.base_logic.lib.own <> own_op thm
+R3457:3462 iris.base_logic.lib.own <> own_op thm
+R3464:3478 iris.algebra.gset <> gset_disj_union thm
+R3464:3478 iris.algebra.gset <> gset_disj_union thm
+prf 3492:3504 <> ownD_disjoint
+binder 3506:3507 <> E1:44
+binder 3509:3510 <> E2:45
+R3533:3537 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R3521:3525 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3514:3517 iris.base_logic.lib.wsat <> ownD def
+R3519:3520 iris.base_logic.lib.wsat <> E1:44 var
+R3526:3529 iris.base_logic.lib.wsat <> ownD def
+R3531:3532 iris.base_logic.lib.wsat <> E2:45 var
+R3538:3540 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3549:3551 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3543:3546 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R3541:3542 iris.base_logic.lib.wsat <> E1:44 var
+R3547:3548 iris.base_logic.lib.wsat <> E2:45 var
+R3570:3573 iris.base_logic.lib.wsat <> ownD def
+R3576:3581 iris.base_logic.lib.own <> own_op thm
+R3583:3591 iris.base_logic.lib.own <> own_valid thm
+R3570:3573 iris.base_logic.lib.wsat <> ownD def
+R3570:3573 iris.base_logic.lib.wsat <> ownD def
+R3576:3581 iris.base_logic.lib.own <> own_op thm
+R3576:3581 iris.base_logic.lib.own <> own_op thm
+R3583:3591 iris.base_logic.lib.own <> own_valid thm
+R3583:3591 iris.base_logic.lib.own <> own_valid thm
+R3608:3625 iris.algebra.gset <> gset_disj_valid_op thm
+R3608:3625 iris.algebra.gset <> gset_disj_valid_op thm
+prf 3640:3647 <> ownD_op'
+binder 3649:3650 <> E1:46
+binder 3652:3653 <> E2:47
+R3692:3699 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R3671:3675 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R3657:3659 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3668:3670 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3662:3665 stdpp.base <> ::stdpp_scope:x_'##'_x not
+R3660:3661 iris.base_logic.lib.wsat <> E1:46 var
+R3666:3667 iris.base_logic.lib.wsat <> E2:47 var
+R3676:3679 iris.base_logic.lib.wsat <> ownD def
+R3684:3688 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R3682:3683 iris.base_logic.lib.wsat <> E1:46 var
+R3689:3690 iris.base_logic.lib.wsat <> E2:47 var
+R3707:3711 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3700:3703 iris.base_logic.lib.wsat <> ownD def
+R3705:3706 iris.base_logic.lib.wsat <> E1:46 var
+R3712:3715 iris.base_logic.lib.wsat <> ownD def
+R3717:3718 iris.base_logic.lib.wsat <> E2:47 var
+R3766:3772 iris.base_logic.lib.wsat <> ownD_op thm
+R3766:3772 iris.base_logic.lib.wsat <> ownD_op thm
+R3803:3803 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3817:3822 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3827:3827 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3804:3816 iris.base_logic.lib.wsat <> ownD_disjoint thm
+R3803:3803 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3817:3822 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3827:3827 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3804:3816 iris.base_logic.lib.wsat <> ownD_disjoint thm
+R3865:3871 iris.base_logic.lib.wsat <> ownD_op thm
+R3865:3871 iris.base_logic.lib.wsat <> ownD_op thm
+prf 3900:3919 <> ownD_singleton_twice
+binder 3921:3921 <> i:48
+R3950:3954 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R3935:3939 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R3925:3928 iris.base_logic.lib.wsat <> ownD def
+R3930:3931 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3933:3934 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3932:3932 iris.base_logic.lib.wsat <> i:48 var
+R3940:3943 iris.base_logic.lib.wsat <> ownD def
+R3945:3946 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3948:3949 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R3947:3947 iris.base_logic.lib.wsat <> i:48 var
+R3955:3959 iris.bi.interface <> ::bi_scope:'False' not
+R3977:3989 iris.base_logic.lib.wsat <> ownD_disjoint thm
+R3977:3989 iris.base_logic.lib.wsat <> ownD_disjoint thm
+R3977:3989 iris.base_logic.lib.wsat <> ownD_disjoint thm
+prf 4029:4044 <> invariant_lookup
+R4051:4054 stdpp.gmap <> gmap rec
+R4066:4070 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R4072:4073 iris.base_logic.lib.wsat <> wsat.Σ var
+R4056:4063 Coq.Numbers.BinNums <> positive ind
+binder 4047:4047 <> I:49
+binder 4077:4077 <> i:50
+binder 4079:4079 <> P:51
+R4227:4233 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R4147:4153 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4085:4087 iris.base_logic.lib.own <> own def
+R4105:4118 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R4139:4143 stdpp.base <> ::stdpp_scope:x_'<$>'_x not
+R4123:4138 iris.base_logic.lib.wsat <> invariant_unfold def
+R4144:4144 iris.base_logic.lib.wsat <> I:49 var
+R4089:4102 iris.base_logic.lib.wsat <> invariant_name meth
+R4154:4156 iris.base_logic.lib.own <> own def
+R4174:4187 iris.algebra.lib.gmap_view <> gmap_view_frag def
+R4207:4222 iris.base_logic.lib.wsat <> invariant_unfold def
+R4224:4224 iris.base_logic.lib.wsat <> P:51 var
+R4191:4204 iris.algebra.dfrac <> DfracDiscarded constr
+R4189:4189 iris.base_logic.lib.wsat <> i:50 var
+R4158:4171 iris.base_logic.lib.wsat <> invariant_name meth
+R4234:4237 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R4239:4240 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 4238:4238 <> Q:52
+R4262:4266 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4241:4243 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4259:4261 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R4250:4252 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4245:4248 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R4249:4249 iris.base_logic.lib.wsat <> i:50 var
+R4244:4244 iris.base_logic.lib.wsat <> I:49 var
+R4253:4256 Coq.Init.Datatypes <> Some constr
+R4258:4258 iris.base_logic.lib.wsat <> Q:52 var
+R4267:4271 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4279:4279 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4273:4277 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R4272:4272 iris.base_logic.lib.wsat <> Q:52 var
+R4278:4278 iris.base_logic.lib.wsat <> P:51 var
+R4300:4305 iris.base_logic.lib.own <> own_op thm
+R4307:4315 iris.base_logic.lib.own <> own_valid thm
+R4317:4337 iris.base_logic.algebra <> gmap_view_both_validI thm
+R4339:4351 iris.bi.interface bi and_elim_r thm
+R4300:4305 iris.base_logic.lib.own <> own_op thm
+R4300:4305 iris.base_logic.lib.own <> own_op thm
+R4307:4315 iris.base_logic.lib.own <> own_valid thm
+R4307:4315 iris.base_logic.lib.own <> own_valid thm
+R4317:4337 iris.base_logic.algebra <> gmap_view_both_validI thm
+R4317:4337 iris.base_logic.algebra <> gmap_view_both_validI thm
+R4339:4351 iris.bi.interface bi and_elim_r thm
+R4339:4351 iris.bi.interface bi and_elim_r thm
+R4364:4374 stdpp.fin_maps <> lookup_fmap meth
+R4376:4388 iris.bi.internal_eq <> option_equivI thm
+R4364:4374 stdpp.fin_maps <> lookup_fmap meth
+R4364:4374 stdpp.fin_maps <> lookup_fmap meth
+R4376:4388 iris.bi.internal_eq <> option_equivI thm
+R4376:4388 iris.bi.internal_eq <> option_equivI thm
+R4401:4404 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R4401:4404 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R4401:4404 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R4493:4504 iris.bi.internal_eq <> later_equivI thm
+R4493:4504 iris.bi.internal_eq <> later_equivI thm
+R4493:4504 iris.bi.internal_eq <> later_equivI thm
+prf 4519:4527 <> ownI_open
+binder 4529:4529 <> i:53
+binder 4531:4531 <> P:54
+R4567:4571 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R4539:4543 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4535:4538 iris.base_logic.lib.wsat <> wsat def
+R4552:4556 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4544:4547 iris.base_logic.lib.wsat <> ownI def
+R4551:4551 iris.base_logic.lib.wsat <> P:54 var
+R4549:4549 iris.base_logic.lib.wsat <> i:53 var
+R4557:4560 iris.base_logic.lib.wsat <> ownE def
+R4562:4563 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R4565:4566 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R4564:4564 iris.base_logic.lib.wsat <> i:53 var
+R4576:4580 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4572:4575 iris.base_logic.lib.wsat <> wsat def
+R4586:4590 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R4581:4584 iris.bi.interface <> ::bi_scope:'▷'_x not
+R4585:4585 iris.base_logic.lib.wsat <> P:54 var
+R4591:4594 iris.base_logic.lib.wsat <> ownD def
+R4596:4597 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R4599:4600 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R4598:4598 iris.base_logic.lib.wsat <> i:53 var
+R4621:4624 iris.base_logic.lib.wsat <> ownI def
+R4627:4630 iris.base_logic.lib.wsat <> wsat def
+R4634:4637 Coq.ssr.ssreflect <> lock thm
+R4621:4624 iris.base_logic.lib.wsat <> ownI def
+R4621:4624 iris.base_logic.lib.wsat <> ownI def
+R4627:4630 iris.base_logic.lib.wsat <> wsat def
+R4627:4630 iris.base_logic.lib.wsat <> wsat def
+R4634:4637 Coq.ssr.ssreflect <> lock thm
+R4634:4637 Coq.ssr.ssreflect <> lock thm
+R4634:4637 Coq.ssr.ssreflect <> lock thm
+R4714:4714 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4737:4742 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4748:4748 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4715:4730 iris.base_logic.lib.wsat <> invariant_lookup thm
+R4714:4714 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4737:4742 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4748:4748 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4715:4730 iris.base_logic.lib.wsat <> invariant_lookup thm
+R4779:4779 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4801:4806 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4811:4811 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4780:4794 iris.bi.big_op <> big_sepM_delete thm
+R4779:4779 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4801:4806 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4811:4811 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R4780:4794 iris.bi.big_op <> big_sepM_delete thm
+R4931:4945 iris.bi.big_op <> big_sepM_delete thm
+R4931:4945 iris.bi.big_op <> big_sepM_delete thm
+R5000:5000 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5021:5026 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5041:5041 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5001:5020 iris.base_logic.lib.wsat <> ownE_singleton_twice thm
+R5000:5000 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5021:5026 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5041:5041 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5001:5020 iris.base_logic.lib.wsat <> ownE_singleton_twice thm
+prf 5062:5071 <> ownI_close
+binder 5073:5073 <> i:55
+binder 5075:5075 <> P:56
+R5121:5125 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R5083:5087 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5079:5082 iris.base_logic.lib.wsat <> wsat def
+R5096:5100 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5088:5091 iris.base_logic.lib.wsat <> ownI def
+R5095:5095 iris.base_logic.lib.wsat <> P:56 var
+R5093:5093 iris.base_logic.lib.wsat <> i:55 var
+R5106:5110 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5101:5104 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5105:5105 iris.base_logic.lib.wsat <> P:56 var
+R5111:5114 iris.base_logic.lib.wsat <> ownD def
+R5116:5117 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R5119:5120 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R5118:5118 iris.base_logic.lib.wsat <> i:55 var
+R5130:5134 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5126:5129 iris.base_logic.lib.wsat <> wsat def
+R5135:5138 iris.base_logic.lib.wsat <> ownE def
+R5140:5141 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R5143:5144 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R5142:5142 iris.base_logic.lib.wsat <> i:55 var
+R5165:5168 iris.base_logic.lib.wsat <> ownI def
+R5171:5174 iris.base_logic.lib.wsat <> wsat def
+R5178:5181 Coq.ssr.ssreflect <> lock thm
+R5165:5168 iris.base_logic.lib.wsat <> ownI def
+R5165:5168 iris.base_logic.lib.wsat <> ownI def
+R5171:5174 iris.base_logic.lib.wsat <> wsat def
+R5171:5174 iris.base_logic.lib.wsat <> wsat def
+R5178:5181 Coq.ssr.ssreflect <> lock thm
+R5178:5181 Coq.ssr.ssreflect <> lock thm
+R5178:5181 Coq.ssr.ssreflect <> lock thm
+R5263:5263 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5280:5285 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5291:5291 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5264:5279 iris.base_logic.lib.wsat <> invariant_lookup thm
+R5263:5263 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5280:5285 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5291:5291 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5264:5279 iris.base_logic.lib.wsat <> invariant_lookup thm
+R5322:5322 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5344:5349 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5354:5354 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5323:5337 iris.bi.big_op <> big_sepM_delete thm
+R5322:5322 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5344:5349 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5354:5354 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5323:5337 iris.bi.big_op <> big_sepM_delete thm
+R5399:5399 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5420:5425 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5431:5431 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5400:5419 iris.base_logic.lib.wsat <> ownD_singleton_twice thm
+R5399:5399 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5420:5425 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5431:5431 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5400:5419 iris.base_logic.lib.wsat <> ownD_singleton_twice thm
+R5477:5491 iris.bi.big_op <> big_sepM_delete thm
+R5477:5491 iris.bi.big_op <> big_sepM_delete thm
+prf 5584:5593 <> ownI_alloc
+binder 5595:5596 <> φ:57
+binder 5598:5598 <> P:58
+R5604:5604 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5651:5658 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5673:5679 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R5663:5667 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5659:5662 iris.base_logic.lib.wsat <> wsat def
+R5668:5671 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5672:5672 iris.base_logic.lib.wsat <> P:58 var
+R5680:5683 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R5685:5686 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 5684:5684 <> i:59
+R5697:5701 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5687:5689 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5694:5696 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R5690:5691 iris.base_logic.lib.wsat <> φ:57 var
+R5693:5693 iris.base_logic.lib.wsat <> i:59 var
+R5706:5710 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R5702:5705 iris.base_logic.lib.wsat <> wsat def
+R5711:5714 iris.base_logic.lib.wsat <> ownI def
+R5718:5718 iris.base_logic.lib.wsat <> P:58 var
+R5716:5716 iris.base_logic.lib.wsat <> i:59 var
+R5605:5608 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5626:5627 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R5613:5616 stdpp.gmap <> gset def
+R5618:5625 Coq.Numbers.BinNums <> positive ind
+binder 5609:5609 <> E:60
+R5628:5631 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R5633:5634 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 5632:5632 <> i:61
+R5642:5646 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R5636:5640 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R5635:5635 iris.base_logic.lib.wsat <> i:61 var
+R5641:5641 iris.base_logic.lib.wsat <> E:60 var
+R5647:5648 iris.base_logic.lib.wsat <> φ:57 var
+R5650:5650 iris.base_logic.lib.wsat <> i:61 var
+R5767:5770 iris.base_logic.lib.wsat <> wsat def
+R5774:5777 Coq.ssr.ssreflect <> lock thm
+R5767:5770 iris.base_logic.lib.wsat <> wsat def
+R5767:5770 iris.base_logic.lib.wsat <> wsat def
+R5774:5777 Coq.ssr.ssreflect <> lock thm
+R5774:5777 Coq.ssr.ssreflect <> lock thm
+R5774:5777 Coq.ssr.ssreflect <> lock thm
+R5823:5830 iris.base_logic.lib.own <> own_unit thm
+R5855:5867 iris.base_logic.lib.wsat <> disabled_name meth
+R5833:5843 iris.algebra.gset <> gset_disjUR canonstruc
+R5845:5852 Coq.Numbers.BinNums <> positive ind
+R5823:5830 iris.base_logic.lib.own <> own_unit thm
+R5855:5867 iris.base_logic.lib.wsat <> disabled_name meth
+R5833:5843 iris.algebra.gset <> gset_disjUR canonstruc
+R5845:5852 Coq.Numbers.BinNums <> positive ind
+R5886:5886 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5898:5903 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5909:5909 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5887:5897 iris.base_logic.lib.own <> own_updateP thm
+R5886:5886 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5898:5903 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5909:5909 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R5887:5897 iris.base_logic.lib.own <> own_updateP thm
+R5931:5967 iris.algebra.gset <> gset_disj_alloc_empty_updateP_strong' thm
+R5970:5972 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5974:5975 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 5973:5973 <> i:62
+R5989:5993 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R5982:5984 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5977:5980 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R5981:5981 iris.base_logic.lib.wsat <> i:62 var
+R5985:5988 Coq.Init.Datatypes <> None constr
+R5997:5997 iris.base_logic.lib.wsat <> i:62 var
+R5931:5967 iris.algebra.gset <> gset_disj_alloc_empty_updateP_strong' thm
+R5970:5972 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5974:5975 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 5973:5973 <> i:63
+R5989:5993 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R5982:5984 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5977:5980 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R5981:5981 iris.base_logic.lib.wsat <> i:63 var
+R5985:5988 Coq.Init.Datatypes <> None constr
+R5997:5997 iris.base_logic.lib.wsat <> i:63 var
+R6071:6085 stdpp.fin_map_dom <> not_elem_of_dom thm
+R6088:6104 stdpp.sets <> not_elem_of_union thm
+R6035:6039 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R6040:6042 stdpp.base <> dom def
+R6035:6039 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R6040:6042 stdpp.base <> dom def
+R6088:6104 stdpp.sets <> not_elem_of_union thm
+R6071:6085 stdpp.fin_map_dom <> not_elem_of_dom thm
+R6202:6202 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6213:6218 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6223:6223 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6203:6212 iris.base_logic.lib.own <> own_update thm
+R6202:6202 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6213:6218 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6223:6223 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6203:6212 iris.base_logic.lib.own <> own_update thm
+R6252:6266 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+R6272:6285 iris.algebra.dfrac <> DfracDiscarded constr
+R6252:6266 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+R6272:6285 iris.algebra.dfrac <> DfracDiscarded constr
+R6318:6328 stdpp.fin_maps <> lookup_fmap meth
+R6318:6328 stdpp.fin_maps <> lookup_fmap meth
+R6318:6328 stdpp.fin_maps <> lookup_fmap meth
+R6388:6391 iris.base_logic.lib.wsat <> ownI def
+R6388:6391 iris.base_logic.lib.wsat <> ownI def
+R6388:6391 iris.base_logic.lib.wsat <> ownI def
+R6419:6420 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6422:6423 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6425:6427 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6419:6420 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6422:6423 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6425:6427 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R6460:6470 stdpp.fin_maps <> fmap_insert thm
+R6460:6470 stdpp.fin_maps <> fmap_insert thm
+R6460:6470 stdpp.fin_maps <> fmap_insert thm
+R6485:6499 iris.bi.big_op <> big_sepM_insert thm
+R6485:6499 iris.bi.big_op <> big_sepM_insert thm
+R6553:6556 iris.base_logic.lib.wsat <> ownD def
+R6553:6556 iris.base_logic.lib.wsat <> ownD def
+R6553:6556 iris.base_logic.lib.wsat <> ownD def
+prf 6579:6593 <> ownI_alloc_open
+binder 6595:6596 <> φ:64
+binder 6598:6598 <> P:65
+R6604:6604 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R6651:6658 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R6663:6669 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R6659:6662 iris.base_logic.lib.wsat <> wsat def
+R6670:6673 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R6675:6676 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 6674:6674 <> i:66
+R6687:6691 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6677:6679 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R6684:6686 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R6680:6681 iris.base_logic.lib.wsat <> φ:64 var
+R6683:6683 iris.base_logic.lib.wsat <> i:66 var
+R6692:6692 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6713:6718 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6703:6708 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R6693:6696 iris.base_logic.lib.wsat <> ownE def
+R6698:6699 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R6701:6702 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R6700:6700 iris.base_logic.lib.wsat <> i:66 var
+R6709:6712 iris.base_logic.lib.wsat <> wsat def
+R6727:6731 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R6719:6722 iris.base_logic.lib.wsat <> ownI def
+R6726:6726 iris.base_logic.lib.wsat <> P:65 var
+R6724:6724 iris.base_logic.lib.wsat <> i:66 var
+R6732:6735 iris.base_logic.lib.wsat <> ownD def
+R6737:6738 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R6740:6741 stdpp.base <> ::stdpp_scope:'{['_x_']}' not
+R6739:6739 iris.base_logic.lib.wsat <> i:66 var
+R6605:6608 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R6626:6627 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R6613:6616 stdpp.gmap <> gset def
+R6618:6625 Coq.Numbers.BinNums <> positive ind
+binder 6609:6609 <> E:67
+R6628:6631 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R6633:6634 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 6632:6632 <> i:68
+R6642:6646 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R6636:6640 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R6635:6635 iris.base_logic.lib.wsat <> i:68 var
+R6641:6641 iris.base_logic.lib.wsat <> E:67 var
+R6647:6648 iris.base_logic.lib.wsat <> φ:64 var
+R6650:6650 iris.base_logic.lib.wsat <> i:68 var
+R6785:6788 iris.base_logic.lib.wsat <> wsat def
+R6792:6795 Coq.ssr.ssreflect <> lock thm
+R6785:6788 iris.base_logic.lib.wsat <> wsat def
+R6785:6788 iris.base_logic.lib.wsat <> wsat def
+R6792:6795 Coq.ssr.ssreflect <> lock thm
+R6792:6795 Coq.ssr.ssreflect <> lock thm
+R6792:6795 Coq.ssr.ssreflect <> lock thm
+R6839:6846 iris.base_logic.lib.own <> own_unit thm
+R6871:6883 iris.base_logic.lib.wsat <> disabled_name meth
+R6849:6859 iris.algebra.gset <> gset_disjUR canonstruc
+R6861:6868 Coq.Numbers.BinNums <> positive ind
+R6839:6846 iris.base_logic.lib.own <> own_unit thm
+R6871:6883 iris.base_logic.lib.wsat <> disabled_name meth
+R6849:6859 iris.algebra.gset <> gset_disjUR canonstruc
+R6861:6868 Coq.Numbers.BinNums <> positive ind
+R6902:6902 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6914:6919 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6925:6925 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6903:6913 iris.base_logic.lib.own <> own_updateP thm
+R6902:6902 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6914:6919 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6925:6925 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R6903:6913 iris.base_logic.lib.own <> own_updateP thm
+R6947:6983 iris.algebra.gset <> gset_disj_alloc_empty_updateP_strong' thm
+R6986:6988 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6990:6991 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 6989:6989 <> i:69
+R7005:7009 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R6998:7000 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6993:6996 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6997:6997 iris.base_logic.lib.wsat <> i:69 var
+R7001:7004 Coq.Init.Datatypes <> None constr
+R7013:7013 iris.base_logic.lib.wsat <> i:69 var
+R6947:6983 iris.algebra.gset <> gset_disj_alloc_empty_updateP_strong' thm
+R6986:6988 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6990:6991 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 6989:6989 <> i:70
+R7005:7009 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R6998:7000 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6993:6996 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6997:6997 iris.base_logic.lib.wsat <> i:70 var
+R7001:7004 Coq.Init.Datatypes <> None constr
+R7013:7013 iris.base_logic.lib.wsat <> i:70 var
+R7087:7101 stdpp.fin_map_dom <> not_elem_of_dom thm
+R7104:7120 stdpp.sets <> not_elem_of_union thm
+R7051:7055 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R7056:7058 stdpp.base <> dom def
+R7051:7055 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R7056:7058 stdpp.base <> dom def
+R7104:7120 stdpp.sets <> not_elem_of_union thm
+R7087:7101 stdpp.fin_map_dom <> not_elem_of_dom thm
+R7218:7218 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7229:7234 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7239:7239 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7219:7228 iris.base_logic.lib.own <> own_update thm
+R7218:7218 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7229:7234 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7239:7239 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R7219:7228 iris.base_logic.lib.own <> own_update thm
+R7268:7282 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+R7288:7301 iris.algebra.dfrac <> DfracDiscarded constr
+R7268:7282 iris.algebra.lib.gmap_view <> gmap_view_alloc thm
+R7288:7301 iris.algebra.dfrac <> DfracDiscarded constr
+R7334:7344 stdpp.fin_maps <> lookup_fmap meth
+R7334:7344 stdpp.fin_maps <> lookup_fmap meth
+R7334:7344 stdpp.fin_maps <> lookup_fmap meth
+R7404:7407 iris.base_logic.lib.wsat <> ownI def
+R7404:7407 iris.base_logic.lib.wsat <> ownI def
+R7404:7407 iris.base_logic.lib.wsat <> ownI def
+R7437:7440 iris.base_logic.lib.wsat <> ownD def
+R7437:7440 iris.base_logic.lib.wsat <> ownD def
+R7437:7440 iris.base_logic.lib.wsat <> ownD def
+R7484:7485 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7487:7488 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7490:7492 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7484:7485 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7487:7488 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7490:7492 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R7525:7535 stdpp.fin_maps <> fmap_insert thm
+R7525:7535 stdpp.fin_maps <> fmap_insert thm
+R7525:7535 stdpp.fin_maps <> fmap_insert thm
+R7550:7564 iris.bi.big_op <> big_sepM_insert thm
+R7550:7564 iris.bi.big_op <> big_sepM_insert thm
+R7619:7622 iris.base_logic.lib.wsat wsat <> sec
+prf 7669:7678 <> wsat_alloc
+R7683:7690 iris.base_logic.lib.wsat <> invGpreS class
+binder 7692:7693 <> Σ:71
+binder 7682:7693 <> invGpreS0:72
+R7698:7701 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R7702:7706 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R7707:7710 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R7723:7724 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R7715:7719 iris.base_logic.lib.wsat <> invGS class
+R7721:7722 iris.base_logic.lib.wsat <> Σ:71 var
+R7729:7733 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7725:7728 iris.base_logic.lib.wsat <> wsat def
+R7734:7737 iris.base_logic.lib.wsat <> ownE def
+R7739:7741 stdpp.base <> ::stdpp_scope:'⊤' not
+R7770:7778 iris.base_logic.lib.own <> own_alloc thm
+R7781:7794 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R7798:7800 stdpp.base <> ::stdpp_scope:'∅' not
+R7838:7857 iris.algebra.lib.gmap_view <> gmap_view_auth_valid thm
+R7770:7778 iris.base_logic.lib.own <> own_alloc thm
+R7781:7794 iris.algebra.lib.gmap_view <> gmap_view_auth def
+R7798:7800 stdpp.base <> ::stdpp_scope:'∅' not
+R7838:7857 iris.algebra.lib.gmap_view <> gmap_view_auth_valid thm
+R7868:7876 iris.base_logic.lib.own <> own_alloc thm
+R7879:7884 iris.algebra.coPset <> CoPset constr
+R7886:7888 stdpp.base <> ::stdpp_scope:'⊤' not
+R7868:7876 iris.base_logic.lib.own <> own_alloc thm
+R7879:7884 iris.algebra.coPset <> CoPset constr
+R7886:7888 stdpp.base <> ::stdpp_scope:'⊤' not
+R7927:7935 iris.base_logic.lib.own <> own_alloc thm
+R7938:7941 iris.algebra.gset <> GSet constr
+R7943:7945 stdpp.base <> ::stdpp_scope:'∅' not
+R7927:7935 iris.base_logic.lib.own <> own_alloc thm
+R7938:7941 iris.algebra.gset <> GSet constr
+R7943:7945 stdpp.base <> ::stdpp_scope:'∅' not
+R7998:8001 iris.base_logic.lib.wsat <> InvG constr
+R7998:8001 iris.base_logic.lib.wsat <> InvG constr
+R8032:8035 iris.base_logic.lib.wsat <> wsat def
+R8038:8041 iris.base_logic.lib.wsat <> ownE def
+R8044:8047 Coq.ssr.ssreflect <> lock thm
+R8032:8035 iris.base_logic.lib.wsat <> wsat def
+R8032:8035 iris.base_logic.lib.wsat <> wsat def
+R8038:8041 iris.base_logic.lib.wsat <> ownE def
+R8038:8041 iris.base_logic.lib.wsat <> ownE def
+R8044:8047 Coq.ssr.ssreflect <> lock thm
+R8044:8047 Coq.ssr.ssreflect <> lock thm
+R8068:8070 stdpp.base <> ::stdpp_scope:'∅' not
+R8068:8070 stdpp.base <> ::stdpp_scope:'∅' not
+R8081:8090 stdpp.fin_maps <> fmap_empty thm
+R8092:8104 iris.algebra.big_op <> big_opM_empty thm
+R8081:8090 stdpp.fin_maps <> fmap_empty thm
+R8081:8090 stdpp.fin_maps <> fmap_empty thm
+R8092:8104 iris.algebra.big_op <> big_opM_empty thm
+R8092:8104 iris.algebra.big_op <> big_opM_empty thm

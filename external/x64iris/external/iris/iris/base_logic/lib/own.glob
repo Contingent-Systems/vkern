@@ -1,0 +1,2214 @@
+DIGEST 9402700f5b4105339814c62c034e371b
+Firis.base_logic.lib.own
+R33:41 iris.algebra.functions <> <> lib
+R43:46 iris.algebra.gmap <> <> lib
+R48:64 iris.algebra.proofmode_classes <> <> lib
+R102:108 iris.proofmode.classes <> <> lib
+R151:155 iris.base_logic.lib.iprop <> <> lib
+R191:197 iris.prelude.options <> <> lib
+constr 611:613 <> InG
+rec 576:578 <> inG
+proj 619:624 <> inG_id
+proj 698:704 <> inG_prf
+R586:594 iris.base_logic.lib.iprop <> gFunctors def
+binder 581:582 <> Σ:1
+R602:605 iris.algebra.cmra <> cmra rec
+binder 598:598 <> A:2
+R628:630 iris.base_logic.lib.iprop <> gid def
+R632:633 iris.base_logic.lib.own <> Σ:1 var
+R651:664 iris.algebra.cmra <> rFunctor_apply def
+R667:682 iris.base_logic.lib.iprop <> gFunctors_lookup def
+R687:692 iris.base_logic.lib.own <> inG_id:4 meth
+R684:685 iris.base_logic.lib.own <> Σ:1 var
+R709:711 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R708:708 iris.base_logic.lib.own <> A:2 var
+R712:720 iris.base_logic.lib.own <> inG_apply:5 meth
+R723:728 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R730:731 iris.base_logic.lib.own <> Σ:1 var
+R757:762 iris.base_logic.lib.own <> inG_id meth
+R757:762 iris.base_logic.lib.own <> inG_id meth
+R790:798 iris.base_logic.lib.own <> inG_apply meth
+R790:798 iris.base_logic.lib.own <> inG_apply meth
+R1035:1037 iris.base_logic.lib.own <> inG class
+prf 1073:1080 <> subG_inG
+binder 1082:1083 <> Σ:7
+R1090:1097 iris.base_logic.lib.iprop <> gFunctor rec
+binder 1086:1086 <> F:8
+R1111:1115 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1116:1118 iris.base_logic.lib.own <> inG class
+R1124:1137 iris.algebra.cmra <> rFunctor_apply def
+R1142:1147 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R1149:1150 iris.base_logic.lib.own <> Σ:7 var
+R1139:1139 iris.base_logic.lib.own <> F:8 var
+R1120:1121 iris.base_logic.lib.own <> Σ:7 var
+R1102:1105 iris.base_logic.lib.iprop <> subG class
+R1109:1110 iris.base_logic.lib.own <> Σ:7 var
+R1107:1107 iris.base_logic.lib.own <> F:8 var
+R1449:1452 iris.base_logic.lib.iprop <> subG class
+R1449:1452 iris.base_logic.lib.iprop <> subG class
+R1507:1510 iris.base_logic.lib.iprop <> subG class
+R1507:1510 iris.base_logic.lib.iprop <> subG class
+R1563:1566 iris.base_logic.lib.iprop <> subG class
+R1563:1566 iris.base_logic.lib.iprop <> subG class
+R1617:1620 iris.base_logic.lib.iprop <> subG class
+R1617:1620 iris.base_logic.lib.iprop <> subG class
+R1669:1672 iris.base_logic.lib.iprop <> subG class
+R1669:1672 iris.base_logic.lib.iprop <> subG class
+R1803:1806 iris.base_logic.lib.iprop <> subG class
+R1809:1821 iris.base_logic.lib.iprop gFunctors app def
+R1803:1806 iris.base_logic.lib.iprop <> subG class
+R1809:1821 iris.base_logic.lib.iprop gFunctors app def
+R1844:1851 iris.base_logic.lib.iprop <> subG_inv thm
+R2066:2069 iris.base_logic.lib.iprop <> subG class
+R2066:2069 iris.base_logic.lib.iprop <> subG class
+R2100:2107 iris.base_logic.lib.own <> subG_inG thm
+def 2547:2556 <> inG_unfold
+binder 2559:2560 <> Σ:9
+binder 2562:2562 <> A:10
+R2570:2572 iris.base_logic.lib.own <> inG class
+R2577:2577 iris.base_logic.lib.own <> A:10 var
+R2574:2575 iris.base_logic.lib.own <> Σ:9 var
+binder 2566:2566 <> i:11
+R2609:2613 iris.algebra.ofe <> :::x_'-n>'_x not
+R2586:2594 iris.base_logic.lib.own <> inG_apply meth
+R2599:2604 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R2606:2607 iris.base_logic.lib.own <> Σ:9 var
+R2596:2596 iris.base_logic.lib.own <> i:11 var
+R2614:2622 iris.base_logic.lib.own <> inG_apply meth
+R2627:2635 iris.base_logic.lib.iprop iProp_solution iPrePropO defax
+R2637:2638 iris.base_logic.lib.own <> Σ:9 var
+R2624:2624 iris.base_logic.lib.own <> i:11 var
+R2646:2657 iris.algebra.cmra <> rFunctor_map proj
+R2661:2661 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2672:2673 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2686:2686 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2662:2671 iris.base_logic.lib.iprop iProp_solution iProp_fold defax
+R2674:2685 iris.base_logic.lib.iprop iProp_solution iProp_unfold defax
+def 2706:2713 <> inG_fold
+binder 2716:2717 <> Σ:12
+binder 2719:2719 <> A:13
+R2727:2729 iris.base_logic.lib.own <> inG class
+R2734:2734 iris.base_logic.lib.own <> A:13 var
+R2731:2732 iris.base_logic.lib.own <> Σ:12 var
+binder 2723:2723 <> i:14
+R2769:2773 iris.algebra.ofe <> :::x_'-n>'_x not
+R2743:2751 iris.base_logic.lib.own <> inG_apply meth
+R2756:2764 iris.base_logic.lib.iprop iProp_solution iPrePropO defax
+R2766:2767 iris.base_logic.lib.own <> Σ:12 var
+R2753:2753 iris.base_logic.lib.own <> i:14 var
+R2774:2782 iris.base_logic.lib.own <> inG_apply meth
+R2787:2792 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R2794:2795 iris.base_logic.lib.own <> Σ:12 var
+R2784:2784 iris.base_logic.lib.own <> i:14 var
+R2803:2814 iris.algebra.cmra <> rFunctor_map proj
+R2818:2818 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2831:2832 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2843:2843 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2819:2830 iris.base_logic.lib.iprop iProp_solution iProp_unfold defax
+R2833:2842 iris.base_logic.lib.iprop iProp_solution iProp_fold defax
+def 2864:2877 <> iRes_singleton
+binder 2880:2881 <> Σ:15
+binder 2883:2883 <> A:16
+R2891:2893 iris.base_logic.lib.own <> inG class
+R2898:2898 iris.base_logic.lib.own <> A:16 var
+R2895:2896 iris.base_logic.lib.own <> Σ:15 var
+binder 2887:2887 <> i:17
+R2907:2911 iris.base_logic.lib.iprop <> gname def
+binder 2902:2903 <> γ:18
+R2919:2919 iris.base_logic.lib.own <> A:16 var
+binder 2915:2915 <> a:19
+R2924:2929 iris.base_logic.lib.iprop iProp_solution iResUR def
+R2931:2932 iris.base_logic.lib.own <> Σ:15 var
+R2939:2960 iris.algebra.functions <> discrete_fun_singleton def
+R2977:2979 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R2982:2985 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R3023:3025 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R2980:2981 iris.base_logic.lib.own <> γ:18 var
+R2986:2995 iris.base_logic.lib.own <> inG_unfold def
+R2998:3011 iris.algebra.cmra <> cmra_transport def
+R3021:3021 iris.base_logic.lib.own <> a:19 var
+R3013:3019 iris.base_logic.lib.own <> inG_prf meth
+R2963:2968 iris.base_logic.lib.own <> inG_id meth
+R2970:2970 iris.base_logic.lib.own <> i:17 var
+R3045:3050 Coq.Classes.Morphisms <> Params class
+R3054:3067 iris.base_logic.lib.own <> iRes_singleton def
+def 3097:3103 <> own_def
+R3108:3110 iris.base_logic.lib.own <> inG class
+binder 3112:3113 <> Σ:20
+binder 3115:3115 <> A:21
+binder 3107:3115 <> inG0:22
+R3124:3128 iris.base_logic.lib.iprop <> gname def
+binder 3119:3120 <> γ:23
+R3136:3136 iris.base_logic.lib.own <> A:21 var
+binder 3132:3132 <> a:24
+R3141:3145 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R3147:3148 iris.base_logic.lib.own <> Σ:20 var
+R3155:3164 iris.base_logic.upred <> uPred_ownM def
+R3167:3180 iris.base_logic.lib.own <> iRes_singleton def
+R3185:3185 iris.base_logic.lib.own <> a:24 var
+R3182:3183 iris.base_logic.lib.own <> γ:23 var
+def 3206:3212 <> own_aux
+R3216:3219 stdpp.base <> seal rec
+R3223:3229 iris.base_logic.lib.own <> own_def def
+def 3268:3270 <> own
+R3284:3289 stdpp.base <> unseal proj
+R3275:3281 iris.base_logic.lib.own <> own_aux def
+R3310:3312 iris.base_logic.lib.own <> own def
+R3310:3312 iris.base_logic.lib.own <> own def
+def 3346:3351 <> own_eq
+R3359:3361 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3356:3358 iris.base_logic.lib.own <> own def
+R3363:3369 iris.base_logic.lib.own <> own_def def
+R3383:3389 stdpp.base <> seal_eq proj
+R3374:3380 iris.base_logic.lib.own <> own_aux def
+R3409:3414 Coq.Classes.Morphisms <> Params class
+R3418:3420 iris.base_logic.lib.own <> own def
+sec 3483:3488 <> global
+R3506:3508 iris.base_logic.lib.own <> inG class
+binder 3510:3511 <> Σ:25
+binder 3513:3513 <> A:26
+binder 3501:3501 <> i:27
+R3536:3536 iris.base_logic.lib.own <> global.A var
+prf 3593:3607 <> inG_unfold_fold
+R3614:3622 iris.base_logic.lib.own <> inG_apply meth
+R3627:3635 iris.base_logic.lib.iprop iProp_solution iPrePropO defax
+R3637:3638 iris.base_logic.lib.own <> global.Σ var
+R3624:3624 iris.base_logic.lib.own <> global.i var
+binder 3610:3610 <> x:28
+R3669:3673 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R3646:3655 iris.base_logic.lib.own <> inG_unfold def
+R3658:3665 iris.base_logic.lib.own <> inG_fold def
+R3667:3667 iris.base_logic.lib.own <> x:28 var
+R3674:3674 iris.base_logic.lib.own <> x:28 var
+R3695:3704 iris.base_logic.lib.own <> inG_unfold def
+R3707:3714 iris.base_logic.lib.own <> inG_fold def
+R3717:3736 iris.algebra.cmra <> rFunctor_map_compose proj
+R3745:3759 iris.algebra.cmra <> rFunctor_map_id proj
+R3695:3704 iris.base_logic.lib.own <> inG_unfold def
+R3695:3704 iris.base_logic.lib.own <> inG_unfold def
+R3707:3714 iris.base_logic.lib.own <> inG_fold def
+R3707:3714 iris.base_logic.lib.own <> inG_fold def
+R3717:3736 iris.algebra.cmra <> rFunctor_map_compose proj
+R3717:3736 iris.algebra.cmra <> rFunctor_map_compose proj
+R3745:3759 iris.algebra.cmra <> rFunctor_map_id proj
+R3745:3759 iris.algebra.cmra <> rFunctor_map_id proj
+R3771:3779 iris.algebra.ofe <> ne_proper thm
+R3782:3793 iris.algebra.cmra <> rFunctor_map proj
+R3817:3833 iris.base_logic.lib.iprop iProp_solution iProp_unfold_fold defax
+R3771:3779 iris.algebra.ofe <> ne_proper thm
+R3782:3793 iris.algebra.cmra <> rFunctor_map proj
+R3817:3833 iris.base_logic.lib.iprop iProp_solution iProp_unfold_fold defax
+R3817:3833 iris.base_logic.lib.iprop iProp_solution iProp_unfold_fold defax
+prf 3853:3867 <> inG_fold_unfold
+R3874:3882 iris.base_logic.lib.own <> inG_apply meth
+R3887:3892 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R3894:3895 iris.base_logic.lib.own <> global.Σ var
+R3884:3884 iris.base_logic.lib.own <> global.i var
+binder 3870:3870 <> x:29
+R3926:3930 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R3903:3910 iris.base_logic.lib.own <> inG_fold def
+R3913:3922 iris.base_logic.lib.own <> inG_unfold def
+R3924:3924 iris.base_logic.lib.own <> x:29 var
+R3931:3931 iris.base_logic.lib.own <> x:29 var
+R3952:3961 iris.base_logic.lib.own <> inG_unfold def
+R3964:3971 iris.base_logic.lib.own <> inG_fold def
+R3974:3993 iris.algebra.cmra <> rFunctor_map_compose proj
+R4002:4016 iris.algebra.cmra <> rFunctor_map_id proj
+R3952:3961 iris.base_logic.lib.own <> inG_unfold def
+R3952:3961 iris.base_logic.lib.own <> inG_unfold def
+R3964:3971 iris.base_logic.lib.own <> inG_fold def
+R3964:3971 iris.base_logic.lib.own <> inG_fold def
+R3974:3993 iris.algebra.cmra <> rFunctor_map_compose proj
+R3974:3993 iris.algebra.cmra <> rFunctor_map_compose proj
+R4002:4016 iris.algebra.cmra <> rFunctor_map_id proj
+R4002:4016 iris.algebra.cmra <> rFunctor_map_id proj
+R4028:4036 iris.algebra.ofe <> ne_proper thm
+R4039:4050 iris.algebra.cmra <> rFunctor_map proj
+R4074:4090 iris.base_logic.lib.iprop iProp_solution iProp_fold_unfold defax
+R4028:4036 iris.algebra.ofe <> ne_proper thm
+R4039:4050 iris.algebra.cmra <> rFunctor_map proj
+R4074:4090 iris.base_logic.lib.iprop iProp_solution iProp_fold_unfold defax
+R4074:4090 iris.base_logic.lib.iprop iProp_solution iProp_fold_unfold defax
+prf 4110:4126 <> inG_unfold_validN
+binder 4128:4128 <> n:30
+R4135:4143 iris.base_logic.lib.own <> inG_apply meth
+R4148:4153 iris.base_logic.lib.iprop iProp_solution iPropO syndef
+R4155:4156 iris.base_logic.lib.own <> global.Σ var
+R4145:4145 iris.base_logic.lib.own <> global.i var
+binder 4131:4131 <> x:31
+R4185:4189 Coq.Unicode.Utf8_core <> ::type_scope:x_'↔'_x not
+R4164:4167 iris.algebra.cmra <> :::'✓{'_x_'}'_x not
+R4169:4171 iris.algebra.cmra <> :::'✓{'_x_'}'_x not
+R4184:4184 iris.algebra.cmra <> :::'✓{'_x_'}'_x not
+R4168:4168 iris.base_logic.lib.own <> n:30 var
+R4172:4181 iris.base_logic.lib.own <> inG_unfold def
+R4183:4183 iris.base_logic.lib.own <> x:31 var
+R4190:4193 iris.algebra.cmra <> :::'✓{'_x_'}'_x not
+R4195:4196 iris.algebra.cmra <> :::'✓{'_x_'}'_x not
+R4194:4194 iris.base_logic.lib.own <> n:30 var
+R4197:4197 iris.base_logic.lib.own <> x:31 var
+R4225:4244 iris.algebra.cmra <> cmra_morphism_validN meth
+R4225:4244 iris.algebra.cmra <> cmra_morphism_validN meth
+R4262:4281 iris.algebra.cmra <> cmra_morphism_validN meth
+R4283:4290 iris.base_logic.lib.own <> inG_fold def
+R4305:4319 iris.base_logic.lib.own <> inG_fold_unfold thm
+R4305:4319 iris.base_logic.lib.own <> inG_fold_unfold thm
+R4305:4319 iris.base_logic.lib.own <> inG_fold_unfold thm
+inst 4343:4359 <> iRes_singleton_ne
+binder 4361:4362 <> γ:32
+R4366:4377 iris.algebra.ofe <> NonExpansive syndef
+R4381:4394 iris.base_logic.lib.own <> iRes_singleton def
+R4403:4404 iris.base_logic.lib.own <> γ:32 var
+R4399:4399 iris.base_logic.lib.own <> global.A var
+R4396:4397 iris.base_logic.lib.own <> global.Σ var
+R4442:4466 iris.algebra.functions <> discrete_fun_singleton_ne inst
+R4442:4466 iris.algebra.functions <> discrete_fun_singleton_ne inst
+prf 4498:4518 <> iRes_singleton_validI
+binder 4520:4521 <> γ:33
+binder 4523:4523 <> a:34
+R4552:4557 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R4567:4568 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R4558:4563 iris.base_logic.lib.iprop iProp_solution iPropI syndef
+R4565:4566 iris.base_logic.lib.own <> global.Σ var
+R4527:4531 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R4551:4551 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R4532:4545 iris.base_logic.lib.own <> iRes_singleton def
+R4550:4550 iris.base_logic.lib.own <> a:34 var
+R4547:4548 iris.base_logic.lib.own <> γ:33 var
+R4569:4572 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R4573:4573 iris.base_logic.lib.own <> a:34 var
+R4594:4607 iris.base_logic.lib.own <> iRes_singleton def
+R4594:4607 iris.base_logic.lib.own <> iRes_singleton def
+R4594:4607 iris.base_logic.lib.own <> iRes_singleton def
+R4620:4638 iris.base_logic.algebra <> discrete_fun_validI thm
+R4641:4651 iris.bi.interface bi forall_elim thm
+R4654:4659 iris.base_logic.lib.own <> inG_id meth
+R4661:4661 iris.base_logic.lib.own <> global.i var
+R4665:4693 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R4620:4638 iris.base_logic.algebra <> discrete_fun_validI thm
+R4620:4638 iris.base_logic.algebra <> discrete_fun_validI thm
+R4641:4651 iris.bi.interface bi forall_elim thm
+R4654:4659 iris.base_logic.lib.own <> inG_id meth
+R4661:4661 iris.base_logic.lib.own <> global.i var
+R4641:4651 iris.bi.interface bi forall_elim thm
+R4654:4659 iris.base_logic.lib.own <> inG_id meth
+R4661:4661 iris.base_logic.lib.own <> global.i var
+R4665:4693 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R4665:4693 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R4706:4721 iris.base_logic.algebra <> singleton_validI thm
+R4706:4721 iris.base_logic.algebra <> singleton_validI thm
+R4706:4721 iris.base_logic.algebra <> singleton_validI thm
+R4761:4763 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R4764:4768 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R4770:4771 iris.base_logic.lib.own <> global.Σ var
+R4733:4736 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R4737:4750 iris.algebra.cmra <> cmra_transport def
+R4752:4758 iris.base_logic.lib.own <> inG_prf meth
+R4761:4763 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R4764:4768 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R4770:4771 iris.base_logic.lib.own <> global.Σ var
+R4733:4736 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R4737:4750 iris.algebra.cmra <> cmra_transport def
+R4752:4758 iris.base_logic.lib.own <> inG_prf meth
+R4794:4800 iris.base_logic.lib.own <> inG_prf meth
+R4811:4823 iris.base_logic.bi uPred valid_entails thm
+R4811:4823 iris.base_logic.bi uPred valid_entails thm
+R4836:4852 iris.base_logic.lib.own <> inG_unfold_validN thm
+R4836:4852 iris.base_logic.lib.own <> inG_unfold_validN thm
+prf 4872:4888 <> iRes_singleton_op
+binder 4890:4891 <> γ:35
+binder 4893:4894 <> a1:36
+binder 4896:4897 <> a2:37
+R4932:4936 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R4903:4916 iris.base_logic.lib.own <> iRes_singleton def
+R4924:4928 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R4922:4923 iris.base_logic.lib.own <> a1:36 var
+R4929:4930 iris.base_logic.lib.own <> a2:37 var
+R4918:4919 iris.base_logic.lib.own <> γ:35 var
+R4957:4961 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R4937:4950 iris.base_logic.lib.own <> iRes_singleton def
+R4955:4956 iris.base_logic.lib.own <> a1:36 var
+R4952:4953 iris.base_logic.lib.own <> γ:35 var
+R4962:4975 iris.base_logic.lib.own <> iRes_singleton def
+R4980:4981 iris.base_logic.lib.own <> a2:37 var
+R4977:4978 iris.base_logic.lib.own <> γ:35 var
+R5002:5015 iris.base_logic.lib.own <> iRes_singleton def
+R5017:5041 iris.algebra.functions <> discrete_fun_singleton_op thm
+R5043:5054 iris.algebra.gmap <> singleton_op thm
+R5056:5072 iris.algebra.cmra <> cmra_transport_op thm
+R5002:5015 iris.base_logic.lib.own <> iRes_singleton def
+R5002:5015 iris.base_logic.lib.own <> iRes_singleton def
+R5017:5041 iris.algebra.functions <> discrete_fun_singleton_op thm
+R5017:5041 iris.algebra.functions <> discrete_fun_singleton_op thm
+R5043:5054 iris.algebra.gmap <> singleton_op thm
+R5043:5054 iris.algebra.gmap <> singleton_op thm
+R5056:5072 iris.algebra.cmra <> cmra_transport_op thm
+R5056:5072 iris.algebra.cmra <> cmra_transport_op thm
+R5093:5109 stdpp.fin_maps <> singletonM_proper inst
+R5093:5109 stdpp.fin_maps <> singletonM_proper inst
+R5119:5134 iris.algebra.cmra <> cmra_morphism_op meth
+R5119:5134 iris.algebra.cmra <> cmra_morphism_op meth
+inst 5161:5183 <> iRes_singleton_discrete
+binder 5185:5186 <> γ:38
+binder 5188:5188 <> a:39
+R5204:5208 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5209:5216 iris.algebra.ofe <> Discrete class
+R5219:5232 iris.base_logic.lib.own <> iRes_singleton def
+R5237:5237 iris.base_logic.lib.own <> a:39 var
+R5234:5235 iris.base_logic.lib.own <> γ:38 var
+R5194:5201 iris.algebra.ofe <> Discrete class
+R5203:5203 iris.base_logic.lib.own <> a:39 var
+R5269:5282 iris.base_logic.lib.own <> iRes_singleton def
+R5269:5282 iris.base_logic.lib.own <> iRes_singleton def
+R5269:5282 iris.base_logic.lib.own <> iRes_singleton def
+R5293:5323 iris.algebra.functions <> discrete_fun_singleton_discrete inst
+R5326:5348 iris.algebra.gmap <> gmap_singleton_discrete inst
+R5293:5323 iris.algebra.functions <> discrete_fun_singleton_discrete inst
+R5326:5348 iris.algebra.gmap <> gmap_singleton_discrete inst
+R5410:5414 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R5386:5399 iris.algebra.cmra <> cmra_transport def
+R5401:5407 iris.base_logic.lib.own <> inG_prf meth
+R5415:5422 iris.base_logic.lib.own <> inG_fold def
+R5410:5414 stdpp.base <> ::stdpp_scope:x_'≡'_x not
+R5386:5399 iris.algebra.cmra <> cmra_transport def
+R5401:5407 iris.base_logic.lib.own <> inG_prf meth
+R5415:5422 iris.base_logic.lib.own <> inG_fold def
+R5445:5452 iris.algebra.ofe <> discrete def
+R5445:5452 iris.algebra.ofe <> discrete def
+R5473:5487 iris.base_logic.lib.own <> inG_fold_unfold thm
+R5473:5487 iris.base_logic.lib.own <> inG_fold_unfold thm
+R5473:5487 iris.base_logic.lib.own <> inG_fold_unfold thm
+R5508:5522 iris.base_logic.lib.own <> inG_unfold_fold thm
+R5508:5522 iris.base_logic.lib.own <> inG_unfold_fold thm
+R5508:5522 iris.base_logic.lib.own <> inG_unfold_fold thm
+inst 5545:5566 <> iRes_singleton_core_id
+binder 5568:5569 <> γ:40
+binder 5571:5571 <> a:41
+R5585:5589 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R5590:5595 iris.algebra.cmra <> CoreId class
+R5598:5611 iris.base_logic.lib.own <> iRes_singleton def
+R5616:5616 iris.base_logic.lib.own <> a:41 var
+R5613:5614 iris.base_logic.lib.own <> γ:40 var
+R5577:5582 iris.algebra.cmra <> CoreId class
+R5584:5584 iris.base_logic.lib.own <> a:41 var
+R5643:5672 iris.algebra.functions <> discrete_fun_singleton_core_id inst
+R5675:5696 iris.algebra.gmap <> gmap_singleton_core_id inst
+R5643:5672 iris.algebra.functions <> discrete_fun_singleton_core_id inst
+R5675:5696 iris.algebra.gmap <> gmap_singleton_core_id inst
+R5713:5718 iris.algebra.cmra <> CoreId class
+R5721:5739 iris.algebra.cmra <> cmra_morphism_pcore meth
+R5741:5747 iris.algebra.cmra <> core_id def
+R5713:5718 iris.algebra.cmra <> CoreId class
+R5713:5718 iris.algebra.cmra <> CoreId class
+R5721:5739 iris.algebra.cmra <> cmra_morphism_pcore meth
+R5721:5739 iris.algebra.cmra <> cmra_morphism_pcore meth
+R5741:5747 iris.algebra.cmra <> core_id def
+R5741:5747 iris.algebra.cmra <> core_id def
+prf 5768:5799 <> later_internal_eq_iRes_singleton
+binder 5801:5802 <> γ:42
+binder 5804:5804 <> a:43
+binder 5806:5806 <> r:44
+R5843:5848 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R5858:5861 iris.bi.interface <> ::stdpp_scope:x_'⊢@{'_x_'}'_x not
+R5849:5854 iris.base_logic.lib.iprop iProp_solution iPropI syndef
+R5856:5857 iris.base_logic.lib.own <> global.Σ var
+R5812:5816 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5842:5842 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5818:5822 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R5817:5817 iris.base_logic.lib.own <> r:44 var
+R5823:5836 iris.base_logic.lib.own <> iRes_singleton def
+R5841:5841 iris.base_logic.lib.own <> a:43 var
+R5838:5839 iris.base_logic.lib.own <> γ:42 var
+R5862:5865 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R5866:5869 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R5874:5875 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 5870:5870 <> b:45
+binder 5872:5873 <> r':46
+R5908:5912 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R5877:5881 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R5876:5876 iris.base_logic.lib.own <> r:44 var
+R5901:5905 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R5882:5895 iris.base_logic.lib.own <> iRes_singleton def
+R5900:5900 iris.base_logic.lib.own <> b:45 var
+R5897:5898 iris.base_logic.lib.own <> γ:42 var
+R5906:5907 iris.base_logic.lib.own <> r':46 var
+R5913:5917 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5925:5925 iris.bi.interface <> ::bi_scope:'▷'_x not
+R5919:5923 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R5918:5918 iris.base_logic.lib.own <> a:43 var
+R5924:5924 iris.base_logic.lib.own <> b:45 var
+R5945:5956 iris.algebra.ofe <> NonExpansive syndef
+R5959:5961 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5975:5976 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5966:5971 iris.base_logic.lib.iprop iProp_solution iResUR def
+R5973:5974 iris.base_logic.lib.own <> global.Σ var
+binder 5962:5962 <> r:47
+R5989:5992 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R5977:5977 iris.base_logic.lib.own <> r:47 var
+R5980:5985 iris.base_logic.lib.own <> inG_id meth
+R5987:5987 iris.base_logic.lib.own <> global.i var
+R5945:5956 iris.algebra.ofe <> NonExpansive syndef
+R5959:5961 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5975:5976 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R5966:5971 iris.base_logic.lib.iprop iProp_solution iResUR def
+R5973:5974 iris.base_logic.lib.own <> global.Σ var
+binder 5962:5962 <> r:48
+R5989:5992 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R5977:5977 iris.base_logic.lib.own <> r:48 var
+R5980:5985 iris.base_logic.lib.own <> inG_id meth
+R5987:5987 iris.base_logic.lib.own <> global.i var
+R6050:6055 iris.base_logic.lib.own <> inG_id meth
+R6057:6057 iris.base_logic.lib.own <> global.i var
+R6050:6055 iris.base_logic.lib.own <> inG_id meth
+R6057:6057 iris.base_logic.lib.own <> global.i var
+R6075:6082 iris.bi.internal_eq <> f_equivI thm
+R6085:6087 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6101:6102 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6092:6097 iris.base_logic.lib.iprop iProp_solution iResUR def
+R6099:6100 iris.base_logic.lib.own <> global.Σ var
+binder 6088:6088 <> r:49
+R6115:6118 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6103:6103 iris.base_logic.lib.own <> r:49 var
+R6106:6111 iris.base_logic.lib.own <> inG_id meth
+R6113:6113 iris.base_logic.lib.own <> global.i var
+R6075:6082 iris.bi.internal_eq <> f_equivI thm
+R6085:6087 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6101:6102 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6092:6097 iris.base_logic.lib.iprop iProp_solution iResUR def
+R6099:6100 iris.base_logic.lib.own <> global.Σ var
+binder 6088:6088 <> r:50
+R6115:6118 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6103:6103 iris.base_logic.lib.own <> r:50 var
+R6106:6111 iris.base_logic.lib.own <> inG_id meth
+R6113:6113 iris.base_logic.lib.own <> global.i var
+R6075:6082 iris.bi.internal_eq <> f_equivI thm
+R6085:6087 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6101:6102 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R6092:6097 iris.base_logic.lib.iprop iProp_solution iResUR def
+R6099:6100 iris.base_logic.lib.own <> global.Σ var
+binder 6088:6088 <> r:51
+R6115:6118 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6103:6103 iris.base_logic.lib.own <> r:51 var
+R6106:6111 iris.base_logic.lib.own <> inG_id meth
+R6113:6113 iris.base_logic.lib.own <> global.i var
+R6141:6154 iris.base_logic.lib.own <> iRes_singleton def
+R6156:6184 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6186:6201 stdpp.fin_maps <> lookup_singleton thm
+R6141:6154 iris.base_logic.lib.own <> iRes_singleton def
+R6141:6154 iris.base_logic.lib.own <> iRes_singleton def
+R6156:6184 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6156:6184 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6186:6201 stdpp.fin_maps <> lookup_singleton thm
+R6186:6201 stdpp.fin_maps <> lookup_singleton thm
+R6214:6226 iris.bi.internal_eq <> option_equivI thm
+R6214:6226 iris.bi.internal_eq <> option_equivI thm
+R6214:6226 iris.bi.internal_eq <> option_equivI thm
+R6251:6254 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6242:6247 iris.base_logic.lib.own <> inG_id meth
+R6251:6254 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6242:6247 iris.base_logic.lib.own <> inG_id meth
+R6251:6254 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R6242:6247 iris.base_logic.lib.own <> inG_id meth
+R6295:6305 iris.bi.derived_connectives <> bi_except_0 def
+R6308:6317 iris.bi.interface bi or_intro_l thm
+R6295:6305 iris.bi.derived_connectives <> bi_except_0 def
+R6295:6305 iris.bi.derived_connectives <> bi_except_0 def
+R6308:6317 iris.bi.interface bi or_intro_l thm
+R6308:6317 iris.bi.interface bi or_intro_l thm
+R6333:6346 iris.bi.derived_laws_later bi except_0_intro thm
+R6333:6346 iris.bi.derived_laws_later bi except_0_intro thm
+R6333:6346 iris.bi.derived_laws_later bi except_0_intro thm
+R6361:6371 iris.bi.interface bi exist_intro thm
+R6374:6387 iris.algebra.cmra <> cmra_transport def
+R6407:6414 iris.base_logic.lib.own <> inG_fold def
+R6390:6395 Coq.Init.Logic <> eq_sym thm
+R6397:6403 iris.base_logic.lib.own <> inG_prf meth
+R6361:6371 iris.bi.interface bi exist_intro thm
+R6374:6387 iris.algebra.cmra <> cmra_transport def
+R6407:6414 iris.base_logic.lib.own <> inG_fold def
+R6390:6395 Coq.Init.Logic <> eq_sym thm
+R6397:6403 iris.base_logic.lib.own <> inG_prf meth
+R6361:6371 iris.bi.interface bi exist_intro thm
+R6374:6387 iris.algebra.cmra <> cmra_transport def
+R6407:6414 iris.base_logic.lib.own <> inG_fold def
+R6390:6395 Coq.Init.Logic <> eq_sym thm
+R6397:6403 iris.base_logic.lib.own <> inG_prf meth
+R6434:6444 iris.bi.interface bi exist_intro thm
+R6447:6465 iris.algebra.functions <> discrete_fun_insert def
+R6479:6484 stdpp.base <> delete def
+R6493:6498 iris.base_logic.lib.own <> inG_id meth
+R6500:6500 iris.base_logic.lib.own <> global.i var
+R6468:6473 iris.base_logic.lib.own <> inG_id meth
+R6434:6444 iris.bi.interface bi exist_intro thm
+R6447:6465 iris.algebra.functions <> discrete_fun_insert def
+R6479:6484 stdpp.base <> delete def
+R6493:6498 iris.base_logic.lib.own <> inG_id meth
+R6500:6500 iris.base_logic.lib.own <> global.i var
+R6468:6473 iris.base_logic.lib.own <> inG_id meth
+R6434:6444 iris.bi.interface bi exist_intro thm
+R6447:6465 iris.algebra.functions <> discrete_fun_insert def
+R6479:6484 stdpp.base <> delete def
+R6493:6498 iris.base_logic.lib.own <> inG_id meth
+R6500:6500 iris.base_logic.lib.own <> global.i var
+R6468:6473 iris.base_logic.lib.own <> inG_id meth
+R6518:6526 iris.bi.interface bi and_intro thm
+R6518:6526 iris.bi.interface bi and_intro thm
+R6539:6555 iris.bi.internal_eq <> equiv_internal_eq thm
+R6539:6555 iris.bi.internal_eq <> equiv_internal_eq thm
+R6567:6580 iris.base_logic.lib.own <> iRes_singleton def
+R6567:6580 iris.base_logic.lib.own <> iRes_singleton def
+R6567:6580 iris.base_logic.lib.own <> iRes_singleton def
+R6595:6614 iris.algebra.cmra <> cmra_transport_trans thm
+R6616:6633 Coq.Init.Logic <> eq_trans_sym_inv_l thm
+R6595:6614 iris.algebra.cmra <> cmra_transport_trans thm
+R6595:6614 iris.algebra.cmra <> cmra_transport_trans thm
+R6616:6633 Coq.Init.Logic <> eq_trans_sym_inv_l thm
+R6616:6633 Coq.Init.Logic <> eq_trans_sym_inv_l thm
+R6662:6683 iris.algebra.cmra <> discrete_fun_lookup_op def
+R6662:6683 iris.algebra.cmra <> discrete_fun_lookup_op def
+R6662:6683 iris.algebra.cmra <> discrete_fun_lookup_op def
+R6700:6705 stdpp.base <> decide def
+R6710:6712 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6713:6718 iris.base_logic.lib.own <> inG_id meth
+R6720:6720 iris.base_logic.lib.own <> global.i var
+R6700:6705 stdpp.base <> decide def
+R6710:6712 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6713:6718 iris.base_logic.lib.own <> inG_id meth
+R6720:6720 iris.base_logic.lib.own <> global.i var
+R6749:6774 iris.algebra.functions <> discrete_fun_lookup_insert thm
+R6776:6804 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6749:6774 iris.algebra.functions <> discrete_fun_lookup_insert thm
+R6749:6774 iris.algebra.functions <> discrete_fun_lookup_insert thm
+R6776:6804 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6776:6804 iris.algebra.functions <> discrete_fun_lookup_singleton thm
+R6833:6841 iris.algebra.gmap <> lookup_op thm
+R6833:6841 iris.algebra.gmap <> lookup_op thm
+R6833:6841 iris.algebra.gmap <> lookup_op thm
+R6854:6859 stdpp.base <> decide def
+R6865:6867 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6854:6859 stdpp.base <> decide def
+R6865:6867 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6903:6918 stdpp.fin_maps <> lookup_singleton thm
+R6920:6932 stdpp.fin_maps <> lookup_delete thm
+R6937:6951 iris.base_logic.lib.own <> inG_unfold_fold thm
+R6903:6918 stdpp.fin_maps <> lookup_singleton thm
+R6903:6918 stdpp.fin_maps <> lookup_singleton thm
+R6920:6932 stdpp.fin_maps <> lookup_delete thm
+R6920:6932 stdpp.fin_maps <> lookup_delete thm
+R6937:6951 iris.base_logic.lib.own <> inG_unfold_fold thm
+R6937:6951 iris.base_logic.lib.own <> inG_unfold_fold thm
+R6973:6991 stdpp.fin_maps <> lookup_singleton_ne thm
+R6996:7011 stdpp.fin_maps <> lookup_delete_ne thm
+R7016:7022 stdpp.base <> left_id def
+R6973:6991 stdpp.fin_maps <> lookup_singleton_ne thm
+R6973:6991 stdpp.fin_maps <> lookup_singleton_ne thm
+R6996:7011 stdpp.fin_maps <> lookup_delete_ne thm
+R6996:7011 stdpp.fin_maps <> lookup_delete_ne thm
+R7016:7022 stdpp.base <> left_id def
+R7016:7022 stdpp.base <> left_id def
+R7039:7067 iris.algebra.functions <> discrete_fun_lookup_insert_ne thm
+R7039:7067 iris.algebra.functions <> discrete_fun_lookup_insert_ne thm
+R7039:7067 iris.algebra.functions <> discrete_fun_lookup_insert_ne thm
+R7090:7121 iris.algebra.functions <> discrete_fun_lookup_singleton_ne thm
+R7126:7132 stdpp.base <> left_id def
+R7090:7121 iris.algebra.functions <> discrete_fun_lookup_singleton_ne thm
+R7090:7121 iris.algebra.functions <> discrete_fun_lookup_singleton_ne thm
+R7126:7132 stdpp.base <> left_id def
+R7126:7132 stdpp.base <> left_id def
+R7145:7154 iris.bi.interface bi later_mono thm
+R7145:7154 iris.bi.interface bi later_mono thm
+R7166:7173 iris.bi.internal_eq <> f_equivI thm
+R7175:7182 iris.base_logic.lib.own <> inG_fold def
+R7185:7199 iris.base_logic.lib.own <> inG_fold_unfold thm
+R7166:7173 iris.bi.internal_eq <> f_equivI thm
+R7175:7182 iris.base_logic.lib.own <> inG_fold def
+R7166:7173 iris.bi.internal_eq <> f_equivI thm
+R7175:7182 iris.base_logic.lib.own <> inG_fold def
+R7185:7199 iris.base_logic.lib.own <> inG_fold_unfold thm
+R7185:7199 iris.base_logic.lib.own <> inG_fold_unfold thm
+R7214:7233 iris.bi.internal_eq <> internal_eq_rewrite' thm
+R7240:7242 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R7244:7245 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 7243:7243 <> b:52
+R7247:7251 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R7252:7265 iris.algebra.cmra <> cmra_transport def
+R7284:7284 iris.base_logic.lib.own <> b:52 var
+R7268:7273 Coq.Init.Logic <> eq_sym thm
+R7275:7281 iris.base_logic.lib.own <> inG_prf meth
+R7317:7331 iris.bi.internal_eq <> internal_eq_sym thm
+R7214:7233 iris.bi.internal_eq <> internal_eq_rewrite' thm
+R7240:7242 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R7244:7245 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 7243:7243 <> b:53
+R7247:7251 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R7252:7265 iris.algebra.cmra <> cmra_transport def
+R7284:7284 iris.base_logic.lib.own <> b:53 var
+R7268:7273 Coq.Init.Logic <> eq_sym thm
+R7275:7281 iris.base_logic.lib.own <> inG_prf meth
+R7317:7331 iris.bi.internal_eq <> internal_eq_sym thm
+R7348:7367 iris.algebra.cmra <> cmra_transport_trans thm
+R7369:7386 Coq.Init.Logic <> eq_trans_sym_inv_r thm
+R7348:7367 iris.algebra.cmra <> cmra_transport_trans thm
+R7348:7367 iris.algebra.cmra <> cmra_transport_trans thm
+R7369:7386 Coq.Init.Logic <> eq_trans_sym_inv_r thm
+R7369:7386 Coq.Init.Logic <> eq_trans_sym_inv_r thm
+R7398:7413 iris.bi.internal_eq <> internal_eq_refl thm
+R7398:7413 iris.bi.internal_eq <> internal_eq_refl thm
+inst 7468:7473 <> own_ne
+binder 7475:7476 <> γ:54
+R7480:7491 iris.algebra.ofe <> NonExpansive syndef
+R7495:7497 iris.base_logic.lib.own <> own def
+R7506:7507 iris.base_logic.lib.own <> γ:54 var
+R7502:7502 iris.base_logic.lib.own <> global.A var
+R7499:7500 iris.base_logic.lib.own <> global.Σ var
+R7527:7532 iris.base_logic.lib.own <> own_eq def
+R7527:7532 iris.base_logic.lib.own <> own_eq def
+R7527:7532 iris.base_logic.lib.own <> own_eq def
+R7527:7532 iris.base_logic.lib.own <> own_eq def
+inst 7570:7579 <> own_proper
+binder 7581:7582 <> γ:55
+R7588:7593 Coq.Classes.Morphisms <> Proper class
+R7618:7620 iris.base_logic.lib.own <> own def
+R7629:7630 iris.base_logic.lib.own <> γ:55 var
+R7625:7625 iris.base_logic.lib.own <> global.A var
+R7622:7623 iris.base_logic.lib.own <> global.Σ var
+R7601:7605 Coq.Classes.Morphisms ProperNotations ::signature_scope:x_'==>'_x not
+R7596:7600 stdpp.base <> ::stdpp_scope:'(≡)' not
+R7606:7613 iris.bi.interface <> ::stdpp_scope:'(⊣⊢)' not
+R7636:7644 iris.algebra.ofe <> ne_proper thm
+prf 7656:7661 <> own_op
+binder 7663:7664 <> γ:56
+binder 7666:7667 <> a1:57
+binder 7669:7670 <> a2:58
+R7692:7699 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R7674:7676 iris.base_logic.lib.own <> own def
+R7684:7688 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R7682:7683 iris.base_logic.lib.own <> a1:57 var
+R7689:7690 iris.base_logic.lib.own <> a2:58 var
+R7678:7679 iris.base_logic.lib.own <> γ:56 var
+R7709:7713 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R7700:7702 iris.base_logic.lib.own <> own def
+R7707:7708 iris.base_logic.lib.own <> a1:57 var
+R7704:7705 iris.base_logic.lib.own <> γ:56 var
+R7714:7716 iris.base_logic.lib.own <> own def
+R7721:7722 iris.base_logic.lib.own <> a2:58 var
+R7718:7719 iris.base_logic.lib.own <> γ:56 var
+R7744:7749 iris.base_logic.lib.own <> own_eq def
+R7752:7758 iris.base_logic.lib.own <> own_def def
+R7761:7767 iris.base_logic.bi uPred ownM_op thm
+R7769:7785 iris.base_logic.lib.own <> iRes_singleton_op thm
+R7744:7749 iris.base_logic.lib.own <> own_eq def
+R7744:7749 iris.base_logic.lib.own <> own_eq def
+R7744:7749 iris.base_logic.lib.own <> own_eq def
+R7752:7758 iris.base_logic.lib.own <> own_def def
+R7752:7758 iris.base_logic.lib.own <> own_def def
+R7761:7767 iris.base_logic.bi uPred ownM_op thm
+R7761:7767 iris.base_logic.bi uPred ownM_op thm
+R7769:7785 iris.base_logic.lib.own <> iRes_singleton_op thm
+R7769:7785 iris.base_logic.lib.own <> iRes_singleton_op thm
+prf 7799:7806 <> own_mono
+binder 7808:7809 <> γ:59
+binder 7811:7812 <> a1:60
+binder 7814:7815 <> a2:61
+R7828:7832 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R7842:7846 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R7833:7835 iris.base_logic.lib.own <> own def
+R7840:7841 iris.base_logic.lib.own <> a1:60 var
+R7837:7838 iris.base_logic.lib.own <> γ:59 var
+R7847:7849 iris.base_logic.lib.own <> own def
+R7854:7855 iris.base_logic.lib.own <> a2:61 var
+R7851:7852 iris.base_logic.lib.own <> γ:59 var
+R7821:7825 iris.algebra.cmra <> ::stdpp_scope:x_'≼'_x not
+R7819:7820 iris.base_logic.lib.own <> a2:61 var
+R7826:7827 iris.base_logic.lib.own <> a1:60 var
+R7891:7896 iris.base_logic.lib.own <> own_op thm
+R7898:7907 iris.bi.derived_laws bi sep_elim_l thm
+R7891:7896 iris.base_logic.lib.own <> own_op thm
+R7891:7896 iris.base_logic.lib.own <> own_op thm
+R7898:7907 iris.bi.derived_laws bi sep_elim_l thm
+R7898:7907 iris.bi.derived_laws bi sep_elim_l thm
+inst 7932:7940 <> own_mono'
+binder 7942:7943 <> γ:62
+R7947:7952 Coq.Classes.Morphisms <> Proper class
+R7979:7981 iris.base_logic.lib.own <> own def
+R7990:7991 iris.base_logic.lib.own <> γ:62 var
+R7986:7986 iris.base_logic.lib.own <> global.A var
+R7983:7984 iris.base_logic.lib.own <> global.Σ var
+R7965:7969 Coq.Classes.Morphisms ProperNotations ::signature_scope:x_'==>'_x not
+R7955:7958 Coq.Program.Basics <> flip def
+R7960:7964 iris.algebra.cmra <> ::stdpp_scope:'(≼)' not
+R7970:7974 iris.bi.interface <> ::stdpp_scope:'(⊢)' not
+R8022:8029 iris.base_logic.lib.own <> own_mono thm
+R8022:8029 iris.base_logic.lib.own <> own_mono thm
+prf 8044:8052 <> own_valid
+binder 8054:8055 <> γ:63
+binder 8057:8057 <> a:64
+R8069:8073 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R8061:8063 iris.base_logic.lib.own <> own def
+R8068:8068 iris.base_logic.lib.own <> a:64 var
+R8065:8066 iris.base_logic.lib.own <> γ:63 var
+R8074:8077 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8078:8078 iris.base_logic.lib.own <> a:64 var
+R8100:8105 iris.base_logic.lib.own <> own_eq def
+R8108:8114 iris.base_logic.lib.own <> own_def def
+R8116:8125 iris.base_logic.bi uPred ownM_valid thm
+R8127:8147 iris.base_logic.lib.own <> iRes_singleton_validI thm
+R8100:8105 iris.base_logic.lib.own <> own_eq def
+R8100:8105 iris.base_logic.lib.own <> own_eq def
+R8100:8105 iris.base_logic.lib.own <> own_eq def
+R8108:8114 iris.base_logic.lib.own <> own_def def
+R8108:8114 iris.base_logic.lib.own <> own_def def
+R8116:8125 iris.base_logic.bi uPred ownM_valid thm
+R8116:8125 iris.base_logic.bi uPred ownM_valid thm
+R8127:8147 iris.base_logic.lib.own <> iRes_singleton_validI thm
+R8127:8147 iris.base_logic.lib.own <> iRes_singleton_validI thm
+prf 8161:8171 <> own_valid_2
+binder 8173:8174 <> γ:65
+binder 8176:8177 <> a1:66
+binder 8179:8180 <> a2:67
+R8193:8198 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8184:8186 iris.base_logic.lib.own <> own def
+R8191:8192 iris.base_logic.lib.own <> a1:66 var
+R8188:8189 iris.base_logic.lib.own <> γ:65 var
+R8208:8213 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8199:8201 iris.base_logic.lib.own <> own def
+R8206:8207 iris.base_logic.lib.own <> a2:67 var
+R8203:8204 iris.base_logic.lib.own <> γ:65 var
+R8214:8218 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8228:8228 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8221:8225 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R8219:8220 iris.base_logic.lib.own <> a1:66 var
+R8226:8227 iris.base_logic.lib.own <> a2:67 var
+R8244:8255 iris.bi.interface bi wand_intro_r thm
+R8244:8255 iris.bi.interface bi wand_intro_r thm
+R8270:8275 iris.base_logic.lib.own <> own_op thm
+R8277:8285 iris.base_logic.lib.own <> own_valid thm
+R8270:8275 iris.base_logic.lib.own <> own_op thm
+R8270:8275 iris.base_logic.lib.own <> own_op thm
+R8277:8285 iris.base_logic.lib.own <> own_valid thm
+R8277:8285 iris.base_logic.lib.own <> own_valid thm
+prf 8299:8309 <> own_valid_3
+binder 8311:8312 <> γ:68
+binder 8314:8315 <> a1:69
+binder 8317:8318 <> a2:70
+binder 8320:8321 <> a3:71
+R8334:8339 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8325:8327 iris.base_logic.lib.own <> own def
+R8332:8333 iris.base_logic.lib.own <> a1:69 var
+R8329:8330 iris.base_logic.lib.own <> γ:68 var
+R8349:8354 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8340:8342 iris.base_logic.lib.own <> own def
+R8347:8348 iris.base_logic.lib.own <> a2:70 var
+R8344:8345 iris.base_logic.lib.own <> γ:68 var
+R8364:8369 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R8355:8357 iris.base_logic.lib.own <> own def
+R8362:8363 iris.base_logic.lib.own <> a3:71 var
+R8359:8360 iris.base_logic.lib.own <> γ:68 var
+R8370:8374 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8391:8391 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8384:8388 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R8377:8381 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R8375:8376 iris.base_logic.lib.own <> a1:69 var
+R8382:8383 iris.base_logic.lib.own <> a2:70 var
+R8389:8390 iris.base_logic.lib.own <> a3:71 var
+R8412:8423 iris.bi.interface bi wand_intro_r thm
+R8412:8423 iris.bi.interface bi wand_intro_r thm
+R8412:8423 iris.bi.interface bi wand_intro_r thm
+R8439:8444 iris.base_logic.lib.own <> own_op thm
+R8446:8454 iris.base_logic.lib.own <> own_valid thm
+R8439:8444 iris.base_logic.lib.own <> own_op thm
+R8439:8444 iris.base_logic.lib.own <> own_op thm
+R8439:8444 iris.base_logic.lib.own <> own_op thm
+R8439:8444 iris.base_logic.lib.own <> own_op thm
+R8446:8454 iris.base_logic.lib.own <> own_valid thm
+R8446:8454 iris.base_logic.lib.own <> own_valid thm
+prf 8468:8478 <> own_valid_r
+binder 8480:8481 <> γ:72
+binder 8483:8483 <> a:73
+R8495:8499 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R8487:8489 iris.base_logic.lib.own <> own def
+R8494:8494 iris.base_logic.lib.own <> a:73 var
+R8491:8492 iris.base_logic.lib.own <> γ:72 var
+R8508:8512 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R8500:8502 iris.base_logic.lib.own <> own def
+R8507:8507 iris.base_logic.lib.own <> a:73 var
+R8504:8505 iris.base_logic.lib.own <> γ:72 var
+R8513:8516 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8517:8517 iris.base_logic.lib.own <> a:73 var
+R8534:8556 iris.bi.derived_laws bi persistent_entails_r thm
+R8534:8556 iris.bi.derived_laws bi persistent_entails_r thm
+R8565:8573 iris.base_logic.lib.own <> own_valid thm
+R8565:8573 iris.base_logic.lib.own <> own_valid thm
+prf 8587:8597 <> own_valid_l
+binder 8599:8600 <> γ:74
+binder 8602:8602 <> a:75
+R8614:8618 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R8606:8608 iris.base_logic.lib.own <> own def
+R8613:8613 iris.base_logic.lib.own <> a:75 var
+R8610:8611 iris.base_logic.lib.own <> γ:74 var
+R8624:8628 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R8619:8622 iris.base_logic.upred <> ::bi_scope:'✓'_x not
+R8623:8623 iris.base_logic.lib.own <> a:75 var
+R8629:8631 iris.base_logic.lib.own <> own def
+R8636:8636 iris.base_logic.lib.own <> a:75 var
+R8633:8634 iris.base_logic.lib.own <> γ:74 var
+R8657:8660 stdpp.base <> comm def
+R8663:8673 iris.base_logic.lib.own <> own_valid_r thm
+R8657:8660 stdpp.base <> comm def
+R8657:8660 stdpp.base <> comm def
+R8663:8673 iris.base_logic.lib.own <> own_valid_r thm
+R8663:8673 iris.base_logic.lib.own <> own_valid_r thm
+inst 8698:8709 <> own_timeless
+binder 8711:8712 <> γ:76
+binder 8714:8714 <> a:77
+R8728:8732 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R8733:8740 iris.bi.derived_connectives <> Timeless class
+R8743:8745 iris.base_logic.lib.own <> own def
+R8750:8750 iris.base_logic.lib.own <> a:77 var
+R8747:8748 iris.base_logic.lib.own <> γ:76 var
+R8718:8725 iris.algebra.ofe <> Discrete class
+R8727:8727 iris.base_logic.lib.own <> a:77 var
+R8770:8775 iris.base_logic.lib.own <> own_eq def
+R8778:8784 iris.base_logic.lib.own <> own_def def
+R8770:8775 iris.base_logic.lib.own <> own_eq def
+R8770:8775 iris.base_logic.lib.own <> own_eq def
+R8770:8775 iris.base_logic.lib.own <> own_eq def
+R8778:8784 iris.base_logic.lib.own <> own_def def
+R8778:8784 iris.base_logic.lib.own <> own_def def
+inst 8817:8835 <> own_core_persistent
+binder 8837:8838 <> γ:78
+binder 8840:8840 <> a:79
+R8852:8856 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R8857:8866 iris.bi.derived_connectives <> Persistent class
+R8869:8871 iris.base_logic.lib.own <> own def
+R8876:8876 iris.base_logic.lib.own <> a:79 var
+R8873:8874 iris.base_logic.lib.own <> γ:78 var
+R8844:8849 iris.algebra.cmra <> CoreId class
+R8851:8851 iris.base_logic.lib.own <> a:79 var
+R8896:8901 iris.base_logic.lib.own <> own_eq def
+R8904:8910 iris.base_logic.lib.own <> own_def def
+R8896:8901 iris.base_logic.lib.own <> own_eq def
+R8896:8901 iris.base_logic.lib.own <> own_eq def
+R8896:8901 iris.base_logic.lib.own <> own_eq def
+R8904:8910 iris.base_logic.lib.own <> own_def def
+R8904:8910 iris.base_logic.lib.own <> own_def def
+prf 8934:8942 <> later_own
+binder 8944:8945 <> γ:80
+binder 8947:8947 <> a:81
+R8963:8968 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R8951:8954 iris.bi.interface <> ::bi_scope:'▷'_x not
+R8955:8957 iris.base_logic.lib.own <> own def
+R8962:8962 iris.base_logic.lib.own <> a:81 var
+R8959:8960 iris.base_logic.lib.own <> γ:80 var
+R8969:8972 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R8973:8976 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R8978:8979 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 8977:8977 <> b:82
+R8988:8992 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R8980:8982 iris.base_logic.lib.own <> own def
+R8987:8987 iris.base_logic.lib.own <> b:82 var
+R8984:8985 iris.base_logic.lib.own <> γ:80 var
+R8993:8997 iris.bi.interface <> ::bi_scope:'▷'_x not
+R9005:9005 iris.bi.interface <> ::bi_scope:'▷'_x not
+R8999:9003 iris.bi.internal_eq <> ::bi_scope:x_'≡'_x not
+R8998:8998 iris.base_logic.lib.own <> a:81 var
+R9004:9004 iris.base_logic.lib.own <> b:82 var
+R9025:9030 iris.base_logic.lib.own <> own_eq def
+R9033:9039 iris.base_logic.lib.own <> own_def def
+R9041:9050 iris.base_logic.bi uPred later_ownM thm
+R9025:9030 iris.base_logic.lib.own <> own_eq def
+R9025:9030 iris.base_logic.lib.own <> own_eq def
+R9033:9039 iris.base_logic.lib.own <> own_def def
+R9033:9039 iris.base_logic.lib.own <> own_def def
+R9041:9050 iris.base_logic.bi uPred later_ownM thm
+R9041:9050 iris.base_logic.bi uPred later_ownM thm
+R9059:9068 iris.bi.interface bi exist_elim thm
+R9059:9068 iris.bi.interface bi exist_elim thm
+R9085:9096 iris.algebra.ofe <> NonExpansive syndef
+R9099:9101 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R9115:9116 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R9106:9111 iris.base_logic.lib.iprop iProp_solution iResUR def
+R9113:9114 iris.base_logic.lib.own <> global.Σ var
+binder 9102:9102 <> r:83
+R9129:9132 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R9117:9117 iris.base_logic.lib.own <> r:83 var
+R9120:9125 iris.base_logic.lib.own <> inG_id meth
+R9127:9127 iris.base_logic.lib.own <> global.i var
+R9085:9096 iris.algebra.ofe <> NonExpansive syndef
+R9099:9101 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R9115:9116 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R9106:9111 iris.base_logic.lib.iprop iProp_solution iResUR def
+R9113:9114 iris.base_logic.lib.own <> global.Σ var
+binder 9102:9102 <> r:84
+R9129:9132 stdpp.base <> ::stdpp_scope:x_'!!'_x not
+R9117:9117 iris.base_logic.lib.own <> r:84 var
+R9120:9125 iris.base_logic.lib.own <> inG_id meth
+R9127:9127 iris.base_logic.lib.own <> global.i var
+R9190:9195 iris.base_logic.lib.own <> inG_id meth
+R9197:9197 iris.base_logic.lib.own <> global.i var
+R9190:9195 iris.base_logic.lib.own <> inG_id meth
+R9197:9197 iris.base_logic.lib.own <> global.i var
+R9214:9228 iris.bi.internal_eq <> internal_eq_sym thm
+R9230:9261 iris.base_logic.lib.own <> later_internal_eq_iRes_singleton thm
+R9214:9228 iris.bi.internal_eq <> internal_eq_sym thm
+R9214:9228 iris.bi.internal_eq <> internal_eq_sym thm
+R9230:9261 iris.base_logic.lib.own <> later_internal_eq_iRes_singleton thm
+R9230:9261 iris.base_logic.lib.own <> later_internal_eq_iRes_singleton thm
+R9275:9288 iris.bi.derived_laws_later bi except_0_intro thm
+R9291:9300 iris.base_logic.upred <> uPred_ownM def
+R9307:9318 iris.bi.derived_laws_later bi except_0_and thm
+R9275:9288 iris.bi.derived_laws_later bi except_0_intro thm
+R9291:9300 iris.base_logic.upred <> uPred_ownM def
+R9275:9288 iris.bi.derived_laws_later bi except_0_intro thm
+R9291:9300 iris.base_logic.upred <> uPred_ownM def
+R9307:9318 iris.bi.derived_laws_later bi except_0_and thm
+R9307:9318 iris.bi.derived_laws_later bi except_0_and thm
+R9340:9350 iris.bi.derived_laws bi and_exist_l thm
+R9340:9350 iris.bi.derived_laws bi and_exist_l thm
+R9340:9350 iris.bi.derived_laws bi and_exist_l thm
+R9374:9384 iris.bi.derived_laws bi and_exist_l thm
+R9374:9384 iris.bi.derived_laws bi and_exist_l thm
+R9374:9384 iris.bi.derived_laws bi and_exist_l thm
+R9393:9402 iris.bi.interface bi exist_elim thm
+R9393:9402 iris.bi.interface bi exist_elim thm
+R9420:9424 stdpp.base <> assoc def
+R9420:9424 stdpp.base <> assoc def
+R9420:9424 stdpp.base <> assoc def
+R9433:9442 iris.bi.derived_laws bi and_mono_l thm
+R9433:9442 iris.bi.derived_laws bi and_mono_l thm
+R9463:9471 iris.base_logic.derived uPred ownM_mono inst
+R9475:9489 iris.algebra.cmra <> cmra_included_l thm
+R9463:9471 iris.base_logic.derived uPred ownM_mono inst
+R9475:9489 iris.algebra.cmra <> cmra_included_l thm
+R9509:9528 iris.bi.internal_eq <> internal_eq_rewrite' thm
+R9534:9543 iris.base_logic.upred <> uPred_ownM def
+R9556:9565 iris.bi.interface bi and_elim_r thm
+R9509:9528 iris.bi.internal_eq <> internal_eq_rewrite' thm
+R9534:9543 iris.base_logic.upred <> uPred_ownM def
+R9556:9565 iris.bi.interface bi and_elim_r thm
+R9578:9587 iris.bi.interface bi and_elim_l thm
+R9578:9587 iris.bi.interface bi and_elim_l thm
+prf 9782:9801 <> own_alloc_strong_dep
+R9813:9817 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9818:9818 iris.base_logic.lib.own <> global.A var
+R9808:9812 iris.base_logic.lib.iprop <> gname def
+binder 9804:9804 <> f:85
+R9831:9835 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9826:9830 iris.base_logic.lib.iprop <> gname def
+binder 9822:9822 <> P:86
+R9861:9867 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9868:9868 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9896:9903 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9904:9907 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R9908:9912 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R9913:9916 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R9919:9920 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 9917:9918 <> γ:87
+R9931:9935 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R9921:9923 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9928:9930 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R9924:9924 iris.base_logic.lib.own <> P:86 var
+R9926:9927 iris.base_logic.lib.own <> γ:87 var
+R9936:9938 iris.base_logic.lib.own <> own def
+R9944:9944 iris.base_logic.lib.own <> f:85 var
+R9946:9947 iris.base_logic.lib.own <> γ:87 var
+R9940:9941 iris.base_logic.lib.own <> γ:87 var
+R9869:9872 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R9875:9876 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 9873:9874 <> γ:88
+R9881:9885 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R9886:9890 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R9895:9895 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R9891:9891 iris.base_logic.lib.own <> f:85 var
+R9893:9894 iris.base_logic.lib.own <> γ:88 var
+R9877:9877 iris.base_logic.lib.own <> P:86 var
+R9879:9880 iris.base_logic.lib.own <> γ:88 var
+R9846:9858 stdpp.sets <> pred_infinite def
+R9860:9860 iris.base_logic.lib.own <> P:86 var
+R9989:9997 iris.bi.updates <> bupd_mono thm
+R10000:10003 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R10005:10006 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 10004:10004 <> m:89
+R10058:10062 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R10007:10009 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10055:10057 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10010:10013 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R10016:10017 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 10014:10015 <> γ:90
+R10022:10026 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R10020:10021 iris.base_logic.lib.own <> γ:90 var
+R10028:10030 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10027:10027 iris.base_logic.lib.own <> m:89 var
+R10031:10044 iris.base_logic.lib.own <> iRes_singleton def
+R10052:10053 iris.base_logic.lib.own <> γ:90 var
+R10046:10047 iris.base_logic.lib.own <> γ:90 var
+R10063:10072 iris.base_logic.upred <> uPred_ownM def
+R10074:10074 iris.base_logic.lib.own <> m:89 var
+R9989:9997 iris.bi.updates <> bupd_mono thm
+R10000:10003 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R10005:10006 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 10004:10004 <> m:91
+R10058:10062 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R10007:10009 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10055:10057 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10010:10013 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R10016:10017 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 10014:10015 <> γ:92
+R10022:10026 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R10020:10021 iris.base_logic.lib.own <> γ:92 var
+R10028:10030 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10027:10027 iris.base_logic.lib.own <> m:91 var
+R10031:10044 iris.base_logic.lib.own <> iRes_singleton def
+R10052:10053 iris.base_logic.lib.own <> γ:92 var
+R10046:10047 iris.base_logic.lib.own <> γ:92 var
+R10063:10072 iris.base_logic.upred <> uPred_ownM def
+R10074:10074 iris.base_logic.lib.own <> m:91 var
+R9989:9997 iris.bi.updates <> bupd_mono thm
+R10000:10003 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R10005:10006 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 10004:10004 <> m:93
+R10058:10062 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R10007:10009 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10055:10057 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10010:10013 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R10016:10017 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 10014:10015 <> γ:94
+R10022:10026 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R10020:10021 iris.base_logic.lib.own <> γ:94 var
+R10028:10030 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10027:10027 iris.base_logic.lib.own <> m:93 var
+R10031:10044 iris.base_logic.lib.own <> iRes_singleton def
+R10052:10053 iris.base_logic.lib.own <> γ:94 var
+R10046:10047 iris.base_logic.lib.own <> γ:94 var
+R10063:10072 iris.base_logic.upred <> uPred_ownM def
+R10074:10074 iris.base_logic.lib.own <> m:93 var
+R10094:10105 iris.bi.interface <> bi_emp_valid def
+R10108:10116 iris.base_logic.bi uPred ownM_unit thm
+R10118:10120 iris.bi.interface <> ::bi_scope:'emp' not
+R10094:10105 iris.bi.interface <> bi_emp_valid def
+R10094:10105 iris.bi.interface <> bi_emp_valid def
+R10108:10116 iris.base_logic.bi uPred ownM_unit thm
+R10118:10120 iris.bi.interface <> ::bi_scope:'emp' not
+R10108:10116 iris.base_logic.bi uPred ownM_unit thm
+R10118:10120 iris.bi.interface <> ::bi_scope:'emp' not
+R10134:10150 iris.base_logic.bi uPred bupd_ownM_updateP thm
+R10154:10189 iris.algebra.functions <> discrete_fun_singleton_updateP_empty thm
+R10194:10196 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10198:10199 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10197:10197 <> m:95
+R10200:10203 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R10206:10213 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 10204:10205 <> γ:96
+R10272:10276 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R10215:10217 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10214:10214 iris.base_logic.lib.own <> m:95 var
+R10218:10220 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10223:10226 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10269:10271 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10221:10222 iris.base_logic.lib.own <> γ:96 var
+R10227:10236 iris.base_logic.lib.own <> inG_unfold def
+R10239:10252 iris.algebra.cmra <> cmra_transport def
+R10265:10266 iris.base_logic.lib.own <> γ:96 var
+R10254:10260 iris.base_logic.lib.own <> inG_prf meth
+R10279:10280 iris.base_logic.lib.own <> γ:96 var
+R10134:10150 iris.base_logic.bi uPred bupd_ownM_updateP thm
+R10154:10189 iris.algebra.functions <> discrete_fun_singleton_updateP_empty thm
+R10194:10196 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10198:10199 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10197:10197 <> m:97
+R10200:10203 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R10206:10213 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 10204:10205 <> γ:98
+R10272:10276 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R10215:10217 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10214:10214 iris.base_logic.lib.own <> m:97 var
+R10218:10220 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10223:10226 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10269:10271 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R10221:10222 iris.base_logic.lib.own <> γ:98 var
+R10227:10236 iris.base_logic.lib.own <> inG_unfold def
+R10239:10252 iris.algebra.cmra <> cmra_transport def
+R10265:10266 iris.base_logic.lib.own <> γ:98 var
+R10254:10260 iris.base_logic.lib.own <> inG_prf meth
+R10279:10280 iris.base_logic.lib.own <> γ:98 var
+R10319:10342 iris.algebra.gmap <> alloc_updateP_strong_dep thm
+R10351:10353 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10356:10363 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10354:10355 <> γ:99
+R10364:10373 iris.base_logic.lib.own <> inG_unfold def
+R10376:10389 iris.algebra.cmra <> cmra_transport def
+R10402:10403 iris.base_logic.lib.own <> γ:99 var
+R10391:10397 iris.base_logic.lib.own <> inG_prf meth
+R10319:10342 iris.algebra.gmap <> alloc_updateP_strong_dep thm
+R10351:10353 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10356:10363 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10354:10355 <> γ:100
+R10364:10373 iris.base_logic.lib.own <> inG_unfold def
+R10376:10389 iris.algebra.cmra <> cmra_transport def
+R10402:10403 iris.base_logic.lib.own <> γ:100 var
+R10391:10397 iris.base_logic.lib.own <> inG_prf meth
+R10466:10484 iris.algebra.cmra <> cmra_morphism_valid thm
+R10486:10495 iris.base_logic.lib.own <> inG_unfold def
+R10499:10518 iris.algebra.cmra <> cmra_transport_valid thm
+R10466:10484 iris.algebra.cmra <> cmra_morphism_valid thm
+R10486:10495 iris.base_logic.lib.own <> inG_unfold def
+R10499:10518 iris.algebra.cmra <> cmra_transport_valid thm
+R10535:10544 iris.bi.interface bi exist_elim thm
+R10556:10566 iris.bi.derived_laws bi pure_elim_l thm
+R10535:10544 iris.bi.interface bi exist_elim thm
+R10556:10566 iris.bi.derived_laws bi pure_elim_l thm
+R10604:10609 iris.base_logic.lib.own <> own_eq def
+R10612:10618 iris.base_logic.lib.own <> own_def def
+R10622:10632 iris.bi.interface bi exist_intro thm
+R10638:10646 iris.bi.derived_laws bi pure_True thm
+R10651:10657 stdpp.base <> left_id def
+R10604:10609 iris.base_logic.lib.own <> own_eq def
+R10604:10609 iris.base_logic.lib.own <> own_eq def
+R10604:10609 iris.base_logic.lib.own <> own_eq def
+R10612:10618 iris.base_logic.lib.own <> own_def def
+R10612:10618 iris.base_logic.lib.own <> own_def def
+R10622:10632 iris.bi.interface bi exist_intro thm
+R10622:10632 iris.bi.interface bi exist_intro thm
+R10638:10646 iris.bi.derived_laws bi pure_True thm
+R10638:10646 iris.bi.derived_laws bi pure_True thm
+R10651:10657 stdpp.base <> left_id def
+R10651:10657 stdpp.base <> left_id def
+prf 10671:10692 <> own_alloc_cofinite_dep
+R10704:10708 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10709:10709 iris.base_logic.lib.own <> global.A var
+R10699:10703 iris.base_logic.lib.iprop <> gname def
+binder 10695:10695 <> f:101
+R10717:10720 stdpp.gmap <> gset def
+R10722:10726 iris.base_logic.lib.iprop <> gname def
+binder 10713:10713 <> G:102
+R10733:10733 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10765:10770 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10771:10774 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R10775:10779 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R10780:10783 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R10786:10787 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 10784:10785 <> γ:103
+R10802:10806 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R10788:10790 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10799:10801 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R10793:10797 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R10791:10792 iris.base_logic.lib.own <> γ:103 var
+R10798:10798 iris.base_logic.lib.own <> G:102 var
+R10807:10809 iris.base_logic.lib.own <> own def
+R10815:10815 iris.base_logic.lib.own <> f:101 var
+R10817:10818 iris.base_logic.lib.own <> γ:103 var
+R10811:10812 iris.base_logic.lib.own <> γ:103 var
+R10734:10737 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R10740:10741 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 10738:10739 <> γ:104
+R10750:10754 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R10755:10759 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R10764:10764 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R10760:10760 iris.base_logic.lib.own <> f:101 var
+R10762:10763 iris.base_logic.lib.own <> γ:104 var
+R10744:10748 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R10742:10743 iris.base_logic.lib.own <> γ:104 var
+R10749:10749 iris.base_logic.lib.own <> G:102 var
+R10851:10870 iris.base_logic.lib.own <> own_alloc_strong_dep thm
+R10875:10877 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10880:10881 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10878:10879 <> γ:105
+R10884:10888 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R10882:10883 iris.base_logic.lib.own <> γ:105 var
+R10851:10870 iris.base_logic.lib.own <> own_alloc_strong_dep thm
+R10875:10877 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R10880:10881 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 10878:10879 <> γ:106
+R10884:10888 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R10882:10883 iris.base_logic.lib.own <> γ:106 var
+R10908:10924 stdpp.fin_sets <> pred_infinite_set thm
+R10930:10933 stdpp.gmap <> gset def
+R10935:10939 iris.base_logic.lib.iprop <> gname def
+R10908:10924 stdpp.fin_sets <> pred_infinite_set thm
+R10930:10933 stdpp.gmap <> gset def
+R10935:10939 iris.base_logic.lib.iprop <> gname def
+R10967:10971 stdpp.base <> fresh def
+R10975:10979 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R10967:10971 stdpp.base <> fresh def
+R10975:10979 stdpp.base <> ::stdpp_scope:x_'∪'_x not
+R11004:11020 stdpp.sets <> not_elem_of_union thm
+R11023:11030 stdpp.fin_sets <> is_fresh thm
+R11004:11020 stdpp.sets <> not_elem_of_union thm
+R11023:11030 stdpp.fin_sets <> is_fresh thm
+prf 11044:11056 <> own_alloc_dep
+R11068:11072 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11073:11073 iris.base_logic.lib.own <> global.A var
+R11063:11067 iris.base_logic.lib.iprop <> gname def
+binder 11059:11059 <> f:107
+R11080:11080 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11099:11104 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11105:11108 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R11109:11113 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R11114:11117 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11120:11121 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11118:11119 <> γ:108
+R11122:11124 iris.base_logic.lib.own <> own def
+R11130:11130 iris.base_logic.lib.own <> f:107 var
+R11132:11133 iris.base_logic.lib.own <> γ:108 var
+R11126:11127 iris.base_logic.lib.own <> γ:108 var
+R11081:11084 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R11087:11088 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+binder 11085:11086 <> γ:109
+R11089:11093 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R11098:11098 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R11094:11094 iris.base_logic.lib.own <> f:107 var
+R11096:11097 iris.base_logic.lib.own <> γ:109 var
+R11166:11177 iris.bi.interface <> bi_emp_valid def
+R11180:11201 iris.base_logic.lib.own <> own_alloc_cofinite_dep thm
+R11205:11207 stdpp.base <> ::stdpp_scope:'∅' not
+R11166:11177 iris.bi.interface <> bi_emp_valid def
+R11166:11177 iris.bi.interface <> bi_emp_valid def
+R11180:11201 iris.base_logic.lib.own <> own_alloc_cofinite_dep thm
+R11205:11207 stdpp.base <> ::stdpp_scope:'∅' not
+R11180:11201 iris.base_logic.lib.own <> own_alloc_cofinite_dep thm
+R11205:11207 stdpp.base <> ::stdpp_scope:'∅' not
+R11226:11234 iris.bi.updates <> bupd_mono thm
+R11237:11246 iris.bi.derived_laws bi exist_mono thm
+R11226:11234 iris.bi.updates <> bupd_mono thm
+R11237:11246 iris.bi.derived_laws bi exist_mono thm
+R11259:11268 iris.bi.derived_laws bi sep_elim_r thm
+R11259:11268 iris.bi.derived_laws bi sep_elim_r thm
+prf 11283:11298 <> own_alloc_strong
+binder 11300:11300 <> a:110
+R11312:11316 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11307:11311 iris.base_logic.lib.iprop <> gname def
+binder 11303:11303 <> P:111
+R11342:11348 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11354:11358 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11359:11362 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R11363:11367 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R11368:11371 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11374:11375 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11372:11373 <> γ:112
+R11386:11390 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R11376:11378 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11383:11385 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11379:11379 iris.base_logic.lib.own <> P:111 var
+R11381:11382 iris.base_logic.lib.own <> γ:112 var
+R11391:11393 iris.base_logic.lib.own <> own def
+R11398:11398 iris.base_logic.lib.own <> a:110 var
+R11395:11396 iris.base_logic.lib.own <> γ:112 var
+R11349:11352 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R11353:11353 iris.base_logic.lib.own <> a:110 var
+R11327:11339 stdpp.sets <> pred_infinite def
+R11341:11341 iris.base_logic.lib.own <> P:111 var
+R11430:11449 iris.base_logic.lib.own <> own_alloc_strong_dep thm
+R11452:11454 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11456:11457 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11430:11449 iris.base_logic.lib.own <> own_alloc_strong_dep thm
+R11452:11454 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11456:11457 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+prf 11481:11498 <> own_alloc_cofinite
+binder 11500:11500 <> a:113
+R11507:11510 stdpp.gmap <> gset def
+R11512:11516 iris.base_logic.lib.iprop <> gname def
+binder 11503:11503 <> G:114
+R11528:11532 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11533:11536 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R11537:11541 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R11542:11545 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11548:11549 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11546:11547 <> γ:115
+R11564:11568 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R11550:11552 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11561:11563 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11555:11559 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R11553:11554 iris.base_logic.lib.own <> γ:115 var
+R11560:11560 iris.base_logic.lib.own <> G:114 var
+R11569:11571 iris.base_logic.lib.own <> own def
+R11576:11576 iris.base_logic.lib.own <> a:113 var
+R11573:11574 iris.base_logic.lib.own <> γ:115 var
+R11523:11526 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R11527:11527 iris.base_logic.lib.own <> a:113 var
+R11605:11626 iris.base_logic.lib.own <> own_alloc_cofinite_dep thm
+R11629:11631 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11633:11634 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11605:11626 iris.base_logic.lib.own <> own_alloc_cofinite_dep thm
+R11629:11631 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11633:11634 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+prf 11658:11666 <> own_alloc
+binder 11668:11668 <> a:116
+R11677:11681 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11682:11685 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R11686:11690 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R11691:11694 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11697:11698 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11695:11696 <> γ:117
+R11699:11701 iris.base_logic.lib.own <> own def
+R11706:11706 iris.base_logic.lib.own <> a:116 var
+R11703:11704 iris.base_logic.lib.own <> γ:117 var
+R11672:11675 iris.algebra.cmra <> ::stdpp_scope:'✓'_x not
+R11676:11676 iris.base_logic.lib.own <> a:116 var
+R11735:11747 iris.base_logic.lib.own <> own_alloc_dep thm
+R11750:11752 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11754:11755 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11735:11747 iris.base_logic.lib.own <> own_alloc_dep thm
+R11750:11752 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R11754:11755 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+prf 11815:11825 <> own_updateP
+binder 11827:11827 <> P:118
+binder 11829:11830 <> γ:119
+binder 11832:11832 <> a:120
+R11844:11848 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R11857:11863 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R11849:11851 iris.base_logic.lib.own <> own def
+R11856:11856 iris.base_logic.lib.own <> a:120 var
+R11853:11854 iris.base_logic.lib.own <> γ:119 var
+R11864:11867 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11870:11871 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11868:11869 <> a':121
+R11882:11886 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R11872:11874 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11879:11881 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11875:11875 iris.base_logic.lib.own <> P:118 var
+R11877:11878 iris.base_logic.lib.own <> a':121 var
+R11887:11889 iris.base_logic.lib.own <> own def
+R11894:11895 iris.base_logic.lib.own <> a':121 var
+R11891:11892 iris.base_logic.lib.own <> γ:119 var
+R11837:11842 iris.algebra.updates <> :::x_'~~>:'_x not
+R11836:11836 iris.base_logic.lib.own <> a:120 var
+R11843:11843 iris.base_logic.lib.own <> P:118 var
+R11929:11934 iris.base_logic.lib.own <> own_eq def
+R11929:11934 iris.base_logic.lib.own <> own_eq def
+R11929:11934 iris.base_logic.lib.own <> own_eq def
+R11929:11934 iris.base_logic.lib.own <> own_eq def
+R11949:11957 iris.bi.updates <> bupd_mono thm
+R11960:11963 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11965:11970 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11964:11964 <> m:122
+R12020:12024 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R11971:11974 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R12016:12019 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11975:11978 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R11981:11982 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 11979:11980 <> a':123
+R12007:12011 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R11984:11986 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11983:11983 iris.base_logic.lib.own <> m:122 var
+R11987:12000 iris.base_logic.lib.own <> iRes_singleton def
+R12005:12006 iris.base_logic.lib.own <> a':123 var
+R12014:12015 iris.base_logic.lib.own <> a':123 var
+R12025:12034 iris.base_logic.upred <> uPred_ownM def
+R12036:12036 iris.base_logic.lib.own <> m:122 var
+R11949:11957 iris.bi.updates <> bupd_mono thm
+R11960:11963 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11965:11970 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11964:11964 <> m:124
+R12020:12024 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R11971:11974 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R12016:12019 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11975:11978 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R11981:11982 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 11979:11980 <> a':125
+R12007:12011 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R11984:11986 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11983:11983 iris.base_logic.lib.own <> m:124 var
+R11987:12000 iris.base_logic.lib.own <> iRes_singleton def
+R12005:12006 iris.base_logic.lib.own <> a':125 var
+R12014:12015 iris.base_logic.lib.own <> a':125 var
+R12025:12034 iris.base_logic.upred <> uPred_ownM def
+R12036:12036 iris.base_logic.lib.own <> m:124 var
+R11949:11957 iris.bi.updates <> bupd_mono thm
+R11960:11963 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R11965:11970 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 11964:11964 <> m:126
+R12020:12024 iris.bi.interface <> ::bi_scope:x_'∧'_x not
+R11971:11974 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R12016:12019 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R11975:11978 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R11981:11982 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 11979:11980 <> a':127
+R12007:12011 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R11984:11986 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11983:11983 iris.base_logic.lib.own <> m:126 var
+R11987:12000 iris.base_logic.lib.own <> iRes_singleton def
+R12005:12006 iris.base_logic.lib.own <> a':127 var
+R12014:12015 iris.base_logic.lib.own <> a':127 var
+R12025:12034 iris.base_logic.upred <> uPred_ownM def
+R12036:12036 iris.base_logic.lib.own <> m:126 var
+R12053:12069 iris.base_logic.bi uPred bupd_ownM_updateP thm
+R12073:12102 iris.algebra.functions <> discrete_fun_singleton_updateP thm
+R12107:12109 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R12111:12112 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 12110:12110 <> m:128
+R12113:12116 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12118:12125 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12117:12117 <> x:129
+R12143:12147 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12127:12129 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12126:12126 iris.base_logic.lib.own <> m:128 var
+R12130:12132 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12135:12138 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12140:12142 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12139:12139 iris.base_logic.lib.own <> x:129 var
+R12148:12151 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12154:12161 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12152:12153 <> x':130
+R12179:12183 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12163:12165 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12162:12162 iris.base_logic.lib.own <> x:129 var
+R12166:12175 iris.base_logic.lib.own <> inG_unfold def
+R12177:12178 iris.base_logic.lib.own <> x':130 var
+R12184:12187 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12190:12197 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12188:12189 <> a':131
+R12228:12232 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12200:12202 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12198:12199 iris.base_logic.lib.own <> x':130 var
+R12203:12216 iris.algebra.cmra <> cmra_transport def
+R12226:12227 iris.base_logic.lib.own <> a':131 var
+R12218:12224 iris.base_logic.lib.own <> inG_prf meth
+R12235:12236 iris.base_logic.lib.own <> a':131 var
+R12053:12069 iris.base_logic.bi uPred bupd_ownM_updateP thm
+R12073:12102 iris.algebra.functions <> discrete_fun_singleton_updateP thm
+R12107:12109 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R12111:12112 Coq.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 12110:12110 <> m:132
+R12113:12116 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12118:12125 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12117:12117 <> x:133
+R12143:12147 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12127:12129 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12126:12126 iris.base_logic.lib.own <> m:132 var
+R12130:12132 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12135:12138 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12140:12142 stdpp.base <> ::stdpp_scope:'{['_x_':='_x_']}' not
+R12139:12139 iris.base_logic.lib.own <> x:133 var
+R12148:12151 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12154:12161 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12152:12153 <> x':134
+R12179:12183 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12163:12165 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12162:12162 iris.base_logic.lib.own <> x:133 var
+R12166:12175 iris.base_logic.lib.own <> inG_unfold def
+R12177:12178 iris.base_logic.lib.own <> x':134 var
+R12184:12187 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R12190:12197 Coq.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 12188:12189 <> a':135
+R12228:12232 Coq.Unicode.Utf8_core <> ::type_scope:x_'∧'_x not
+R12200:12202 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12198:12199 iris.base_logic.lib.own <> x':134 var
+R12203:12216 iris.algebra.cmra <> cmra_transport def
+R12226:12227 iris.base_logic.lib.own <> a':135 var
+R12218:12224 iris.base_logic.lib.own <> inG_prf meth
+R12235:12236 iris.base_logic.lib.own <> a':135 var
+R12268:12285 iris.algebra.gmap <> singleton_updateP' thm
+R12289:12305 iris.algebra.updates <> iso_cmra_updateP' thm
+R12307:12314 iris.base_logic.lib.own <> inG_fold def
+R12268:12285 iris.algebra.gmap <> singleton_updateP' thm
+R12289:12305 iris.algebra.updates <> iso_cmra_updateP' thm
+R12307:12314 iris.base_logic.lib.own <> inG_fold def
+R12330:12344 iris.base_logic.lib.own <> inG_unfold_fold thm
+R12330:12344 iris.base_logic.lib.own <> inG_unfold_fold thm
+R12362:12377 iris.algebra.cmra <> cmra_morphism_op meth
+R12362:12377 iris.algebra.cmra <> cmra_morphism_op meth
+R12397:12413 iris.base_logic.lib.own <> inG_unfold_validN thm
+R12397:12413 iris.base_logic.lib.own <> inG_unfold_validN thm
+R12431:12453 iris.algebra.updates <> cmra_transport_updateP' thm
+R12431:12453 iris.algebra.updates <> cmra_transport_updateP' thm
+R12466:12475 iris.bi.interface bi exist_elim thm
+R12488:12498 iris.bi.derived_laws bi pure_elim_l thm
+R12466:12475 iris.bi.interface bi exist_elim thm
+R12488:12498 iris.bi.derived_laws bi pure_elim_l thm
+R12531:12541 iris.bi.interface bi exist_intro thm
+R12531:12541 iris.bi.interface bi exist_intro thm
+R12531:12541 iris.bi.interface bi exist_intro thm
+R12557:12574 iris.bi.derived_laws bi persistent_and_sep thm
+R12557:12574 iris.bi.derived_laws bi persistent_and_sep thm
+R12557:12574 iris.bi.derived_laws bi persistent_and_sep thm
+R12590:12598 iris.bi.interface bi and_intro thm
+R12608:12617 iris.bi.interface bi pure_intro thm
+R12590:12598 iris.bi.interface bi and_intro thm
+R12608:12617 iris.bi.interface bi pure_intro thm
+prf 12634:12643 <> own_update
+binder 12645:12646 <> γ:136
+binder 12648:12648 <> a:137
+binder 12650:12651 <> a':138
+R12663:12667 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R12676:12682 iris.bi.updates <> ::stdpp_scope:x_'==∗'_x not
+R12668:12670 iris.base_logic.lib.own <> own def
+R12675:12675 iris.base_logic.lib.own <> a:137 var
+R12672:12673 iris.base_logic.lib.own <> γ:136 var
+R12683:12685 iris.base_logic.lib.own <> own def
+R12690:12691 iris.base_logic.lib.own <> a':138 var
+R12687:12688 iris.base_logic.lib.own <> γ:136 var
+R12656:12660 iris.algebra.updates <> :::x_'~~>'_x not
+R12655:12655 iris.base_logic.lib.own <> a:137 var
+R12661:12662 iris.base_logic.lib.own <> a':138 var
+R12720:12730 iris.base_logic.lib.own <> own_updateP thm
+R12732:12732 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12735:12738 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12756:12774 iris.algebra.updates <> cmra_update_updateP thm
+R12720:12730 iris.base_logic.lib.own <> own_updateP thm
+R12732:12732 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12735:12738 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12720:12730 iris.base_logic.lib.own <> own_updateP thm
+R12732:12732 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12735:12738 stdpp.base <> ::stdpp_scope:'('_x_'=.)' not
+R12756:12774 iris.algebra.updates <> cmra_update_updateP thm
+R12785:12793 iris.bi.updates <> bupd_mono thm
+R12796:12805 iris.bi.interface bi exist_elim thm
+R12785:12793 iris.bi.updates <> bupd_mono thm
+R12796:12805 iris.bi.interface bi exist_elim thm
+R12822:12828 iris.bi.derived_laws bi sep_and thm
+R12822:12828 iris.bi.derived_laws bi sep_and thm
+R12822:12828 iris.bi.derived_laws bi sep_and thm
+R12837:12847 iris.bi.derived_laws bi pure_elim_l thm
+R12837:12847 iris.bi.derived_laws bi pure_elim_l thm
+prf 12869:12880 <> own_update_2
+binder 12882:12883 <> γ:139
+binder 12885:12886 <> a1:140
+binder 12888:12889 <> a2:141
+binder 12891:12892 <> a':142
+R12914:12918 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R12928:12933 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R12919:12921 iris.base_logic.lib.own <> own def
+R12926:12927 iris.base_logic.lib.own <> a1:140 var
+R12923:12924 iris.base_logic.lib.own <> γ:139 var
+R12943:12949 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R12934:12936 iris.base_logic.lib.own <> own def
+R12941:12942 iris.base_logic.lib.own <> a2:141 var
+R12938:12939 iris.base_logic.lib.own <> γ:139 var
+R12950:12952 iris.base_logic.lib.own <> own def
+R12957:12958 iris.base_logic.lib.own <> a':142 var
+R12954:12955 iris.base_logic.lib.own <> γ:139 var
+R12907:12911 iris.algebra.updates <> :::x_'~~>'_x not
+R12900:12904 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R12898:12899 iris.base_logic.lib.own <> a1:140 var
+R12905:12906 iris.base_logic.lib.own <> a2:141 var
+R12912:12913 iris.base_logic.lib.own <> a':142 var
+R12982:12993 iris.bi.interface bi wand_intro_r thm
+R12982:12993 iris.bi.interface bi wand_intro_r thm
+R13005:13010 iris.base_logic.lib.own <> own_op thm
+R13005:13010 iris.base_logic.lib.own <> own_op thm
+R13005:13010 iris.base_logic.lib.own <> own_op thm
+R13022:13031 iris.base_logic.lib.own <> own_update thm
+R13022:13031 iris.base_logic.lib.own <> own_update thm
+prf 13045:13056 <> own_update_3
+binder 13058:13059 <> γ:143
+binder 13061:13062 <> a1:144
+binder 13064:13065 <> a2:145
+binder 13067:13068 <> a3:146
+binder 13070:13071 <> a':147
+R13100:13104 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R13114:13119 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R13105:13107 iris.base_logic.lib.own <> own def
+R13112:13113 iris.base_logic.lib.own <> a1:144 var
+R13109:13110 iris.base_logic.lib.own <> γ:143 var
+R13129:13134 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R13120:13122 iris.base_logic.lib.own <> own def
+R13127:13128 iris.base_logic.lib.own <> a2:145 var
+R13124:13125 iris.base_logic.lib.own <> γ:143 var
+R13144:13150 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R13135:13137 iris.base_logic.lib.own <> own def
+R13142:13143 iris.base_logic.lib.own <> a3:146 var
+R13139:13140 iris.base_logic.lib.own <> γ:143 var
+R13151:13153 iris.base_logic.lib.own <> own def
+R13158:13159 iris.base_logic.lib.own <> a':147 var
+R13155:13156 iris.base_logic.lib.own <> γ:143 var
+R13093:13097 iris.algebra.updates <> :::x_'~~>'_x not
+R13086:13090 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R13079:13083 iris.algebra.cmra <> ::stdpp_scope:x_'⋅'_x not
+R13077:13078 iris.base_logic.lib.own <> a1:144 var
+R13084:13085 iris.base_logic.lib.own <> a2:145 var
+R13091:13092 iris.base_logic.lib.own <> a3:146 var
+R13098:13099 iris.base_logic.lib.own <> a':147 var
+R13188:13199 iris.bi.interface bi wand_intro_r thm
+R13188:13199 iris.bi.interface bi wand_intro_r thm
+R13188:13199 iris.bi.interface bi wand_intro_r thm
+R13212:13217 iris.base_logic.lib.own <> own_op thm
+R13212:13217 iris.base_logic.lib.own <> own_op thm
+R13212:13217 iris.base_logic.lib.own <> own_op thm
+R13212:13217 iris.base_logic.lib.own <> own_op thm
+R13212:13217 iris.base_logic.lib.own <> own_op thm
+R13229:13238 iris.base_logic.lib.own <> own_update thm
+R13229:13238 iris.base_logic.lib.own <> own_update thm
+R13250:13255 iris.base_logic.lib.own global <> sec
+R13276:13284 iris.base_logic.lib.own <> own_valid thm
+R13276:13284 iris.base_logic.lib.own <> own_valid thm
+R13318:13328 iris.base_logic.lib.own <> own_valid_2 thm
+R13318:13328 iris.base_logic.lib.own <> own_valid_2 thm
+R13364:13374 iris.base_logic.lib.own <> own_valid_3 thm
+R13364:13374 iris.base_logic.lib.own <> own_valid_3 thm
+R13412:13422 iris.base_logic.lib.own <> own_valid_l thm
+R13412:13422 iris.base_logic.lib.own <> own_valid_l thm
+R13456:13466 iris.base_logic.lib.own <> own_valid_r thm
+R13456:13466 iris.base_logic.lib.own <> own_valid_r thm
+R13500:13510 iris.base_logic.lib.own <> own_updateP thm
+R13500:13510 iris.base_logic.lib.own <> own_updateP thm
+R13548:13557 iris.base_logic.lib.own <> own_update thm
+R13548:13557 iris.base_logic.lib.own <> own_update thm
+R13595:13606 iris.base_logic.lib.own <> own_update_2 thm
+R13595:13606 iris.base_logic.lib.own <> own_update_2 thm
+R13646:13657 iris.base_logic.lib.own <> own_update_3 thm
+R13646:13657 iris.base_logic.lib.own <> own_update_3 thm
+prf 13689:13696 <> own_unit
+binder 13698:13698 <> A:148
+R13707:13709 iris.base_logic.lib.own <> inG class
+R13716:13716 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R13717:13721 iris.algebra.cmra <> ucmra rec
+R13715:13715 iris.base_logic.lib.own <> A:148 var
+binder 13711:13712 <> Σ:149
+binder 13702:13702 <> i:150
+binder 13725:13726 <> γ:151
+R13730:13733 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R13734:13738 iris.bi.updates <> ::bi_scope:'|==>'_x not
+R13739:13741 iris.base_logic.lib.own <> own def
+R13749:13749 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R13750:13750 iris.base_logic.lib.own <> A:148 var
+R13747:13748 iris.algebra.cmra <> ε def
+R13743:13744 iris.base_logic.lib.own <> γ:151 var
+R13772:13783 iris.bi.interface <> bi_emp_valid def
+R13786:13794 iris.base_logic.bi uPred ownM_unit thm
+R13796:13798 iris.bi.interface <> ::bi_scope:'emp' not
+R13802:13807 iris.base_logic.lib.own <> own_eq def
+R13810:13816 iris.base_logic.lib.own <> own_def def
+R13772:13783 iris.bi.interface <> bi_emp_valid def
+R13772:13783 iris.bi.interface <> bi_emp_valid def
+R13786:13794 iris.base_logic.bi uPred ownM_unit thm
+R13796:13798 iris.bi.interface <> ::bi_scope:'emp' not
+R13786:13794 iris.base_logic.bi uPred ownM_unit thm
+R13796:13798 iris.bi.interface <> ::bi_scope:'emp' not
+R13802:13807 iris.base_logic.lib.own <> own_eq def
+R13802:13807 iris.base_logic.lib.own <> own_eq def
+R13802:13807 iris.base_logic.lib.own <> own_eq def
+R13810:13816 iris.base_logic.lib.own <> own_def def
+R13810:13816 iris.base_logic.lib.own <> own_def def
+R13827:13842 iris.base_logic.derived uPred bupd_ownM_update thm
+R13845:13879 iris.algebra.functions <> discrete_fun_singleton_update_empty thm
+R13827:13842 iris.base_logic.derived uPred bupd_ownM_update thm
+R13845:13879 iris.algebra.functions <> discrete_fun_singleton_update_empty thm
+R13891:13917 iris.algebra.gmap <> alloc_unit_singleton_update thm
+R13920:13929 iris.base_logic.lib.own <> inG_unfold def
+R13932:13945 iris.algebra.cmra <> cmra_transport def
+R13955:13956 iris.algebra.cmra <> ε def
+R13947:13953 iris.base_logic.lib.own <> inG_prf meth
+R13891:13917 iris.algebra.gmap <> alloc_unit_singleton_update thm
+R13920:13929 iris.base_logic.lib.own <> inG_unfold def
+R13932:13945 iris.algebra.cmra <> cmra_transport def
+R13955:13956 iris.algebra.cmra <> ε def
+R13947:13953 iris.base_logic.lib.own <> inG_prf meth
+R13973:13991 iris.algebra.cmra <> cmra_morphism_valid thm
+R13997:14016 iris.algebra.cmra <> cmra_transport_valid thm
+R14019:14034 iris.algebra.cmra <> ucmra_unit_valid thm
+R13973:13991 iris.algebra.cmra <> cmra_morphism_valid thm
+R13997:14016 iris.algebra.cmra <> cmra_transport_valid thm
+R14019:14034 iris.algebra.cmra <> ucmra_unit_valid thm
+R14061:14075 iris.base_logic.lib.own <> inG_unfold_fold thm
+R14082:14097 iris.algebra.cmra <> cmra_morphism_op meth
+R14099:14108 iris.base_logic.lib.own <> inG_unfold def
+R14061:14075 iris.base_logic.lib.own <> inG_unfold_fold thm
+R14061:14075 iris.base_logic.lib.own <> inG_unfold_fold thm
+R14082:14097 iris.algebra.cmra <> cmra_morphism_op meth
+R14099:14108 iris.base_logic.lib.own <> inG_unfold def
+R14082:14097 iris.algebra.cmra <> cmra_morphism_op meth
+R14099:14108 iris.base_logic.lib.own <> inG_unfold def
+R14137:14144 iris.base_logic.lib.own <> inG_fold def
+R14137:14144 iris.base_logic.lib.own <> inG_fold def
+R14168:14174 iris.base_logic.lib.own <> inG_prf meth
+R14193:14199 stdpp.base <> left_id def
+R14193:14199 stdpp.base <> left_id def
+R14193:14199 stdpp.base <> left_id def
+sec 14256:14271 <> big_op_instances
+R14287:14289 iris.base_logic.lib.own <> inG class
+R14296:14296 Coq.ssr.ssreflect <> ::core_scope:x_':'_x not
+R14297:14301 iris.algebra.cmra <> ucmra rec
+binder 14291:14292 <> Σ:152
+binder 14295:14295 <> A:153
+binder 14286:14302 <> inG0:154
+inst 14325:14349 <> own_cmra_sep_homomorphism
+binder 14351:14352 <> γ:155
+R14360:14381 iris.algebra.monoid <> WeakMonoidHomomorphism class
+R14403:14405 iris.base_logic.lib.own <> own def
+R14407:14408 iris.base_logic.lib.own <> γ:155 var
+R14396:14400 stdpp.base <> ::stdpp_scope:'(≡)' not
+R14386:14394 iris.base_logic.upred <> uPred_sep def
+R14383:14384 iris.algebra.cmra <> op def
+R14447:14452 iris.base_logic.lib.own <> own_op thm
+R14447:14452 iris.base_logic.lib.own <> own_op thm
+prf 14469:14479 <> big_opL_own
+binder 14482:14482 <> B:156
+binder 14485:14486 <> γ:157
+R14496:14500 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14502:14506 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14507:14507 iris.base_logic.lib.own <> big_op_instances.A var
+R14501:14501 iris.base_logic.lib.own <> B:156 var
+R14493:14495 Coq.Init.Datatypes <> nat ind
+binder 14489:14489 <> f:158
+R14515:14518 Coq.Init.Datatypes <> list ind
+R14520:14520 iris.base_logic.lib.own <> B:156 var
+binder 14511:14511 <> l:159
+R14537:14545 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14584:14591 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R14546:14548 iris.base_logic.lib.own <> own def
+R14554:14555 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14558:14564 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14566:14568 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14570:14574 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14576:14577 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14556:14557 iris.algebra.cmra <> op def
+binder 14565:14565 <> k:160
+binder 14569:14569 <> x:161
+R14578:14578 iris.base_logic.lib.own <> f:158 var
+R14582:14582 iris.base_logic.lib.own <> x:161 var
+R14580:14580 iris.base_logic.lib.own <> k:160 var
+R14575:14575 iris.base_logic.lib.own <> l:159 var
+R14550:14551 iris.base_logic.lib.own <> γ:157 var
+R14592:14602 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14604:14606 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14608:14612 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R14614:14615 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+binder 14603:14603 <> k:162
+binder 14607:14607 <> x:163
+R14616:14618 iris.base_logic.lib.own <> own def
+R14624:14624 iris.base_logic.lib.own <> f:158 var
+R14628:14628 iris.base_logic.lib.own <> x:163 var
+R14626:14626 iris.base_logic.lib.own <> k:162 var
+R14620:14621 iris.base_logic.lib.own <> γ:157 var
+R14613:14613 iris.base_logic.lib.own <> l:159 var
+R14530:14534 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R14529:14529 iris.base_logic.lib.own <> l:159 var
+R14535:14536 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R14648:14663 iris.algebra.big_op <> big_opL_commute1 thm
+R14648:14663 iris.algebra.big_op <> big_opL_commute1 thm
+prf 14682:14692 <> big_opM_own
+R14696:14704 stdpp.countable <> Countable class
+binder 14706:14706 <> K:164
+binder 14696:14706 <> H:166
+binder 14710:14710 <> B:167
+binder 14713:14714 <> γ:168
+R14722:14726 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14728:14732 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14733:14733 iris.base_logic.lib.own <> big_op_instances.A var
+R14727:14727 iris.base_logic.lib.own <> B:167 var
+R14721:14721 iris.base_logic.lib.own <> K:164 var
+binder 14717:14717 <> g:169
+R14741:14744 stdpp.gmap <> gmap rec
+R14748:14748 iris.base_logic.lib.own <> B:167 var
+R14746:14746 iris.base_logic.lib.own <> K:164 var
+binder 14737:14737 <> m:170
+R14766:14774 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14812:14819 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R14775:14777 iris.base_logic.lib.own <> own def
+R14783:14784 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14787:14792 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14794:14796 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14798:14802 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14804:14805 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14785:14786 iris.algebra.cmra <> op def
+binder 14793:14793 <> k:171
+binder 14797:14797 <> x:172
+R14806:14806 iris.base_logic.lib.own <> g:169 var
+R14810:14810 iris.base_logic.lib.own <> x:172 var
+R14808:14808 iris.base_logic.lib.own <> k:171 var
+R14803:14803 iris.base_logic.lib.own <> m:170 var
+R14779:14780 iris.base_logic.lib.own <> γ:168 var
+R14820:14829 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14831:14833 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14835:14839 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R14841:14842 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 14830:14830 <> k:173
+binder 14834:14834 <> x:174
+R14843:14845 iris.base_logic.lib.own <> own def
+R14851:14851 iris.base_logic.lib.own <> g:169 var
+R14855:14855 iris.base_logic.lib.own <> x:174 var
+R14853:14853 iris.base_logic.lib.own <> k:173 var
+R14847:14848 iris.base_logic.lib.own <> γ:168 var
+R14840:14840 iris.base_logic.lib.own <> m:170 var
+R14758:14762 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R14757:14757 iris.base_logic.lib.own <> m:170 var
+R14763:14765 stdpp.base <> ::stdpp_scope:'∅' not
+R14875:14890 iris.algebra.big_op <> big_opM_commute1 thm
+R14875:14890 iris.algebra.big_op <> big_opM_commute1 thm
+prf 14909:14919 <> big_opS_own
+R14923:14931 stdpp.countable <> Countable class
+binder 14933:14933 <> B:175
+binder 14923:14933 <> H:177
+binder 14936:14937 <> γ:178
+R14945:14949 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R14950:14950 iris.base_logic.lib.own <> big_op_instances.A var
+R14944:14944 iris.base_logic.lib.own <> B:175 var
+binder 14940:14940 <> g:179
+R14958:14961 stdpp.gmap <> gset def
+R14963:14963 iris.base_logic.lib.own <> B:175 var
+binder 14954:14954 <> X:180
+R14981:14989 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15021:15028 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R14990:14992 iris.base_logic.lib.own <> own def
+R14998:14999 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R15002:15007 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R15009:15013 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R15015:15016 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R15000:15001 iris.algebra.cmra <> op def
+binder 15008:15008 <> x:181
+R15017:15017 iris.base_logic.lib.own <> g:179 var
+R15019:15019 iris.base_logic.lib.own <> x:181 var
+R15014:15014 iris.base_logic.lib.own <> X:180 var
+R14994:14995 iris.base_logic.lib.own <> γ:178 var
+R15029:15038 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+R15040:15044 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+R15046:15047 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+binder 15039:15039 <> x:182
+R15048:15050 iris.base_logic.lib.own <> own def
+R15056:15056 iris.base_logic.lib.own <> g:179 var
+R15058:15058 iris.base_logic.lib.own <> x:182 var
+R15052:15053 iris.base_logic.lib.own <> γ:178 var
+R15045:15045 iris.base_logic.lib.own <> X:180 var
+R14973:14977 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R14972:14972 iris.base_logic.lib.own <> X:180 var
+R14978:14980 stdpp.base <> ::stdpp_scope:'∅' not
+R15078:15093 iris.algebra.big_op <> big_opS_commute1 thm
+R15078:15093 iris.algebra.big_op <> big_opS_commute1 thm
+prf 15112:15123 <> big_opMS_own
+R15127:15135 stdpp.countable <> Countable class
+binder 15137:15137 <> B:183
+binder 15127:15137 <> H:185
+binder 15140:15141 <> γ:186
+R15149:15153 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15154:15154 iris.base_logic.lib.own <> big_op_instances.A var
+R15148:15148 iris.base_logic.lib.own <> B:183 var
+binder 15144:15144 <> g:187
+R15162:15170 stdpp.gmultiset <> gmultiset rec
+R15172:15172 iris.base_logic.lib.own <> B:183 var
+binder 15158:15158 <> X:188
+R15190:15198 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15231:15238 iris.bi.interface <> ::stdpp_scope:x_'⊣⊢'_x not
+R15199:15201 iris.base_logic.lib.own <> own def
+R15207:15208 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R15211:15217 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R15219:15223 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R15225:15226 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R15209:15210 iris.algebra.cmra <> op def
+binder 15218:15218 <> x:189
+R15227:15227 iris.base_logic.lib.own <> g:187 var
+R15229:15229 iris.base_logic.lib.own <> x:189 var
+R15224:15224 iris.base_logic.lib.own <> X:188 var
+R15203:15204 iris.base_logic.lib.own <> γ:186 var
+R15239:15249 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+R15251:15255 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+R15257:15258 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+binder 15250:15250 <> x:190
+R15259:15261 iris.base_logic.lib.own <> own def
+R15267:15267 iris.base_logic.lib.own <> g:187 var
+R15269:15269 iris.base_logic.lib.own <> x:190 var
+R15263:15264 iris.base_logic.lib.own <> γ:186 var
+R15256:15256 iris.base_logic.lib.own <> X:188 var
+R15182:15186 Coq.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R15181:15181 iris.base_logic.lib.own <> X:188 var
+R15187:15189 stdpp.base <> ::stdpp_scope:'∅' not
+R15289:15305 iris.algebra.big_op <> big_opMS_commute1 thm
+R15289:15305 iris.algebra.big_op <> big_opMS_commute1 thm
+inst 15335:15367 <> own_cmra_sep_entails_homomorphism
+binder 15369:15370 <> γ:191
+R15378:15395 iris.algebra.monoid <> MonoidHomomorphism class
+R15417:15419 iris.base_logic.lib.own <> own def
+R15421:15422 iris.base_logic.lib.own <> γ:191 var
+R15410:15414 iris.bi.interface <> ::stdpp_scope:'(⊢)' not
+R15400:15408 iris.base_logic.upred <> uPred_sep def
+R15397:15398 iris.algebra.cmra <> op def
+R15494:15499 iris.base_logic.lib.own <> own_op thm
+R15494:15499 iris.base_logic.lib.own <> own_op thm
+R15494:15499 iris.base_logic.lib.own <> own_op thm
+R15515:15520 iris.bi.derived_connectives <> affine def
+R15515:15520 iris.bi.derived_connectives <> affine def
+prf 15542:15554 <> big_opL_own_1
+binder 15557:15557 <> B:192
+binder 15560:15561 <> γ:193
+R15571:15575 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15577:15581 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15582:15582 iris.base_logic.lib.own <> big_op_instances.A var
+R15576:15576 iris.base_logic.lib.own <> B:192 var
+R15568:15570 Coq.Init.Datatypes <> nat ind
+binder 15564:15564 <> f:194
+R15590:15593 Coq.Init.Datatypes <> list ind
+R15595:15595 iris.base_logic.lib.own <> B:192 var
+binder 15586:15586 <> l:195
+R15642:15646 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R15604:15606 iris.base_logic.lib.own <> own def
+R15612:15613 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15616:15622 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15624:15626 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15628:15632 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15634:15635 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15614:15615 iris.algebra.cmra <> op def
+binder 15623:15623 <> k:196
+binder 15627:15627 <> x:197
+R15636:15636 iris.base_logic.lib.own <> f:194 var
+R15640:15640 iris.base_logic.lib.own <> x:197 var
+R15638:15638 iris.base_logic.lib.own <> k:196 var
+R15633:15633 iris.base_logic.lib.own <> l:195 var
+R15608:15609 iris.base_logic.lib.own <> γ:193 var
+R15647:15657 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15659:15661 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15663:15667 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+R15669:15670 iris.bi.big_op <> ::bi_scope:'[∗'_'list]'_x_'↦'_x_'∈'_x_','_x not
+binder 15658:15658 <> k:198
+binder 15662:15662 <> x:199
+R15671:15673 iris.base_logic.lib.own <> own def
+R15679:15679 iris.base_logic.lib.own <> f:194 var
+R15683:15683 iris.base_logic.lib.own <> x:199 var
+R15681:15681 iris.base_logic.lib.own <> k:198 var
+R15675:15676 iris.base_logic.lib.own <> γ:193 var
+R15668:15668 iris.base_logic.lib.own <> l:195 var
+R15703:15717 iris.algebra.big_op <> big_opL_commute thm
+R15703:15717 iris.algebra.big_op <> big_opL_commute thm
+prf 15736:15748 <> big_opM_own_1
+R15752:15760 stdpp.countable <> Countable class
+binder 15762:15762 <> K:200
+binder 15752:15762 <> H:202
+binder 15766:15766 <> B:203
+binder 15769:15770 <> γ:204
+R15778:15782 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15784:15788 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15789:15789 iris.base_logic.lib.own <> big_op_instances.A var
+R15783:15783 iris.base_logic.lib.own <> B:203 var
+R15777:15777 iris.base_logic.lib.own <> K:200 var
+binder 15773:15773 <> g:205
+R15797:15800 stdpp.gmap <> gmap rec
+R15804:15804 iris.base_logic.lib.own <> B:203 var
+R15802:15802 iris.base_logic.lib.own <> K:200 var
+binder 15793:15793 <> m:206
+R15850:15854 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R15813:15815 iris.base_logic.lib.own <> own def
+R15821:15822 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15825:15830 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15832:15834 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15836:15840 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15842:15843 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15823:15824 iris.algebra.cmra <> op def
+binder 15831:15831 <> k:207
+binder 15835:15835 <> x:208
+R15844:15844 iris.base_logic.lib.own <> g:205 var
+R15848:15848 iris.base_logic.lib.own <> x:208 var
+R15846:15846 iris.base_logic.lib.own <> k:207 var
+R15841:15841 iris.base_logic.lib.own <> m:206 var
+R15817:15818 iris.base_logic.lib.own <> γ:204 var
+R15855:15864 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15866:15868 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15870:15874 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+R15876:15877 iris.bi.big_op <> ::bi_scope:'[∗'_'map]'_x_'↦'_x_'∈'_x_','_x not
+binder 15865:15865 <> k:209
+binder 15869:15869 <> x:210
+R15878:15880 iris.base_logic.lib.own <> own def
+R15886:15886 iris.base_logic.lib.own <> g:205 var
+R15890:15890 iris.base_logic.lib.own <> x:210 var
+R15888:15888 iris.base_logic.lib.own <> k:209 var
+R15882:15883 iris.base_logic.lib.own <> γ:204 var
+R15875:15875 iris.base_logic.lib.own <> m:206 var
+R15910:15924 iris.algebra.big_op <> big_opM_commute thm
+R15910:15924 iris.algebra.big_op <> big_opM_commute thm
+prf 15943:15955 <> big_opS_own_1
+R15959:15967 stdpp.countable <> Countable class
+binder 15969:15969 <> B:211
+binder 15959:15969 <> H:213
+binder 15972:15973 <> γ:214
+R15981:15985 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R15986:15986 iris.base_logic.lib.own <> big_op_instances.A var
+R15980:15980 iris.base_logic.lib.own <> B:211 var
+binder 15976:15976 <> g:215
+R15994:15997 stdpp.gmap <> gset def
+R15999:15999 iris.base_logic.lib.own <> B:211 var
+binder 15990:15990 <> X:216
+R16039:16043 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R16008:16010 iris.base_logic.lib.own <> own def
+R16016:16017 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R16020:16025 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R16027:16031 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R16033:16034 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'set]'_x_'∈'_x_','_x not
+R16018:16019 iris.algebra.cmra <> op def
+binder 16026:16026 <> x:217
+R16035:16035 iris.base_logic.lib.own <> g:215 var
+R16037:16037 iris.base_logic.lib.own <> x:217 var
+R16032:16032 iris.base_logic.lib.own <> X:216 var
+R16012:16013 iris.base_logic.lib.own <> γ:214 var
+R16044:16053 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+R16055:16059 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+R16061:16062 iris.bi.big_op <> ::bi_scope:'[∗'_'set]'_x_'∈'_x_','_x not
+binder 16054:16054 <> x:218
+R16063:16065 iris.base_logic.lib.own <> own def
+R16071:16071 iris.base_logic.lib.own <> g:215 var
+R16073:16073 iris.base_logic.lib.own <> x:218 var
+R16067:16068 iris.base_logic.lib.own <> γ:214 var
+R16060:16060 iris.base_logic.lib.own <> X:216 var
+R16093:16107 iris.algebra.big_op <> big_opS_commute thm
+R16093:16107 iris.algebra.big_op <> big_opS_commute thm
+prf 16126:16139 <> big_opMS_own_1
+R16143:16151 stdpp.countable <> Countable class
+binder 16153:16153 <> B:219
+binder 16143:16153 <> H:221
+binder 16156:16157 <> γ:222
+R16165:16169 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R16170:16170 iris.base_logic.lib.own <> big_op_instances.A var
+R16164:16164 iris.base_logic.lib.own <> B:219 var
+binder 16160:16160 <> g:223
+R16178:16186 stdpp.gmultiset <> gmultiset rec
+R16188:16188 iris.base_logic.lib.own <> B:219 var
+binder 16174:16174 <> X:224
+R16229:16233 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R16197:16199 iris.base_logic.lib.own <> own def
+R16205:16206 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R16209:16215 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R16217:16221 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R16223:16224 iris.algebra.big_op <> ::stdpp_scope:'[^'_x_'mset]'_x_'∈'_x_','_x not
+R16207:16208 iris.algebra.cmra <> op def
+binder 16216:16216 <> x:225
+R16225:16225 iris.base_logic.lib.own <> g:223 var
+R16227:16227 iris.base_logic.lib.own <> x:225 var
+R16222:16222 iris.base_logic.lib.own <> X:224 var
+R16201:16202 iris.base_logic.lib.own <> γ:222 var
+R16234:16244 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+R16246:16250 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+R16252:16253 iris.bi.big_op <> ::bi_scope:'[∗'_'mset]'_x_'∈'_x_','_x not
+binder 16245:16245 <> x:226
+R16254:16256 iris.base_logic.lib.own <> own def
+R16262:16262 iris.base_logic.lib.own <> g:223 var
+R16264:16264 iris.base_logic.lib.own <> x:226 var
+R16258:16259 iris.base_logic.lib.own <> γ:222 var
+R16251:16251 iris.base_logic.lib.own <> X:224 var
+R16284:16299 iris.algebra.big_op <> big_opMS_commute thm
+R16284:16299 iris.algebra.big_op <> big_opMS_commute thm
+R16314:16329 iris.base_logic.lib.own big_op_instances <> sec
+sec 16374:16392 <> proofmode_instances
+R16408:16410 iris.base_logic.lib.own <> inG class
+binder 16412:16413 <> Σ:227
+binder 16415:16415 <> A:228
+binder 16407:16415 <> inG0:229
+R16442:16442 iris.base_logic.lib.own <> proofmode_instances.A var
+inst 16464:16475 <> into_sep_own
+binder 16477:16478 <> γ:230
+binder 16480:16480 <> a:231
+binder 16482:16483 <> b1:232
+binder 16485:16486 <> b2:233
+R16506:16510 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R16511:16517 iris.proofmode.classes <> IntoSep class
+R16543:16545 iris.base_logic.lib.own <> own def
+R16550:16551 iris.base_logic.lib.own <> b2:233 var
+R16547:16548 iris.base_logic.lib.own <> γ:230 var
+R16531:16533 iris.base_logic.lib.own <> own def
+R16538:16539 iris.base_logic.lib.own <> b1:232 var
+R16535:16536 iris.base_logic.lib.own <> γ:230 var
+R16520:16522 iris.base_logic.lib.own <> own def
+R16527:16527 iris.base_logic.lib.own <> a:231 var
+R16524:16525 iris.base_logic.lib.own <> γ:230 var
+R16494:16497 iris.algebra.proofmode_classes <> IsOp class
+R16504:16505 iris.base_logic.lib.own <> b2:233 var
+R16501:16502 iris.base_logic.lib.own <> b1:232 var
+R16499:16499 iris.base_logic.lib.own <> a:231 var
+R16584:16590 iris.proofmode.classes <> IntoSep class
+R16593:16597 iris.algebra.proofmode_classes <> is_op def
+R16602:16607 iris.base_logic.lib.own <> own_op thm
+R16584:16590 iris.proofmode.classes <> IntoSep class
+R16584:16590 iris.proofmode.classes <> IntoSep class
+R16593:16597 iris.algebra.proofmode_classes <> is_op def
+R16593:16597 iris.algebra.proofmode_classes <> is_op def
+R16602:16607 iris.base_logic.lib.own <> own_op thm
+R16602:16607 iris.base_logic.lib.own <> own_op thm
+inst 16633:16644 <> into_and_own
+binder 16646:16646 <> p:234
+binder 16648:16649 <> γ:235
+binder 16651:16651 <> a:236
+binder 16653:16654 <> b1:237
+binder 16656:16657 <> b2:238
+R16677:16681 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R16682:16688 iris.proofmode.classes <> IntoAnd class
+R16716:16718 iris.base_logic.lib.own <> own def
+R16723:16724 iris.base_logic.lib.own <> b2:238 var
+R16720:16721 iris.base_logic.lib.own <> γ:235 var
+R16704:16706 iris.base_logic.lib.own <> own def
+R16711:16712 iris.base_logic.lib.own <> b1:237 var
+R16708:16709 iris.base_logic.lib.own <> γ:235 var
+R16693:16695 iris.base_logic.lib.own <> own def
+R16700:16700 iris.base_logic.lib.own <> a:236 var
+R16697:16698 iris.base_logic.lib.own <> γ:235 var
+R16690:16690 iris.base_logic.lib.own <> p:234 var
+R16665:16668 iris.algebra.proofmode_classes <> IsOp class
+R16675:16676 iris.base_logic.lib.own <> b2:238 var
+R16672:16673 iris.base_logic.lib.own <> b1:237 var
+R16670:16670 iris.base_logic.lib.own <> a:236 var
+R16757:16763 iris.proofmode.classes <> IntoAnd class
+R16766:16770 iris.algebra.proofmode_classes <> is_op def
+R16775:16780 iris.base_logic.lib.own <> own_op thm
+R16782:16788 iris.bi.derived_laws bi sep_and thm
+R16757:16763 iris.proofmode.classes <> IntoAnd class
+R16757:16763 iris.proofmode.classes <> IntoAnd class
+R16766:16770 iris.algebra.proofmode_classes <> is_op def
+R16766:16770 iris.algebra.proofmode_classes <> is_op def
+R16775:16780 iris.base_logic.lib.own <> own_op thm
+R16775:16780 iris.base_logic.lib.own <> own_op thm
+R16782:16788 iris.bi.derived_laws bi sep_and thm
+R16782:16788 iris.bi.derived_laws bi sep_and thm
+inst 16815:16826 <> from_sep_own
+binder 16828:16829 <> γ:239
+binder 16831:16831 <> a:240
+binder 16833:16834 <> b1:241
+binder 16836:16837 <> b2:242
+R16857:16861 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R16862:16868 iris.proofmode.classes <> FromSep class
+R16894:16896 iris.base_logic.lib.own <> own def
+R16901:16902 iris.base_logic.lib.own <> b2:242 var
+R16898:16899 iris.base_logic.lib.own <> γ:239 var
+R16882:16884 iris.base_logic.lib.own <> own def
+R16889:16890 iris.base_logic.lib.own <> b1:241 var
+R16886:16887 iris.base_logic.lib.own <> γ:239 var
+R16871:16873 iris.base_logic.lib.own <> own def
+R16878:16878 iris.base_logic.lib.own <> a:240 var
+R16875:16876 iris.base_logic.lib.own <> γ:239 var
+R16845:16848 iris.algebra.proofmode_classes <> IsOp class
+R16855:16856 iris.base_logic.lib.own <> b2:242 var
+R16852:16853 iris.base_logic.lib.own <> b1:241 var
+R16850:16850 iris.base_logic.lib.own <> a:240 var
+R16935:16941 iris.proofmode.classes <> FromSep class
+R16944:16949 iris.base_logic.lib.own <> own_op thm
+R16952:16956 iris.algebra.proofmode_classes <> is_op def
+R16935:16941 iris.proofmode.classes <> FromSep class
+R16935:16941 iris.proofmode.classes <> FromSep class
+R16944:16949 iris.base_logic.lib.own <> own_op thm
+R16944:16949 iris.base_logic.lib.own <> own_op thm
+R16952:16956 iris.algebra.proofmode_classes <> is_op def
+R16952:16956 iris.algebra.proofmode_classes <> is_op def
+inst 16982:17004 <> from_and_own_persistent
+binder 17006:17007 <> γ:243
+binder 17009:17009 <> a:244
+binder 17011:17012 <> b1:245
+binder 17014:17015 <> b2:246
+R17035:17039 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R17068:17076 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R17077:17083 iris.proofmode.classes <> FromAnd class
+R17109:17111 iris.base_logic.lib.own <> own def
+R17116:17117 iris.base_logic.lib.own <> b2:246 var
+R17113:17114 iris.base_logic.lib.own <> γ:243 var
+R17097:17099 iris.base_logic.lib.own <> own def
+R17104:17105 iris.base_logic.lib.own <> b1:245 var
+R17101:17102 iris.base_logic.lib.own <> γ:243 var
+R17086:17088 iris.base_logic.lib.own <> own def
+R17093:17093 iris.base_logic.lib.own <> a:244 var
+R17090:17091 iris.base_logic.lib.own <> γ:243 var
+R17040:17043 stdpp.base <> TCOr class
+R17058:17063 iris.algebra.cmra <> CoreId class
+R17065:17066 iris.base_logic.lib.own <> b2:246 var
+R17046:17051 iris.algebra.cmra <> CoreId class
+R17053:17054 iris.base_logic.lib.own <> b1:245 var
+R17023:17026 iris.algebra.proofmode_classes <> IsOp class
+R17033:17034 iris.base_logic.lib.own <> b2:246 var
+R17030:17031 iris.base_logic.lib.own <> b1:245 var
+R17028:17028 iris.base_logic.lib.own <> a:244 var
+R17156:17162 iris.proofmode.classes <> FromAnd class
+R17165:17169 iris.algebra.proofmode_classes <> is_op def
+R17174:17179 iris.base_logic.lib.own <> own_op thm
+R17156:17162 iris.proofmode.classes <> FromAnd class
+R17156:17162 iris.proofmode.classes <> FromAnd class
+R17165:17169 iris.algebra.proofmode_classes <> is_op def
+R17165:17169 iris.algebra.proofmode_classes <> is_op def
+R17174:17179 iris.base_logic.lib.own <> own_op thm
+R17174:17179 iris.base_logic.lib.own <> own_op thm
+R17210:17227 iris.bi.derived_laws bi persistent_and_sep thm
+R17210:17227 iris.bi.derived_laws bi persistent_and_sep thm
+R17210:17227 iris.bi.derived_laws bi persistent_and_sep thm
+R17210:17227 iris.bi.derived_laws bi persistent_and_sep thm
+R17210:17227 iris.bi.derived_laws bi persistent_and_sep thm
+R17241:17259 iris.base_logic.lib.own proofmode_instances <> sec

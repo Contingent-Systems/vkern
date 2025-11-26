@@ -1,0 +1,21 @@
+-Q src vkern
+-arg -w -arg -ssr-search-moved
+-arg -w -arg -deprecated-hint-without-locality
+-arg -w -arg -deprecated-instance-without-locality
+-arg -w -arg -deprecated-hint-rewrite-without-locality
+-arg -w -arg +deprecated-tactic-notation
+# Iris-disabled warnings
+-arg -w -arg -notation-overridden,-redundant-canonical-projection
+-Q external/x64iris/external/stdpp/theories stdpp
+-Q external/x64iris/external/iris/iris iris
+-Q external/x64iris/external/iris/iris_deprecated iris.deprecated
+-Q external/x64iris/external/iris/iris_staging iris.staging
+-Q external/x64iris/external/iris/iris_heap_lang iris.heap_lang
+-Q external/x64iris/external/coqutil/src/coqutil coqutil
+-Q external/x64iris/external/record-update/src RecordUpdate
+-Q external/x64iris/external/coq-tactical/src Tactical
+-Q external/x64iris/external/iris-named-props/src iris_named_props
+-Q external/x64iris/external/amd64coq/src AMD64
+-Q external/x64iris/src x64iris
+-Q external/x64iris/external/string-ident/theories string_ident
+-Q external/x64iris/external/autosubst/theories Autosubst

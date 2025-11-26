@@ -1,0 +1,391 @@
+DIGEST e77db2b746a8eae45edef0ea01d7b161
+Firis.base_logic.lib.fancy_updates
+R26:31 stdpp.coPset <> <> lib
+R67:70 iris.algebra.gmap <> <> lib
+R72:75 iris.algebra.auth <> <> lib
+R77:81 iris.algebra.agree <> <> lib
+R83:86 iris.algebra.gset <> <> lib
+R88:93 iris.algebra.coPset <> <> lib
+R131:139 iris.proofmode.proofmode <> <> lib
+R182:184 iris.base_logic.lib.own <> <> lib
+R227:230 iris.base_logic.lib.wsat <> <> lib
+R266:272 iris.prelude.options <> <> lib
+def 315:328 <> uPred_fupd_def
+R333:337 iris.base_logic.lib.wsat invGS invGS class
+binder 339:340 <> Σ:1
+binder 332:340 <> invGS0:2
+R352:357 stdpp.coPset <> coPset def
+binder 344:345 <> E1:3
+binder 347:348 <> E2:4
+R365:369 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R371:372 iris.base_logic.lib.fancy_updates <> Σ:1 var
+binder 361:361 <> P:5
+R377:381 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R383:384 iris.base_logic.lib.fancy_updates <> Σ:1 var
+R407:413 iris.bi.updates <> ::bi_scope:x_'==∗'_x not
+R395:399 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R391:394 iris.base_logic.lib.wsat <> wsat def
+R400:403 iris.base_logic.lib.wsat <> ownE def
+R405:406 iris.base_logic.lib.fancy_updates <> E1:3 var
+R414:418 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R441:441 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R423:427 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R419:422 iris.base_logic.lib.wsat <> wsat def
+R435:439 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R428:431 iris.base_logic.lib.wsat <> ownE def
+R433:434 iris.base_logic.lib.fancy_updates <> E2:4 var
+R440:440 iris.base_logic.lib.fancy_updates <> P:5 var
+def 455:468 <> uPred_fupd_aux
+R472:475 stdpp.base <> seal rec
+R479:492 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+def 531:540 <> uPred_fupd
+R561:566 stdpp.base <> unseal proj
+R545:558 iris.base_logic.lib.fancy_updates <> uPred_fupd_aux def
+R587:596 iris.base_logic.lib.fancy_updates <> uPred_fupd def
+R587:596 iris.base_logic.lib.fancy_updates <> uPred_fupd def
+prf 612:624 <> uPred_fupd_eq
+R629:633 iris.base_logic.lib.wsat invGS invGS class
+binder 635:636 <> Σ:6
+binder 628:636 <> invGS0:7
+R659:661 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R642:645 iris.bi.updates <> fupd def
+R649:658 iris.base_logic.lib.fancy_updates <> uPred_fupd def
+R662:675 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R710:716 stdpp.base <> seal_eq proj
+R694:707 iris.base_logic.lib.fancy_updates <> uPred_fupd_aux def
+R710:716 stdpp.base <> seal_eq proj
+R694:707 iris.base_logic.lib.fancy_updates <> uPred_fupd_aux def
+R710:716 stdpp.base <> seal_eq proj
+R694:707 iris.base_logic.lib.fancy_updates <> uPred_fupd_aux def
+prf 735:750 <> uPred_fupd_mixin
+R755:759 iris.base_logic.lib.wsat invGS invGS class
+binder 761:762 <> Σ:8
+binder 754:762 <> invGS0:9
+R767:777 iris.bi.updates <> BiFUpdMixin rec
+R800:809 iris.base_logic.lib.fancy_updates <> uPred_fupd def
+R780:785 iris.base_logic.bi <> uPredI canonstruc
+R788:793 iris.base_logic.lib.iprop iProp_solution iResUR def
+R795:796 iris.base_logic.lib.fancy_updates <> Σ:8 var
+R840:852 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R840:852 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R840:852 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R898:922 stdpp.sets <> subseteq_disjoint_union_L thm
+R898:922 stdpp.sets <> subseteq_disjoint_union_L thm
+R937:949 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R952:965 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R967:973 iris.base_logic.lib.wsat <> ownE_op thm
+R937:949 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R937:949 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R952:965 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R952:965 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R967:973 iris.base_logic.lib.wsat <> ownE_op thm
+R967:973 iris.base_logic.lib.wsat <> ownE_op thm
+R1041:1053 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1041:1053 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1041:1053 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1123:1135 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1123:1135 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1123:1135 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1214:1226 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1214:1226 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1214:1226 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1269:1269 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1274:1279 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1285:1285 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1269:1269 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1274:1279 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1285:1285 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1370:1382 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1385:1398 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1400:1406 iris.base_logic.lib.wsat <> ownE_op thm
+R1370:1382 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1370:1382 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1385:1398 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1385:1398 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1400:1406 iris.base_logic.lib.wsat <> ownE_op thm
+R1400:1406 iris.base_logic.lib.wsat <> ownE_op thm
+R1456:1456 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1462:1467 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1478:1478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1456:1456 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1462:1467 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1478:1478 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1533:1533 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1542:1547 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1559:1559 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1534:1541 iris.base_logic.lib.wsat <> ownE_op' thm
+R1533:1533 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1542:1547 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1559:1559 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1534:1541 iris.base_logic.lib.wsat <> ownE_op' thm
+R1639:1651 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1654:1667 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1639:1651 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1639:1651 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1654:1667 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R1654:1667 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+inst 1720:1732 <> uPred_bi_fupd
+R1737:1741 iris.base_logic.lib.wsat invGS invGS class
+binder 1743:1744 <> Σ:10
+binder 1736:1744 <> invGS0:11
+R1749:1754 iris.bi.updates <> BiFUpd class
+R1757:1762 iris.base_logic.bi <> uPredI canonstruc
+R1765:1770 iris.base_logic.lib.iprop iProp_solution iResUR def
+R1772:1773 iris.base_logic.lib.fancy_updates <> Σ:10 var
+R1785:1797 iris.bi.updates <> bi_fupd_mixin meth
+R1785:1797 iris.bi.updates <> bi_fupd_mixin meth
+R1802:1817 iris.base_logic.lib.fancy_updates <> uPred_fupd_mixin thm
+inst 1840:1857 <> uPred_bi_bupd_fupd
+R1862:1866 iris.base_logic.lib.wsat invGS invGS class
+binder 1868:1869 <> Σ:12
+binder 1861:1869 <> invGS0:13
+R1874:1883 iris.bi.updates <> BiBUpdFUpd class
+R1886:1891 iris.base_logic.bi <> uPredI canonstruc
+R1894:1899 iris.base_logic.lib.iprop iProp_solution iResUR def
+R1901:1902 iris.base_logic.lib.fancy_updates <> Σ:12 var
+R1923:1932 iris.bi.updates <> BiBUpdFUpd class
+R1934:1946 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1923:1932 iris.bi.updates <> BiBUpdFUpd class
+R1923:1932 iris.bi.updates <> BiBUpdFUpd class
+R1934:1946 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R1934:1946 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+inst 2006:2026 <> uPred_bi_fupd_plainly
+R2031:2035 iris.base_logic.lib.wsat invGS invGS class
+binder 2037:2038 <> Σ:14
+binder 2030:2038 <> invGS0:15
+R2043:2055 iris.bi.updates <> BiFUpdPlainly class
+R2058:2063 iris.base_logic.bi <> uPredI canonstruc
+R2066:2071 iris.base_logic.lib.iprop iProp_solution iResUR def
+R2073:2074 iris.base_logic.lib.fancy_updates <> Σ:14 var
+R2107:2119 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2122:2135 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2107:2119 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2107:2119 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2122:2135 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2122:2135 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2178:2181 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2182:2185 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2178:2181 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2182:2185 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2216:2216 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2220:2225 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2231:2231 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2216:2216 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2220:2225 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2231:2231 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2281:2293 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2296:2309 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2281:2293 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2281:2293 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2296:2309 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2296:2309 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2359:2362 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2363:2366 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2359:2362 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2363:2366 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2397:2397 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2401:2406 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2415:2415 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2397:2397 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2401:2406 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2415:2415 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2465:2477 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2480:2493 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2465:2477 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2465:2477 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2480:2493 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2480:2493 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2536:2539 iris.bi.interface <> ::bi_scope:'▷'_x not
+R2540:2543 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2544:2547 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2536:2539 iris.bi.interface <> ::bi_scope:'▷'_x not
+R2540:2543 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2544:2547 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2584:2584 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2588:2593 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2599:2599 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2584:2584 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2588:2593 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2599:2599 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2680:2692 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2695:2708 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2680:2692 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2680:2692 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R2695:2708 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2695:2708 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R2756:2759 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2760:2763 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2764:2767 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+R2773:2774 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+binder 2768:2768 <> x:16
+R2778:2778 iris.base_logic.lib.fancy_updates <> x:16 var
+R2756:2759 iris.bi.derived_connectives <> ::bi_scope:'◇'_x not
+R2760:2763 iris.bi.plainly <> ::bi_scope:'■'_x not
+R2764:2767 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+R2773:2774 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+binder 2768:2768 <> x:17
+R2778:2778 iris.base_logic.lib.fancy_updates <> x:17 var
+R2821:2821 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2827:2832 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2844:2844 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2821:2821 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2827:2832 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2844:2844 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+prf 2889:2908 <> fupd_plain_soundness
+R2913:2920 iris.base_logic.lib.wsat invGS invGpreS class
+binder 2922:2923 <> Σ:18
+binder 2912:2923 <> invGpreS0:19
+binder 2926:2927 <> E1:20
+binder 2929:2930 <> E2:21
+R2936:2940 iris.base_logic.lib.iprop iProp_solution iProp syndef
+R2942:2943 iris.base_logic.lib.fancy_updates <> Σ:18 var
+binder 2933:2933 <> P:22
+R2949:2953 iris.bi.plainly <> Plain class
+R2955:2955 iris.base_logic.lib.fancy_updates <> P:22 var
+binder 2948:2955 <> Plain0:23
+R2962:2962 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3004:3009 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3010:3013 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R3014:3014 iris.base_logic.lib.fancy_updates <> P:22 var
+R2963:2968 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R2984:2986 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R2976:2980 iris.base_logic.lib.wsat invGS invGS class
+R2982:2983 iris.base_logic.lib.fancy_updates <> Σ:18 var
+binder 2969:2972 <> Hinv:24
+R2987:2990 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R2991:2993 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2996:2996 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2999:3002 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R2994:2995 iris.base_logic.lib.fancy_updates <> E1:20 var
+R2997:2998 iris.base_logic.lib.fancy_updates <> E2:21 var
+R3003:3003 iris.base_logic.lib.fancy_updates <> P:22 var
+R3049:3063 iris.base_logic.bi uPred later_soundness thm
+R3049:3063 iris.base_logic.bi uPred later_soundness thm
+R3071:3080 iris.base_logic.lib.wsat <> wsat_alloc thm
+R3071:3080 iris.base_logic.lib.wsat <> wsat_alloc thm
+R3114:3116 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3120:3120 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3123:3126 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3117:3119 stdpp.base <> ::stdpp_scope:'⊤' not
+R3114:3116 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3120:3120 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3123:3126 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3117:3119 stdpp.base <> ::stdpp_scope:'⊤' not
+R3150:3167 iris.bi.updates <> fupd_mask_subseteq thm
+R3150:3167 iris.bi.updates <> fupd_mask_subseteq thm
+R3219:3231 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R3234:3247 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R3219:3231 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R3219:3231 iris.base_logic.lib.fancy_updates <> uPred_fupd_eq thm
+R3234:3247 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R3234:3247 iris.base_logic.lib.fancy_updates <> uPred_fupd_def def
+R3257:3257 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3261:3266 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3272:3272 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3257:3257 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3261:3266 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3272:3272 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+prf 3314:3333 <> step_fupdN_soundness
+R3338:3345 iris.base_logic.lib.wsat invGS invGpreS class
+binder 3347:3348 <> Σ:25
+binder 3337:3348 <> invGpreS0:26
+binder 3351:3352 <> φ:27
+binder 3354:3354 <> n:28
+R3360:3360 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3440:3447 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3448:3449 iris.base_logic.lib.fancy_updates <> φ:27 var
+R3361:3366 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R3382:3384 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R3374:3378 iris.base_logic.lib.wsat invGS invGS class
+R3380:3381 iris.base_logic.lib.fancy_updates <> Σ:25 var
+binder 3367:3370 <> Hinv:29
+R3385:3389 iris.bi.interface <> ::stdpp_scope:'⊢@{'_x_'}'_x not
+R3399:3400 iris.bi.interface <> ::stdpp_scope:'⊢@{'_x_'}'_x not
+R3390:3395 iris.base_logic.lib.iprop iProp_solution iPropI syndef
+R3397:3398 iris.base_logic.lib.fancy_updates <> Σ:25 var
+R3401:3403 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3407:3407 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3411:3414 iris.bi.updates <> ::bi_scope:'|={'_x_','_x_'}=>'_x not
+R3404:3406 stdpp.base <> ::stdpp_scope:'⊤' not
+R3408:3410 stdpp.base <> ::stdpp_scope:'∅' not
+R3415:3417 iris.bi.updates <> ::bi_scope:'|={'_x_'}▷=>^'_x_x not
+R3421:3427 iris.bi.updates <> ::bi_scope:'|={'_x_'}▷=>^'_x_x not
+R3429:3429 iris.bi.updates <> ::bi_scope:'|={'_x_'}▷=>^'_x_x not
+R3428:3428 iris.base_logic.lib.fancy_updates <> n:28 var
+R3418:3420 stdpp.base <> ::stdpp_scope:'∅' not
+R3418:3420 stdpp.base <> ::stdpp_scope:'∅' not
+R3418:3420 stdpp.base <> ::stdpp_scope:'∅' not
+R3418:3420 stdpp.base <> ::stdpp_scope:'∅' not
+R3430:3433 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3436:3439 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3434:3435 iris.base_logic.lib.fancy_updates <> φ:27 var
+R3484:3492 iris.base_logic.derived uPred soundness thm
+R3513:3513 Coq.Init.Datatypes <> S constr
+R3498:3503 iris.base_logic.lib.iprop iProp_solution iResUR def
+R3484:3492 iris.base_logic.derived uPred soundness thm
+R3513:3513 Coq.Init.Datatypes <> S constr
+R3498:3503 iris.base_logic.lib.iprop iProp_solution iResUR def
+R3536:3555 iris.base_logic.lib.fancy_updates <> fupd_plain_soundness thm
+R3561:3563 stdpp.base <> ::stdpp_scope:'⊤' not
+R3557:3559 stdpp.base <> ::stdpp_scope:'⊤' not
+R3536:3555 iris.base_logic.lib.fancy_updates <> fupd_plain_soundness thm
+R3561:3563 stdpp.base <> ::stdpp_scope:'⊤' not
+R3557:3559 stdpp.base <> ::stdpp_scope:'⊤' not
+R3632:3654 iris.bi.updates <> fupd_plainly_mask_empty meth
+R3632:3654 iris.bi.updates <> fupd_plainly_mask_empty meth
+R3674:3674 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3691:3696 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3700:3700 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3675:3690 iris.bi.updates <> step_fupdN_plain thm
+R3674:3674 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3691:3696 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3700:3700 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3675:3690 iris.bi.updates <> step_fupdN_plain thm
+R3732:3744 iris.bi.plainly <> later_plainly thm
+R3747:3760 iris.bi.plainly <> laterN_plainly thm
+R3763:3774 iris.bi.derived_laws_later bi later_laterN thm
+R3776:3787 iris.bi.derived_laws_later bi laterN_later thm
+R3732:3744 iris.bi.plainly <> later_plainly thm
+R3732:3744 iris.bi.plainly <> later_plainly thm
+R3747:3760 iris.bi.plainly <> laterN_plainly thm
+R3747:3760 iris.bi.plainly <> laterN_plainly thm
+R3763:3774 iris.bi.derived_laws_later bi later_laterN thm
+R3763:3774 iris.bi.derived_laws_later bi later_laterN thm
+R3776:3787 iris.bi.derived_laws_later bi laterN_later thm
+R3776:3787 iris.bi.derived_laws_later bi laterN_later thm
+prf 3835:3855 <> step_fupdN_soundness'
+R3860:3867 iris.base_logic.lib.wsat invGS invGpreS class
+binder 3869:3870 <> Σ:30
+binder 3859:3870 <> invGpreS0:31
+binder 3873:3874 <> φ:32
+binder 3876:3876 <> n:33
+R3882:3882 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3953:3960 Coq.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R3961:3962 iris.base_logic.lib.fancy_updates <> φ:32 var
+R3883:3888 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R3904:3906 Coq.Unicode.Utf8_core <> ::type_scope:'∀'_x_'..'_x_','_x not
+R3896:3900 iris.base_logic.lib.wsat invGS invGS class
+R3902:3903 iris.base_logic.lib.fancy_updates <> Σ:30 var
+binder 3889:3892 <> Hinv:34
+R3907:3911 iris.bi.interface <> ::stdpp_scope:'⊢@{'_x_'}'_x not
+R3921:3922 iris.bi.interface <> ::stdpp_scope:'⊢@{'_x_'}'_x not
+R3912:3917 iris.base_logic.lib.iprop iProp_solution iPropI syndef
+R3919:3920 iris.base_logic.lib.fancy_updates <> Σ:30 var
+R3923:3925 iris.bi.updates <> ::bi_scope:'|={'_x_'}'_'['_x_']▷=>^'_x_x not
+R3929:3930 iris.bi.updates <> ::bi_scope:'|={'_x_'}'_'['_x_']▷=>^'_x_x not
+R3934:3940 iris.bi.updates <> ::bi_scope:'|={'_x_'}'_'['_x_']▷=>^'_x_x not
+R3942:3942 iris.bi.updates <> ::bi_scope:'|={'_x_'}'_'['_x_']▷=>^'_x_x not
+R3941:3941 iris.base_logic.lib.fancy_updates <> n:33 var
+R3926:3928 stdpp.base <> ::stdpp_scope:'⊤' not
+R3931:3933 stdpp.base <> ::stdpp_scope:'∅' not
+R3931:3933 stdpp.base <> ::stdpp_scope:'∅' not
+R3926:3928 stdpp.base <> ::stdpp_scope:'⊤' not
+R3943:3946 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3949:3952 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R3947:3948 iris.base_logic.lib.fancy_updates <> φ:32 var
+R3999:4018 iris.base_logic.lib.fancy_updates <> step_fupdN_soundness thm
+R3999:4018 iris.base_logic.lib.fancy_updates <> step_fupdN_soundness thm
+R4066:4088 iris.bi.updates <> fupd_mask_intro_discard thm
+R4066:4088 iris.bi.updates <> fupd_mask_intro_discard thm
+R4235:4257 iris.bi.updates <> fupd_mask_intro_discard thm
+R4235:4257 iris.bi.updates <> fupd_mask_intro_discard thm
